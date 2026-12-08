@@ -399,7 +399,12 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     
     # End-Event
     if passage_has_end:
-        end_event_id = generate_event_id(f"{passage_name}_End", all_events)
+        # Passagen ohne Dialog-Events (nur >>End<<): End-Event bekommt den Passagen-Namen
+        # als ID, damit Choice-Targets (onChoice -> Passagen-Name) via switchTo() aufloesen.
+        if not dialogs:
+            end_event_id = generate_event_id(passage_name, all_events)
+        else:
+            end_event_id = generate_event_id(f"{passage_name}_End", all_events)
         all_events.append({
             'id': end_event_id,
             'eventType': 10,

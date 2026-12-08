@@ -692,7 +692,7 @@
           "expressionType": 0
         },
         {
-          "id": "Spielstart_End",
+          "id": "Spielstart",
           "eventType": 10,
           "character": 0,
           "expressionType": 0
@@ -1152,7 +1152,7 @@
           "expressionType": 0
         },
         {
-          "id": "End_End",
+          "id": "End",
           "eventType": 10,
           "character": 0,
           "expressionType": 0
@@ -3414,7 +3414,7 @@
           "expressionType": 0
         },
         {
-          "id": "End_End",
+          "id": "End",
           "eventType": 10,
           "character": 0,
           "expressionType": 0
@@ -10879,7 +10879,7 @@
           "expressionType": 0
         },
         {
-          "id": "Gespräch beenden_End",
+          "id": "Gespräch beenden",
           "eventType": 10,
           "character": 0,
           "expressionType": 0
