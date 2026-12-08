@@ -28,7 +28,7 @@ export function createHex(posX, posY, novel, isInfo = false, isBookmarked, archi
     ? '<div class="hex-bookmarked-marker" role="presentation"></div>'
     : '';
 
-  const counterBubble = (value != null) ?
+  const counterBubble = (!isInfo && value != null) ?
     `
         <div class="absolute bottom-[2.5cqw] left-1/2 -translate-x-1/2 flex justify-center items-center w-[5cqw] h-[5cqw] bg-[#fe5d03] rounded-full text-white font-mono z-20 text-[3.4cqw]">
           <span class="bubble-number" data-new-value="${numberOfPlayedDiaogues}">${displayCount}</span>
@@ -40,7 +40,7 @@ export function createHex(posX, posY, novel, isInfo = false, isBookmarked, archi
       class="absolute flex items-center justify-center"
       style="left: ${left}cqw; top: ${top}cqw; width: ${w}cqw; height: ${h}cqw;"
     >
-      <svg viewBox="0 0 296 266" class="absolute inset-0 w-full h-full z-0 overflow-visible">
+      <svg viewBox="5 0 296 266" class="absolute inset-0 w-full h-full z-0 overflow-visible">
         <path
           d="M 96.5,0 L 209.5,0 Q 229.5,0 239.5,17.3 L 296,115.7 Q 306,133 296,150.3 L 239.5,248.7 Q 229.5,266 209.5,266 L 96.5,266 Q 76.5,266 66.5,248.7 L 10,150.3 Q 0,133 10,115.7 L 66.5,17.3 Q 76.5,0 96.5,0 Z" 
           fill="${novel.novelColor}" 

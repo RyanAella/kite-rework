@@ -72,7 +72,7 @@ function buildAboutKiteHexHtml(novel) {
   const title = escapeHtml(novel.title ?? "Mehr zu KITE");
   return `
     <div class="relative mx-auto flex h-[26.6cqw] w-[29.6cqw] items-center justify-center">
-      <svg viewBox="0 0 296 266" class="absolute inset-0 z-0 h-full w-full overflow-visible">
+      <svg viewBox="5 0 296 266" class="absolute inset-0 z-0 h-full w-full overflow-visible">
         <path
           d="M 96.5,0 L 209.5,0 Q 229.5,0 239.5,17.3 L 296,115.7 Q 306,133 296,150.3 L 239.5,248.7 Q 229.5,266 209.5,266 L 96.5,266 Q 76.5,266 66.5,248.7 L 10,150.3 Q 0,133 10,115.7 L 66.5,17.3 Q 76.5,0 96.5,0 Z"
           fill="${fill}"
