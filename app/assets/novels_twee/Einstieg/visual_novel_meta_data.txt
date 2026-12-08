@@ -1,0 +1,14 @@
+{
+  "idNumberOfNovel": 13,
+  "titleOfNovel": "Mehr zu KITE",
+  "descriptionOfNovel": "Hier kannst du den Einstiegs-Dialog erneut spielen.",
+  "contextForPrompt": "",
+  "folderName": "Einstieg",
+  "startTalkingPartnerExpression": "NeutralRelaxed",
+  "talkingPartner01" : "Intro",
+  "talkingPartner02" : "",
+  "talkingPartner03" : "",
+  "isKiteNovel": true,
+  "novelColor": "#AA1C02",
+  "novelFrameColor": "#D04C03"
+}
