@@ -81,6 +81,10 @@ def load_sound_map(mapping_path=None):
 
 SOUND_MAP = load_sound_map()
 
+# Characters without images (matches character-info-loader-service.js: None, Player, Info).
+# They never get join events: the app would build empty boxes with invalid asset paths.
+CHARACTERS_WITHOUT_IMAGES = {0, 1, 4}
+
 UMLAUT_CORRECTIONS = {
     'õ': 'ö', 'Õ': 'Ö', '³': 'ü', '÷': 'ö', '▀': 'ä', 'Æ': 'Ä',
     'f³r': 'für', 'F³r': 'Für', 'Gr³ndung': 'Gründung', 'Gr³nder': 'Gründer',
@@ -360,7 +364,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     join_chain = []
     for dialog in dialogs:
         char_id = local_char_map.get(dialog['character'], 10)
-        if char_id not in already_joined:
+        if char_id not in already_joined and char_id not in CHARACTERS_WITHOUT_IMAGES:
             already_joined.add(char_id)
             join_chain.append({
                 'id': None, 'nextId': None, 'eventType': 2,
@@ -580,6 +584,8 @@ def convert_novel(source_dir, append=False):
         if not partner_name:
             continue
         char_id = char_name_to_id.get(partner_name, character_map.get(f'Character{i}', 10))
+        if char_id in CHARACTERS_WITHOUT_IMAGES:
+            continue
         initial_joins.append((char_id, initial_expr if len(initial_joins) == 0 else 10))
     if not initial_joins:
         initial_joins = [(character_map['Character1'], initial_expr)]
