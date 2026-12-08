@@ -419,10 +419,11 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
             'expressionType': dialog['expression']
         })
     
-    # Continue-Link: "[[Zielpassage]]" ohne eigenen Text -> direkte Weiterleitung
-    # an die Zielpassage ohne Auswahl-UI (Unity: Klick = weiter).
+    # Continue-Link: Genau ein Link -> direkte Weiterleitung an die Zielpassage
+    # ohne Auswahl-UI. Unity (KiteNovelConverter.HandleDialogueOptionEvent) baut
+    # nur bei 2+ Links Choice-Events, ein einzelner Link fließt direkt weiter.
     continue_target = None
-    if len(passage_links) == 1 and (passage_links[0]['target'] is None or passage_links[0]['target'] == passage_links[0]['text']):
+    if len(passage_links) == 1:
         continue_target = passage_links[0]['target'] or passage_links[0]['text']
         if dialogs or sound_chain or join_chain:
             for e in reversed(all_events):
