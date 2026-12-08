@@ -352,22 +352,39 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
             'id': None, 'nextId': None, 'eventType': 11, 'character': 0,
             'audioClipToPlay': sfile, 'expressionType': 0
         })
-    if sound_chain:
-        anchor_id = generate_event_id(passage_name, all_events)
-        for idx, sc in enumerate(sound_chain):
-            if idx == 0:
-                sc['id'] = anchor_id
-            else:
-                sc['id'] = generate_event_id(anchor_id + '_S' + str(idx), all_events)
-                sound_chain[idx - 1]['nextId'] = sc['id']
-            all_events.append(sc)
+    # Charakter-Joins: Das Twee-Format kennt kein Join-Makro. Tritt in einer Passage
+    # erstmals ein Charakter auf, der im bisherigen Verlauf (novel-weites all_events)
+    # noch nicht per characterJoin (eventType 2) beigetreten ist, wird am Passagen-Anfang
+    # ein Join-Event eingefuegt (Mimik = Ausdruck seines ersten Dialogs).
+    already_joined = {e['character'] for e in all_events if e.get('eventType') == 2}
+    join_chain = []
+    for dialog in dialogs:
+        char_id = local_char_map.get(dialog['character'], 10)
+        if char_id not in already_joined:
+            already_joined.add(char_id)
+            join_chain.append({
+                'id': None, 'nextId': None, 'eventType': 2,
+                'character': char_id, 'expressionType': dialog['expression']
+            })
 
-    # Basis-ID des ersten Dialog-Events: ohne Sounds wie bisher der Passagen-Name,
-    # mit Sounds stattdessen <Passage>_Dialog (der Passagen-Name ist vom Sound belegt).
-    first_dialog_base = passage_name if not sound_chain else passage_name + '_Dialog'
-    if sound_chain and dialogs:
-        sound_chain[-1]['nextId'] = first_dialog_base
-    
+    # Anker-Kette am Passagen-Anfang: erst Sounds, dann Joins, dann die Dialoge.
+    # Ohne Kette behaelt der erste Dialog den Passagen-Namen als ID (Anker);
+    # sonst bekommen die Ketten-Events den Passagen-Namen, der erste Dialog _Dialog.
+    anchor_chain = sound_chain + join_chain
+    if anchor_chain:
+        anchor_id = generate_event_id(passage_name, all_events)
+        for idx, a in enumerate(anchor_chain):
+            if idx == 0:
+                a['id'] = anchor_id
+            else:
+                a['id'] = generate_event_id(anchor_id + '_X' + str(idx), all_events)
+                anchor_chain[idx - 1]['nextId'] = a['id']
+            all_events.append(a)
+
+    first_dialog_base = passage_name if not anchor_chain else passage_name + '_Dialog'
+    if anchor_chain and dialogs:
+        anchor_chain[-1]['nextId'] = first_dialog_base
+
     # Füge Dialog-Events hinzu
     for i, dialog in enumerate(dialogs):
         if i == 0:
@@ -403,7 +420,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     continue_target = None
     if len(passage_links) == 1 and (passage_links[0]['target'] is None or passage_links[0]['target'] == passage_links[0]['text']):
         continue_target = passage_links[0]['target'] or passage_links[0]['text']
-        if dialogs or sound_chain:
+        if dialogs or sound_chain or join_chain:
             for e in reversed(all_events):
                 if e['id'] == passage_name or e['id'].startswith(passage_name + '_'):
                     e['nextId'] = continue_target
@@ -468,7 +485,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     if passage_has_end:
         # Passagen ohne Dialog-Events (nur >>End<<): End-Event bekommt den Passagen-Namen
         # als ID, damit Choice-Targets (onChoice -> Passagen-Name) via switchTo() aufloesen.
-        if not dialogs and not sound_chain:
+        if not dialogs and not sound_chain and not join_chain:
             end_event_id = generate_event_id(passage_name, all_events)
         else:
             end_event_id = generate_event_id(f"{passage_name}_End", all_events)

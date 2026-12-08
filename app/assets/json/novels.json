@@ -932,11 +932,18 @@
         },
         {
           "id": "Anfang",
-          "nextId": "Anfang_Dialog",
+          "nextId": "Anfang_X1",
           "eventType": 11,
           "character": 0,
           "audioClipToPlay": "TelephoneCall",
           "expressionType": 0
+        },
+        {
+          "id": "Anfang_X1",
+          "nextId": "Anfang_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
         },
         {
           "id": "Anfang_Dialog",
@@ -948,14 +955,21 @@
         },
         {
           "id": "Altes Denken",
-          "nextId": "Altes Denken_1",
+          "nextId": "Altes Denken_Dialog",
+          "eventType": 2,
+          "character": 8,
+          "expressionType": 2
+        },
+        {
+          "id": "Altes Denken_Dialog",
+          "nextId": "Altes Denken_Dialog_1",
           "eventType": 4,
           "character": 7,
           "text": "Das ist doch etwas ganzes anderes.",
           "expressionType": 3
         },
         {
-          "id": "Altes Denken_1",
+          "id": "Altes Denken_Dialog_1",
           "nextId": "OptionsLabel1",
           "eventType": 4,
           "character": 8,
@@ -1568,30 +1582,37 @@
         },
         {
           "id": "Negativ End",
-          "nextId": "Negativ End_1",
+          "nextId": "Negativ End_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "Negativ End_Dialog",
+          "nextId": "Negativ End_Dialog_1",
           "eventType": 4,
           "character": 8,
           "text": "Wir können ja nochmal darüber sprechen.",
           "expressionType": 9
         },
         {
-          "id": "Negativ End_1",
-          "nextId": "Negativ End_2",
+          "id": "Negativ End_Dialog_1",
+          "nextId": "Negativ End_Dialog_2",
           "eventType": 4,
           "character": 1,
           "text": "Ja, mal schauen. Ich melde mich. Bis dann.",
           "expressionType": 10
         },
         {
-          "id": "Negativ End_2",
-          "nextId": "Negativ End_3",
+          "id": "Negativ End_Dialog_2",
+          "nextId": "Negativ End_Dialog_3",
           "eventType": 4,
           "character": 7,
           "text": "Tschüss.",
           "expressionType": 9
         },
         {
-          "id": "Negativ End_3",
+          "id": "Negativ End_Dialog_3",
           "nextId": "Negativ End_End",
           "eventType": 4,
           "character": 8,
@@ -2311,6 +2332,13 @@
         },
         {
           "id": "Anfang",
+          "nextId": "Anfang_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
+        },
+        {
+          "id": "Anfang_Dialog",
           "nextId": "Frage nach HonorarI",
           "eventType": 4,
           "character": 4,
@@ -3270,14 +3298,21 @@
         },
         {
           "id": "Frage nach HonorarII",
-          "nextId": "Frage nach HonorarII_1",
+          "nextId": "Frage nach HonorarII_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "Frage nach HonorarII_Dialog",
+          "nextId": "Frage nach HonorarII_Dialog_1",
           "eventType": 4,
           "character": 1,
           "text": "Mein Honorar liegt bei 2.500 € zzgl. USt.",
           "expressionType": 10
         },
         {
-          "id": "Frage nach HonorarII_1",
+          "id": "Frage nach HonorarII_Dialog_1",
           "nextId": "OptionsLabel27",
           "eventType": 4,
           "character": 12,
@@ -5549,6 +5584,13 @@
         },
         {
           "id": "Willkommen",
+          "nextId": "Willkommen_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
+        },
+        {
+          "id": "Willkommen_Dialog",
           "nextId": "Anfang",
           "eventType": 4,
           "character": 4,
@@ -5557,22 +5599,29 @@
         },
         {
           "id": "Abschluss",
-          "nextId": "Abschluss_1",
+          "nextId": "Abschluss_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "Abschluss_Dialog",
+          "nextId": "Abschluss_Dialog_1",
           "eventType": 4,
           "character": 9,
           "text": "Ja, lassen Sie uns im Kontakt bleiben.",
           "expressionType": 9
         },
         {
-          "id": "Abschluss_1",
-          "nextId": "Abschluss_2",
+          "id": "Abschluss_Dialog_1",
+          "nextId": "Abschluss_Dialog_2",
           "eventType": 4,
           "character": 1,
           "text": "Gerne, danke Ihnen. Bis bald.",
           "expressionType": 10
         },
         {
-          "id": "Abschluss_2",
+          "id": "Abschluss_Dialog_2",
           "nextId": "Abschluss_End",
           "eventType": 4,
           "character": 9,
@@ -6739,6 +6788,13 @@
         },
         {
           "id": "Anfang",
+          "nextId": "Anfang_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
+        },
+        {
+          "id": "Anfang_Dialog",
           "nextId": "Weiter",
           "eventType": 4,
           "character": 4,
@@ -10095,6 +10151,13 @@
         },
         {
           "id": "Weiter III",
+          "nextId": "Weiter III_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "Weiter III_Dialog",
           "nextId": "OptionsLabel92",
           "eventType": 4,
           "character": 1,
@@ -10310,11 +10373,18 @@
         },
         {
           "id": "Anfang",
-          "nextId": "Anfang_Dialog",
+          "nextId": "Anfang_X1",
           "eventType": 11,
           "character": 0,
           "audioClipToPlay": "TelephoneCall",
           "expressionType": 0
+        },
+        {
+          "id": "Anfang_X1",
+          "nextId": "Anfang_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
         },
         {
           "id": "Anfang_Dialog",
@@ -10870,6 +10940,13 @@
         },
         {
           "id": "Selbstvorstellung",
+          "nextId": "Selbstvorstellung_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "Selbstvorstellung_Dialog",
           "nextId": "Fragebogen",
           "eventType": 4,
           "character": 1,
@@ -11022,6 +11099,13 @@
         },
         {
           "id": "Anfang",
+          "nextId": "Anfang_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
+        },
+        {
+          "id": "Anfang_Dialog",
           "nextId": "Angesprochen",
           "eventType": 4,
           "character": 4,
@@ -11052,14 +11136,21 @@
         },
         {
           "id": "Artikel Ende",
-          "nextId": "Artikel Ende_1",
+          "nextId": "Artikel Ende_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "Artikel Ende_Dialog",
+          "nextId": "Artikel Ende_Dialog_1",
           "eventType": 4,
           "character": 5,
           "text": "Danke für das Gespräch und Ihre Zeit. Ich freue mich auf Ihre Rückmeldung und melde mich, sobald der Artikel fertig ist.",
           "expressionType": 9
         },
         {
-          "id": "Artikel Ende_1",
+          "id": "Artikel Ende_Dialog_1",
           "nextId": "Artikel Ende_End",
           "eventType": 4,
           "character": 1,
@@ -12834,6 +12925,13 @@
         },
         {
           "id": "Anfang",
+          "nextId": "Anfang_Dialog",
+          "eventType": 2,
+          "character": 4,
+          "expressionType": 10
+        },
+        {
+          "id": "Anfang_Dialog",
           "nextId": "Weiter",
           "eventType": 4,
           "character": 4,
@@ -13295,14 +13393,21 @@
         },
         {
           "id": "End: Neutral",
-          "nextId": "End: Neutral_1",
+          "nextId": "End: Neutral_Dialog",
+          "eventType": 2,
+          "character": 1,
+          "expressionType": 10
+        },
+        {
+          "id": "End: Neutral_Dialog",
+          "nextId": "End: Neutral_Dialog_1",
           "eventType": 4,
           "character": 6,
           "text": "Wenn Sie das sagen. Also, wenn Sie mir eine Selbstauskunft zuschicken, setze ich Sie auf die Liste der positiven Bewerber*innen. Ich melde mich in ein paar Tagen, ob es klappt.",
           "expressionType": 11
         },
         {
-          "id": "End: Neutral_1",
+          "id": "End: Neutral_Dialog_1",
           "nextId": "End: Positiv-Neutral",
           "eventType": 4,
           "character": 1,
