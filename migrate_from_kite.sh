@@ -91,6 +91,25 @@ for entry in "${BRANCHES[@]}"; do
   cp -r "$KITE_REPO/Assets/_AudioResources/." app/assets/AudioResources/
   find app/assets/AudioResources -name '*.meta' -delete
 
+  # Hintergrund-Bilder normalisieren: App erwartet <Novel>_BG.png. GitHub Pages ist
+  # case-sensitiv, Unity liefert teils *_bg.png; ausserdem fehlen einigen Novels
+  # eigene Hintergründe (Unity nutzt dort Szenen-Prefabs) -> Fallback kopieren.
+  for bg in app/assets/Images/Background/*_bg.png; do
+    [ -e "$bg" ] || continue
+    mv "$bg" "$(echo "$bg" | sed 's/_bg\.png$/_BG.png/')"
+  done
+  for d in app/assets/novels_twee/*/; do
+    n="$(basename "$d")"
+    [ -f "app/assets/Images/Background/${n}_BG.png" ] && continue
+    for fallback in Hilfeplanung_BG Einstieg_BG Bank_BG; do
+      if [ -f "app/assets/Images/Background/${fallback}.png" ]; then
+        cp "app/assets/Images/Background/${fallback}.png" "app/assets/Images/Background/${n}_BG.png"
+        echo "  Hinweis: kein ${n}_BG.png vorhanden - Fallback: ${fallback}.png"
+        break
+      fi
+    done
+  done
+
   # --- 4. Novels importieren ---
   import_all_novels
 

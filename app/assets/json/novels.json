@@ -916,7 +916,7 @@
       "disablePauseMenu": true
     },
     {
-      "name": "2",
+      "name": "Eltern",
       "title": "Eltern informieren",
       "description": "Du hast dich entschieden, ein Unternehmen zu gründen, und teilst das nun deinen Eltern mit.",
       "context": "Es ist das Gespräch einer Gründerin, mit ihrer Mutter. Sie hat sich gründlich informiert und hat sich entschlossen, ein Unternehmen zu gründen. Sie ruft nun ihre Eltern an, um ihnen von dem Gründungsvorhaben zu berichten.",
@@ -6723,7 +6723,7 @@
       "isKiteNovel": true
     },
     {
-      "name": "Kreditantrag",
+      "name": "Bank",
       "title": "Kredit beantragen",
       "description": "Du hast heute einen Banktermin, um einen Kredit zu beantragen.",
       "context": "Es ist das Gespräch einer Gründerin mit einem Bankmitarbeiter. Es geht um einen Kredit. Die Gründerin hat sich gut vorbereitet und hofft Informationen über den Kredit zu erhalten.",
@@ -6734,7 +6734,7 @@
           "id": "InitialCharacterJoinsEvent001",
           "nextId": "Anfang",
           "eventType": 2,
-          "character": 10,
+          "character": 11,
           "expressionType": 10
         },
         {
@@ -6749,7 +6749,7 @@
           "id": "Alleinige Gründerin",
           "nextId": "OptionsLabel1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, das ist nur Teil der Risikoabwägung, die wir hier machen müssen. Was passiert, wenn Sie in eine Krise kommen? Also, Sie wissen ja, was Covid mit Selbstständigen gemacht hat.",
           "expressionType": 2
         },
@@ -6782,7 +6782,7 @@
           "id": "Anpassungsfähigkeit",
           "nextId": "OptionsLabel2",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Verstehe. Aber wie stellen Sie sicher, dass Ihre Investitionen in Marktanalysen nicht zu einer übermäßigen Belastung Ihrer Ressourcen führen und sich negativ auf Ihre Rentabilität auswirken?",
           "expressionType": 6
         },
@@ -6815,7 +6815,7 @@
           "id": "Aufgabenverteilung Nachfrage",
           "nextId": "OptionsLabel3",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Sie haben sich wirklich Mühe gegeben. Ich habe hier Frauen sitzen, die setzen eher auf ihr Aussehen.",
           "expressionType": 8
         },
@@ -6848,7 +6848,7 @@
           "id": "Bestimmter Ton",
           "nextId": "OptionsLabel4",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Sie tun es zwar wieder, aber okay. Sie haben mit einem Finanzberater gesprochen, aber sonst machen Sie das als Frau alleine, richtig?",
           "expressionType": 6
         },
@@ -6890,7 +6890,7 @@
           "id": "Bestätigugnsverzerrung",
           "nextId": "OptionsLabel5",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Wenn Sie meinen. Also, ich höre raus, dass Sie das Geschäft als Frau alleine führen, richtig?",
           "expressionType": 5
         },
@@ -6932,7 +6932,7 @@
           "id": "Businessplan Risiken",
           "nextId": "OptionsLabel6",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Okay, dann mal ehrlich, was sehen Sie denn so als die größte Schwachstelle in Ihrem Geschäft?",
           "expressionType": 5
         },
@@ -6965,7 +6965,7 @@
           "id": "Businessplan allein",
           "nextId": "OptionsLabel7",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ist doch schön, Hilfe zu haben. Warum regen Sie sich da so auf?",
           "expressionType": 0
         },
@@ -6998,7 +6998,7 @@
           "id": "Businessplan befragen",
           "nextId": "Businessplan solide",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, ich schaue da gerade nochmal durch...",
           "expressionType": 2
         },
@@ -7006,7 +7006,7 @@
           "id": "Businessplan da",
           "nextId": "OptionsLabel8",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Okay, aber abgesehen davon machen Sie das als Frau allein, oder?",
           "expressionType": 6
         },
@@ -7056,7 +7056,7 @@
           "id": "Businessplan solide_Dialog",
           "nextId": "OptionsLabel9",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ihr Plan sieht gut aus, und Sie wirken sehr überzeugt. Füllen Sie einfach die Formulare aus und schicken Sie sie uns, dann passt alles.",
           "expressionType": 10
         },
@@ -7089,7 +7089,7 @@
           "id": "Bürgschaft",
           "nextId": "OptionsLabel10",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ah, wahrscheinlich Ihr Partner?",
           "expressionType": 9
         },
@@ -7140,7 +7140,7 @@
           "id": "Bürgschaft Annahme",
           "nextId": "OptionsLabel11",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Oh, klar. Entschuldigung, ich habe das nicht böse gemeint. Ich meine, es ist ja schon normaler an einen Partner zu denken, der so als Brötchenverdiener die Frau unterstützt.",
           "expressionType": 0
         },
@@ -7182,7 +7182,7 @@
           "id": "Bürgschaft Partner",
           "nextId": "OptionsLabel12",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ihr Partner steht ja wirklich hinter Ihnen und übernimmt sogar die Bürgschaft. Da können Sie sich wirklich glücklich schätzen einen richtigen Mann an der Seite zu haben! Wir brauchen das nur noch schriftlich.",
           "expressionType": 8
         },
@@ -7215,7 +7215,7 @@
           "id": "Coaching",
           "nextId": "OptionsLabel13",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Sie wollen also viel Geld von uns. Das ist eine Verpflichtung. Ich höre raus, dass Sie das Geschäft als Frau alleine führen, richtig?",
           "expressionType": 6
         },
@@ -7257,7 +7257,7 @@
           "id": "Community",
           "nextId": "OptionsLabel14",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das heißt, Sie machen auch Social Media Marketing?",
           "expressionType": 6
         },
@@ -7290,7 +7290,7 @@
           "id": "Community II",
           "nextId": "OptionsLabel15",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das ist eine verbreitete Strategie, aber die richtige Zielgruppe zu finden und zu halten, ist nicht ohne.",
           "expressionType": 3
         },
@@ -7323,7 +7323,7 @@
           "id": "Danke",
           "nextId": "OptionsLabel16",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gerne. So, Sie haben mit einem Finanzberater gesprochen, aber ansonsten stehen Sie als Frau alleine in diesem Geschäft. Ja?",
           "expressionType": 9
         },
@@ -7365,7 +7365,7 @@
           "id": "Dauer",
           "nextId": "Dauer_1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Vor einer persönlichen Bürgschaft sollten die Folgen einer Insolvenz beim Unternehmen genau geprüft werden. Besprechen Sie das lieber nochmal zu Hause. Dann kann das bis zu vier Wochen dauern.",
           "expressionType": 3
         },
@@ -7373,7 +7373,7 @@
           "id": "Dauer_1",
           "nextId": "OptionsLabel17",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gründen Sie allein?",
           "expressionType": 5
         },
@@ -7415,7 +7415,7 @@
           "id": "End Neutral",
           "nextId": "OptionsLabel18",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ich hoffe, Sie wissen, worauf Sie sich einlassen. Wir werden Ihren Antrag prüfen, aber ich kann Ihnen keine Garantie geben, dass das klappt.",
           "expressionType": 3
         },
@@ -7448,7 +7448,7 @@
           "id": "End Neutral Geschäftspartner",
           "nextId": "OptionsLabel19",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, also Ihr Businessplan ist an sich zwar gut, aber schärfen Sie trotzdem Ihr Exposé. Lassen Sie ruhig Ihren Geschäftspartner einen Blick darauf werfen. Wir werden Ihren Antrag prüfen, aber ich kann Ihnen keine Garantie geben, dass das klappt.",
           "expressionType": 6
         },
@@ -7481,7 +7481,7 @@
           "id": "End Neutral Geschäftspartnerin",
           "nextId": "OptionsLabel20",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, der Businessplan ist okay, aber feilen Sie noch am Exposé. Lassen Sie Ihre Partnerin mal drüber schauen. Wir prüfen das, aber garantieren kann ich nichts.",
           "expressionType": 6
         },
@@ -7514,7 +7514,7 @@
           "id": "End Neutral II",
           "nextId": "End Neutral II_End",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gerne und auf Wiedersehen.",
           "expressionType": 10
         },
@@ -7528,7 +7528,7 @@
           "id": "End Positiv Geschäftspartner",
           "nextId": "OptionsLabel21",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also Ihr Businessplan sieht gut aus. Mit einem Partner an Ihrer Seite fühle ich mich auch besser. Bitte die Formulare ausfüllen und uns schicken, dann passt das.",
           "expressionType": 9
         },
@@ -7561,7 +7561,7 @@
           "id": "End Positiv Geschäftspartnerin",
           "nextId": "OptionsLabel22",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also Ihr Businessplan sieht gut aus. Mit einer Geschäftspartnerin habe ich auch ein besseres Gefühl bei der Sache. Füllen Sie bitte noch diese Formulare aus und schicken Sie uns die zu, dann sollte alles passen.",
           "expressionType": 9
         },
@@ -7594,7 +7594,7 @@
           "id": "End Positiv II",
           "nextId": "End Positiv II_End",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gerne und auf Wiedersehen.",
           "expressionType": 9
         },
@@ -7608,7 +7608,7 @@
           "id": "Entscheidungen Alleine",
           "nextId": "OptionsLabel23",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Klingt fast ein bisschen aggressiv? Mein Rat: Versuchen Sie es doch mal mit einem freundlicheren Ton.",
           "expressionType": 0
         },
@@ -7641,7 +7641,7 @@
           "id": "Erneuter Termin",
           "nextId": "OptionsLabel24",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Genau, vor der Übernahme einer persönlichen Bürgschaft sollten die Folgen einer Insolvenz beim Unternehmen genau geprüft werden. Das können Sie dann aber zuhause nochmal besprechen.",
           "expressionType": 9
         },
@@ -7674,7 +7674,7 @@
           "id": "Erneuter Termin II",
           "nextId": "OptionsLabel25",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Und dann sehen wir uns vielleicht wieder. Ah, gründen Sie eigentlich alleine?",
           "expressionType": 5
         },
@@ -7716,7 +7716,7 @@
           "id": "Experte ausreichen II",
           "nextId": "OptionsLabel26",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Besonders bei Neugründungen in wirtschaftlich unsicheren Zeiten oder in Branchen mit hohem Wettbewerb ist es ratsam, zunächst mit einem kleineren Kredit zu starten, um die finanzielle Belastung zu minimieren und das Risiko eines Scheiterns zu reduzieren.",
           "expressionType": 2
         },
@@ -7749,7 +7749,7 @@
           "id": "Experte ausreichend",
           "nextId": "Experte ausreichen II",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Nun gut. Vielleicht sollten Sie noch einmal darüber nachdenken, den Betrag zu reduzieren. Es könnte klüger sein, sich nicht zu übernehmen.",
           "expressionType": 3
         },
@@ -7757,7 +7757,7 @@
           "id": "Faire Aufgabenaufteilung",
           "nextId": "OptionsLabel27",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das ist ja interessant, dass Sie das so machen.",
           "expressionType": 8
         },
@@ -7790,7 +7790,7 @@
           "id": "Faire Aufgabenaufteilung II",
           "nextId": "OptionsLabel28",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Schön zu hören, dass Sie tatsächlich aktiv mitarbeiten und nicht nur ein Aushängeschild sind.",
           "expressionType": 9
         },
@@ -7823,7 +7823,7 @@
           "id": "Finanzangelegenheiten",
           "nextId": "OptionsLabel29",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Nun ja, Frauen haben oft nicht das nötige Verständnis für komplexe Finanzangelegenheiten.",
           "expressionType": 10
         },
@@ -7856,7 +7856,7 @@
           "id": "Finanzberater",
           "nextId": "OptionsLabel30",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ah, verstehe. Und dieser Finanzberater, war das jemand aus Ihrem persönlichen Netzwerk oder eine professionelle Beratungsstelle?",
           "expressionType": 5
         },
@@ -7897,7 +7897,7 @@
           "id": "Finanzierung_Dialog",
           "nextId": "OptionsLabel31",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Die ganze Finanzierung... haben Sie das selber durchgerechnet? Oder hatten Sie da Hilfe?",
           "expressionType": 5
         },
@@ -7938,7 +7938,7 @@
           "id": "Geplant_Dialog",
           "nextId": "OptionsLabel32",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ah, ja. Gut, ich kann ja auch unmögliches alles im Kopf haben.",
           "expressionType": 9
         },
@@ -7971,7 +7971,7 @@
           "id": "Geschlechterstereotypen",
           "nextId": "OptionsLabel33",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, an sich schon. Also, zu ihrem Kreditantrag. Was ich jetzt so höre, ist, dass Sie da alleine stehen als Frau in diesem Geschäft. Ja?",
           "expressionType": 5
         },
@@ -8013,7 +8013,7 @@
           "id": "Geschlechtsunabhängig",
           "nextId": "OptionsLabel34",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, natürlich. Das war auch nur eine Redewendung und nicht böse gemeint.",
           "expressionType": 0
         },
@@ -8046,7 +8046,7 @@
           "id": "Geschäftspartner",
           "nextId": "OptionsLabel35",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Habe ich's mir doch gedacht, dass Sie einen Mann an der Seite haben! Sie sollten aber auch bereit sein, Verantwortung und Arbeit zu übernehmen und nicht nur ihm alles überlassen.",
           "expressionType": 8
         },
@@ -8079,7 +8079,7 @@
           "id": "Geschäftspartner Nachfrage",
           "nextId": "OptionsLabel36",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Na, der Businessplan ist ziemlich gut geschrieben und zeigt, dass ordentlich recherchiert wurde.",
           "expressionType": 8
         },
@@ -8112,7 +8112,7 @@
           "id": "Geschäftspartner Nachfrage II",
           "nextId": "OptionsLabel37",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "So ein reines Frauen-Team in der Geschäftsführung kann schon schwierig sein. Ich denke da an möglichen Zickenkrieg und viel Klatsch und Tratsch.",
           "expressionType": 0
         },
@@ -8145,7 +8145,7 @@
           "id": "Geschäftspartnerin",
           "nextId": "OptionsLabel38",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ach, ein richtiges Frauen-Team also? Das ist aber mutig von Ihnen.",
           "expressionType": 0
         },
@@ -8178,7 +8178,7 @@
           "id": "Geschäftspartnerin Nachfrage",
           "nextId": "OptionsLabel39",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das kann in der Geschäftsführung schon schwierig sein. Ich denke da an möglichen Zickenkrieg und viel Klatsch und Tratsch.",
           "expressionType": 6
         },
@@ -8211,7 +8211,7 @@
           "id": "Herzensangelegenheit",
           "nextId": "OptionsLabel40",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Und was könnte bei Ihrem Herzensprojekt so ein Schwachpunkt sein?",
           "expressionType": 5
         },
@@ -8244,7 +8244,7 @@
           "id": "Heteronormatitivät II",
           "nextId": "OptionsLabel41",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Und zum Kreditantrag: Ich brauche dann noch die schriftliche Bestätigung für die Bürgschaft. Dann können wir weitermachen.",
           "expressionType": 10
         },
@@ -8277,7 +8277,7 @@
           "id": "Heteronormativität",
           "nextId": "OptionsLabel42",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, schon, aber wie gesagt, ist das ja eher die Norm. Es war nicht meine Absicht, stereotype Annahmen zu machen.",
           "expressionType": 9
         },
@@ -8310,7 +8310,7 @@
           "id": "Hilfe",
           "nextId": "OptionsLabel43",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Wer hat Ihnen da geholfen?",
           "expressionType": 5
         },
@@ -8343,7 +8343,7 @@
           "id": "Internalisiert Geschäftspartner A",
           "nextId": "OptionsLabel44",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also, ich weiß ja nicht...",
           "expressionType": 6
         },
@@ -8376,7 +8376,7 @@
           "id": "Internalisiert Geschäftspartner B",
           "nextId": "OptionsLabel45",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, also es war wirklich nicht böse gemeint.",
           "expressionType": 9
         },
@@ -8409,7 +8409,7 @@
           "id": "Internalisiert Geschäftspartnerin A",
           "nextId": "OptionsLabel46",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also, ich weiß ja nicht...",
           "expressionType": 3
         },
@@ -8442,7 +8442,7 @@
           "id": "Internalisiert Geschäftspartnerin B",
           "nextId": "OptionsLabel47",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, also es war wirklich nicht böse gemeint.",
           "expressionType": 9
         },
@@ -8475,7 +8475,7 @@
           "id": "Kaffee",
           "nextId": "OptionsLabel48",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Möchten Sie dazu Zucker oder Milch?",
           "expressionType": 9
         },
@@ -8526,7 +8526,7 @@
           "id": "Kein Risiko",
           "nextId": "OptionsLabel49",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das ist das Problem, dass Sie das offenbar nicht sehen. Da müssen Sie sich schon auch ein bisschen vorbereiten.",
           "expressionType": 6
         },
@@ -8559,7 +8559,7 @@
           "id": "Keine Sorge",
           "nextId": "OptionsLabel50",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Sie sind ja selbstbewusst.",
           "expressionType": 0
         },
@@ -8592,7 +8592,7 @@
           "id": "Konsruktiv",
           "nextId": "OptionsLabel51",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also das war eigentlich ein Kompliment an Sie, aber nun gut.",
           "expressionType": 3
         },
@@ -8625,7 +8625,7 @@
           "id": "Kreditantrag",
           "nextId": "OptionsLabel52",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also, wenn ich das richtig verstehe, führen Sie das Geschäft alleine, oder?",
           "expressionType": 5
         },
@@ -8667,7 +8667,7 @@
           "id": "Kreditantrag B",
           "nextId": "OptionsLabel53",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Okay, dass was ich jetzt so höre, ist, dass da als Frau allein in der Branche unterwegs sind? Ja?",
           "expressionType": 5
         },
@@ -8709,7 +8709,7 @@
           "id": "Loyalität",
           "nextId": "OptionsLabel54",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Nicht schlecht, das läuft ja bei Cafés und Supermärkten auch gut mit Treuepunkten oder Stempelkarten.",
           "expressionType": 9
         },
@@ -8742,7 +8742,7 @@
           "id": "Marketing-Expertin",
           "nextId": "OptionsLabel55",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gut, da haben Sie immerhin eine Expertin an Bord. Aber Sie sind trotzdem allein als Frau in dem Bereich, oder?>>--<<",
           "expressionType": 6
         },
@@ -8792,7 +8792,7 @@
           "id": "Möglichkeiten_Dialog",
           "nextId": "OptionsLabel56",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "70.000 € ist schon eine Hausnummer. Schauen Sie sich das nochmal an und schärfen Sie das Exposé nochmal.",
           "expressionType": 6
         },
@@ -8825,7 +8825,7 @@
           "id": "Nachfrage",
           "nextId": "OptionsLabel57",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Wenn ich hier so in die Tabelle gucke, was es so gibt... Zuschüsse, Darlehen, und so weiter. Im Moment sehe ich Sie da nicht. Also da habe ich wenige Möglichkeiten.",
           "expressionType": 2
         },
@@ -8858,7 +8858,7 @@
           "id": "Nachfrage Internalisiert",
           "nextId": "OptionsLabel58",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Männer und Frauen gehen Dinge oft anders an. Männer haben oft eine natürliche Begabung für Zahlen.",
           "expressionType": 9
         },
@@ -8891,7 +8891,7 @@
           "id": "Nebenberuflich",
           "nextId": "OptionsLabel59",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gut, das klingt vernünftig. Eine solide finanzielle Basis ist wichtig, um den Kredit zurückzahlen zu können.",
           "expressionType": 9
         },
@@ -8924,7 +8924,7 @@
           "id": "Nebenberuflich II",
           "nextId": "OptionsLabel60",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Und, haben Sie schon etwas unternommen, um den langfristigen Erfolg sicherzustellen?",
           "expressionType": 5
         },
@@ -8965,7 +8965,7 @@
           "id": "Nebenberuflich III_Dialog",
           "nextId": "Nebenberuflich III_Dialog_1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Kundschaft an sich binden ist natürlich super!",
           "expressionType": 8
         },
@@ -8973,7 +8973,7 @@
           "id": "Nebenberuflich III_Dialog_1",
           "nextId": "OptionsLabel61",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Wie genau wollen Sie das denn anstellen?",
           "expressionType": 5
         },
@@ -9006,7 +9006,7 @@
           "id": "Nicht ernst",
           "nextId": "OptionsLabel62",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ach so? Es wäre besser, wenn Sie einfach ernst antworten würden.",
           "expressionType": 3
         },
@@ -9039,7 +9039,7 @@
           "id": "Nicht keine",
           "nextId": "Nicht keine II",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das stimmt!",
           "expressionType": 8
         },
@@ -9047,7 +9047,7 @@
           "id": "Nicht keine II",
           "nextId": "OptionsLabel63",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Trotzdem sind 70.000 € eine ordentliche Summe. Schauen Sie sich das nochmal an und schärfen Sie das Exposé nochmal.",
           "expressionType": 6
         },
@@ -9080,7 +9080,7 @@
           "id": "Nicht schlecht",
           "nextId": "Businessplan solide",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das hört sich wirklich nicht schlecht an.",
           "expressionType": 9
         },
@@ -9088,7 +9088,7 @@
           "id": "Nächste Schritte",
           "nextId": "OptionsLabel64",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Füllen Sie einfach den Kreditantrag aus. Nach der Bonitätsprüfung bekommen Sie entweder ein Angebot oder eine Ablehnung.",
           "expressionType": 9
         },
@@ -9121,7 +9121,7 @@
           "id": "OK, weiter",
           "nextId": "OptionsLabel65",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Also, Sie müssen mir dann noch die schriftliche Bestätigung für die Bürgschaft zukommen lassen.",
           "expressionType": 9
         },
@@ -9154,7 +9154,7 @@
           "id": "Planung",
           "nextId": "Möglichkeiten",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Da müssten Sie nochmal genauer ran, vor allem wegen der Summe.",
           "expressionType": 6
         },
@@ -9162,7 +9162,7 @@
           "id": "Produkte",
           "nextId": "OptionsLabel66",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das klingt nach einem guten Schritt in Richtung Kostenoptimierung. Wie gehen Sie mit Risiken wie Konkurrenz oder Marktschwankungen um?",
           "expressionType": 9
         },
@@ -9195,7 +9195,7 @@
           "id": "Professionell",
           "nextId": "OptionsLabel67",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ah, ein professioneller Finanzberater also. Und was sagt Ihr Ehemann dazu?",
           "expressionType": 6
         },
@@ -9237,7 +9237,7 @@
           "id": "Professionell II",
           "nextId": "OptionsLabel68",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Kann ja sein, dass Sie nur einen Freund nach Tipps gefragt haben. Aber gut, dass es jemand Professionelles war. Und was sagt Ihr Ehemann dazu?",
           "expressionType": 6
         },
@@ -9279,7 +9279,7 @@
           "id": "Reaktion Businessplan",
           "nextId": "OptionsLabel69",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Wir sehen oft, dass Frauen es schwerer haben, sich in der Geschäftswelt durchzusetzen. Haben Sie darüber nachgedacht, den Betrag zu reduzieren? Es könnte Ihnen helfen, sich weniger zu übernehmen.",
           "expressionType": 5
         },
@@ -9312,7 +9312,7 @@
           "id": "Reaktion Zuversichtlich",
           "nextId": "Reaktion Zuversichtlich_1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Aber es ist schon wichtig, realistisch zu sein. Eine Freundin wollte auch gründen und ich habe gesehen, wie schwierig es sein kann, als Frau in der Geschäftswelt Fuß zu fassen.",
           "expressionType": 5
         },
@@ -9320,7 +9320,7 @@
           "id": "Reaktion Zuversichtlich_1",
           "nextId": "OptionsLabel70",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Vielleicht sollten Sie einen kleineren Kredit beantragen, um das Risiko zu minimieren.",
           "expressionType": 3
         },
@@ -9353,7 +9353,7 @@
           "id": "Realistischere Risiken",
           "nextId": "OptionsLabel71",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, das stimmt, aber Sie sind schon eher optimistisch unterwegs, nicht?",
           "expressionType": 5
         },
@@ -9386,7 +9386,7 @@
           "id": "Redewendung Erklärung",
           "nextId": "OptionsLabel72",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Stimmt, das ist mir noch gar nicht so aufgefallen, aber um nochmal auf den Kreditantrag zu kommen. Sie müssen mir noch die schriftliche Bestätigung für die Bürgschaft zukommen lassen.",
           "expressionType": 9
         },
@@ -9419,7 +9419,7 @@
           "id": "Schwachpunkt",
           "nextId": "OptionsLabel73",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ja, wissen Sie, das ist alles jetzt nicht so einfach wie Sie sich das vorstellen. Wir müssten uns das schon nochmal ein bisschen genauer angucken.",
           "expressionType": 6
         },
@@ -9452,7 +9452,7 @@
           "id": "Schwachstelle",
           "nextId": "OptionsLabel74",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das ist ja interessant. Weil ich fragte gerade nach einem Schwachpunkt und Sie sagen expandieren. Das wäre jetzt gar nicht so der Schwachpunkt für mich, aber okay.",
           "expressionType": 0
         },
@@ -9485,7 +9485,7 @@
           "id": "Selbst",
           "nextId": "OptionsLabel75",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Alleine als Frau? Und da sind Sie sich sicher, dass das so alles in Ordnung ist?",
           "expressionType": 4
         },
@@ -9518,7 +9518,7 @@
           "id": "Selbstbewusst",
           "nextId": "OptionsLabel76",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gut, dass Sie sich mit einem Finanzberater zusammengesetzt haben. Aber wie ich das jetzt verstehe, stehen Sie als Frau in diesem Geschäft alleine da, oder?",
           "expressionType": 5
         },
@@ -9560,7 +9560,7 @@
           "id": "Seminar",
           "nextId": "OptionsLabel77",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Schön, dass Sie Ihre Weiterbildung selbst in die Hand genommen haben. Aber wie ich das höre, sind Sie da als Frau in dem Geschäft auf sich gestellt, oder?",
           "expressionType": 5
         },
@@ -9602,7 +9602,7 @@
           "id": "Sexistisch",
           "nextId": "OptionsLabel78",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ich bin schon lange in dieser Branche und habe meine Erfahrungen gemacht. Ich glaube nicht, dass meine Aussage sexistisch war.",
           "expressionType": 3
         },
@@ -9644,7 +9644,7 @@
           "id": "Sexistische Klischees Geschäftspartner",
           "nextId": "OptionsLabel79",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ich bin mit vielen Frauen befreundet! Da bin ich doch nicht sexistisch!",
           "expressionType": 3
         },
@@ -9677,7 +9677,7 @@
           "id": "Sexistische Klischees Geschäftspartnerin",
           "nextId": "OptionsLabel80",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ich bin mit vielen Frauen befreundet! Da bin ich doch nicht sexistisch!",
           "expressionType": 3
         },
@@ -9710,7 +9710,7 @@
           "id": "Sicherheiten",
           "nextId": "OptionsLabel81",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Eigentlich ist es ganz schön, dass Sie so selbstbewusst sind. Aber was genau haben Sie als Sicherheit, um den Kredit zurückzuzahlen?",
           "expressionType": 9
         },
@@ -9751,7 +9751,7 @@
           "id": "Verweis Businessplan_Dialog",
           "nextId": "OptionsLabel82",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Hm, Sie benötigen den Kredit für Ihre Unternehmensgründung, oder? Da haben wir keine Datengrundlagen, die uns Gewissheit geben können, dass Sie das Geld zurückzahlen können.",
           "expressionType": 3
         },
@@ -9784,7 +9784,7 @@
           "id": "Verwunderung",
           "nextId": "OptionsLabel83",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ach, Sie dürfen so etwas nicht so eng sehen und jedes Wort auf die Goldwaage legen. Sie sind da schon streng.",
           "expressionType": 9
         },
@@ -9817,7 +9817,7 @@
           "id": "Viele Fragen",
           "nextId": "OptionsLabel84",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Das war jetzt eine kurze Liste an Punkten, die Sie beachten sollten. Wenn das schon zu viel ist, sollten Sie sich fragen, ob eine Firmengründung das Richtige ist.",
           "expressionType": 6
         },
@@ -9858,7 +9858,7 @@
           "id": "Viele Fragen II_Dialog",
           "nextId": "OptionsLabel85",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Gut, das sieht nicht schlecht aus. Aber ich höre raus, dass Sie als Frau allein dastehen in dem Geschäft. Stimmt das?",
           "expressionType": 5
         },
@@ -9900,7 +9900,7 @@
           "id": "Vorurteil Geschäftspartner",
           "nextId": "OptionsLabel86",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ach, Frauen können doch gar nicht anders. Ich höre auch immer wieder, dass Frauen lieber mit Männern befreundet sind. Da gibt es nicht so viel Drama und alles ist deutlich entspannter.",
           "expressionType": 2
         },
@@ -9933,7 +9933,7 @@
           "id": "Vorurteil Geschäftspartnerin",
           "nextId": "OptionsLabel87",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ach, Frauen können doch gar nicht anders. Ich höre auch immer wieder, dass sie besser mit Männern auskommen. Weniger Drama und entspannter.",
           "expressionType": 3
         },
@@ -9966,7 +9966,7 @@
           "id": "Wasser",
           "nextId": "OptionsLabel88",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Mit oder ohne Kohlensäure?",
           "expressionType": 9
         },
@@ -9999,7 +9999,7 @@
           "id": "Weiter",
           "nextId": "OptionsLabel89",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Willkommen. Schön, dass Sie da sind. Setzen Sie sich doch. Kann ich Ihnen etwas zum Trinken anbieten? Wasser, Kaffee?",
           "expressionType": 9
         },
@@ -10049,7 +10049,7 @@
           "id": "Weiter Getränk_Dialog",
           "nextId": "OptionsLabel90",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Hier, bitteschön. So, was kann ich für Sie tun?",
           "expressionType": 10
         },
@@ -10073,7 +10073,7 @@
           "id": "Weiter II",
           "nextId": "OptionsLabel91",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Okay, was kann ich heute für Sie tun?",
           "expressionType": 9
         },
@@ -10121,7 +10121,7 @@
           "id": "Weiter IV",
           "nextId": "Weiter IV_1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Alles klar. Ja, ich habe den Businessplan. Haben Sie auch die restlichen Unterlagen dabei?",
           "expressionType": 10
         },
@@ -10137,7 +10137,7 @@
           "id": "Weiter V",
           "nextId": "Weiter V_1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Vielen Dank. Lassen Sie mich kurz einen Blick darauf werfen. Ah, das sieht wirklich gut aus.",
           "expressionType": 10
         },
@@ -10145,7 +10145,7 @@
           "id": "Weiter V_1",
           "nextId": "OptionsLabel93",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "In Ihrem Businessplan haben Sie Ihre Ziele klar definiert und die Finanzprognosen sind überzeugend. In welcher Höhe möchten Sie denn den Kredit beantragen?",
           "expressionType": 9
         },
@@ -10178,7 +10178,7 @@
           "id": "Weiter VI",
           "nextId": "Weiter VI_1",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Hmm... Das ist ein ziemlich hoher Kredit. Sind Sie sicher, dass Sie den zurückzahlen können? Viele Start-ups haben am Anfang mit unvorhergesehenen Ausgaben und geringeren Einnahmen zu kämpfen.",
           "expressionType": 6
         },
@@ -10186,7 +10186,7 @@
           "id": "Weiter VI_1",
           "nextId": "OptionsLabel94",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Glauben Sie, dass Sie sich gegen die Konkurrenz durchsetzen können? In Ihrem Bereich muss man ja gut verhandeln können...",
           "expressionType": 5
         },
@@ -10219,7 +10219,7 @@
           "id": "Zurück Kreditantrag",
           "nextId": "OptionsLabel95",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Genau, also, Sie müssen mir dann nur die schriftliche Bestätigung für die Bürgschaft zukommen lassen. Dann können wir weiter arbeiten.",
           "expressionType": 10
         },
@@ -10252,7 +10252,7 @@
           "id": "Zustimmung",
           "nextId": "OptionsLabel96",
           "eventType": 4,
-          "character": 10,
+          "character": 11,
           "text": "Ich kann die Details später im Businessplan nachlesen, aber ehrlich gesagt, Ihr Auftritt überzeugt mich nicht ganz. Und Sie machen das alles allein als Frau?",
           "expressionType": 6
         },

@@ -500,13 +500,14 @@ def convert_novel(source_dir, append=False):
     
     # Ermittle Novel-Namen
     folder_name = os.path.basename(os.path.normpath(source_dir))
-    novel_name = metadata.get('folderName', None)
-    if not novel_name:
-        novel_id = metadata.get('idNumberOfNovel', None)
-        if novel_id:
-            novel_name = str(novel_id)
-    if not novel_name:
-        novel_name = folder_name
+    # Novel-Name: Twee-Ordnername (Content-Name, z.B. 'Eltern') statt der numerischen
+    # Unity-ID (idNumberOfNovel). Die App-Konfigs sind ueber Content-Namen geschluesselt:
+    # Background/<Name>_BG.png, interactive-objects-info.json, Charakter-Mapping.
+    # Ordner, deren Name vom App-Config-Namen abweicht:
+    novel_name_overrides = {'Kreditantrag': 'Bank'}
+    novel_name = novel_name_overrides.get(folder_name, folder_name)
+    if metadata.get('folderName') != novel_name:
+        metadata['folderName'] = novel_name
     if 'folderName' not in metadata:
         metadata['folderName'] = novel_name
     
