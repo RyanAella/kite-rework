@@ -1,12 +1,10 @@
 {
   "visualNovels": [
     "_novels_twee/Einstieg",
-    "_novels_twee/Eltern",
-    "_novels_twee/Honorar",
-    "_novels_twee/Investor",
-    "_novels_twee/Kreditantrag",
-    "_novels_twee/Notarin",
-    "_novels_twee/Presse",
-    "_novels_twee/Vermieter"
+    "_novels_twee/AD(H)S",
+    "_novels_twee/Hilfeplanung_Lina",
+    "_novels_twee/Hilfeplanung_Vater",
+    "_novels_twee/Hilfeplanung_Mutter",
+    "_novels_twee/Hilfeplanung_Jonas"
   ]
 }
