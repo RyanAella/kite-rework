@@ -932,6 +932,14 @@
         },
         {
           "id": "Anfang",
+          "nextId": "Anfang_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "TelephoneCall",
+          "expressionType": 0
+        },
+        {
+          "id": "Anfang_Dialog",
           "nextId": "Weiter",
           "eventType": 4,
           "character": 4,
@@ -1570,7 +1578,7 @@
           "id": "Negativ End_1",
           "nextId": "Negativ End_2",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Ja, mal schauen. Ich melde mich. Bis dann.",
           "expressionType": 10
         },
@@ -1608,7 +1616,7 @@
           "id": "Negativ II_1",
           "nextId": "OptionsLabel15",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Dann erzähle ich lieber nicht, dass ich diese Woche noch einen Termin...",
           "expressionType": 10
         },
@@ -1658,7 +1666,7 @@
           "id": "Negativ: Benevolenter Sexismus_1",
           "nextId": "OptionsLabel16",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Dann erzähle ich lieber nicht, dass ich diese Woche noch einen Termin...",
           "expressionType": 10
         },
@@ -1716,7 +1724,7 @@
           "id": "Neutral_2",
           "nextId": "OptionsLabel17",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Danke. Ah, was ich dir auch noch sagen wollte. Ich habe diese Woche noch einen Termin...",
           "expressionType": 10
         },
@@ -1926,7 +1934,7 @@
           "id": "Positiv_2",
           "nextId": "OptionsLabel21",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Danke, das bedeutet mir viel. Übrigens, ich habe diese Woche einen Termin...",
           "expressionType": 10
         },
@@ -2131,7 +2139,7 @@
           "id": "Weiter1",
           "nextId": "OptionsLabel26",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Hallo, Papa. Mir geht es gut. Ist Mama auch da? Ich rufe an, weil ich euch etwas Wichtiges mitteilen möchte.",
           "expressionType": 10
         },
@@ -2171,7 +2179,7 @@
           "id": "Weiter3",
           "nextId": "Weiter3_1",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Ich habe beschlossen, mich selbstständig zu machen und mein eigenes Unternehmen zu gründen.",
           "expressionType": 10
         },
@@ -3264,7 +3272,7 @@
           "id": "Frage nach HonorarII",
           "nextId": "Frage nach HonorarII_1",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Mein Honorar liegt bei 2.500 € zzgl. USt.",
           "expressionType": 10
         },
@@ -5559,7 +5567,7 @@
           "id": "Abschluss_1",
           "nextId": "Abschluss_2",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Gerne, danke Ihnen. Bis bald.",
           "expressionType": 10
         },
@@ -7038,6 +7046,14 @@
         },
         {
           "id": "Businessplan solide",
+          "nextId": "Businessplan solide_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Businessplan solide_Dialog",
           "nextId": "OptionsLabel9",
           "eventType": 4,
           "character": 10,
@@ -7871,6 +7887,14 @@
         },
         {
           "id": "Finanzierung",
+          "nextId": "Finanzierung_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Finanzierung_Dialog",
           "nextId": "OptionsLabel31",
           "eventType": 4,
           "character": 10,
@@ -7904,6 +7928,14 @@
         },
         {
           "id": "Geplant",
+          "nextId": "Geplant_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Geplant_Dialog",
           "nextId": "OptionsLabel32",
           "eventType": 4,
           "character": 10,
@@ -8750,6 +8782,14 @@
         },
         {
           "id": "Möglichkeiten",
+          "nextId": "Möglichkeiten_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Möglichkeiten_Dialog",
           "nextId": "OptionsLabel56",
           "eventType": 4,
           "character": 10,
@@ -8915,14 +8955,22 @@
         },
         {
           "id": "Nebenberuflich III",
-          "nextId": "Nebenberuflich III_1",
+          "nextId": "Nebenberuflich III_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Nebenberuflich III_Dialog",
+          "nextId": "Nebenberuflich III_Dialog_1",
           "eventType": 4,
           "character": 10,
           "text": "Kundschaft an sich binden ist natürlich super!",
           "expressionType": 8
         },
         {
-          "id": "Nebenberuflich III_1",
+          "id": "Nebenberuflich III_Dialog_1",
           "nextId": "OptionsLabel61",
           "eventType": 4,
           "character": 10,
@@ -9693,6 +9741,14 @@
         },
         {
           "id": "Verweis Businessplan",
+          "nextId": "Verweis Businessplan_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Verweis Businessplan_Dialog",
           "nextId": "OptionsLabel82",
           "eventType": 4,
           "character": 10,
@@ -9792,6 +9848,14 @@
         },
         {
           "id": "Viele Fragen II",
+          "nextId": "Viele Fragen II_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "Paper",
+          "expressionType": 0
+        },
+        {
+          "id": "Viele Fragen II_Dialog",
           "nextId": "OptionsLabel85",
           "eventType": 4,
           "character": 10,
@@ -9975,6 +10039,14 @@
         },
         {
           "id": "Weiter Getränk",
+          "nextId": "Weiter Getränk_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "WaterPouring",
+          "expressionType": 0
+        },
+        {
+          "id": "Weiter Getränk_Dialog",
           "nextId": "OptionsLabel90",
           "eventType": 4,
           "character": 10,
@@ -10025,7 +10097,7 @@
           "id": "Weiter III",
           "nextId": "OptionsLabel92",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Ich würde gern einen Kredit für mein Unternehmen beantragen. Den Businessplan habe ich Ihnen schon geschickt.",
           "expressionType": 10
         },
@@ -10057,7 +10129,7 @@
           "id": "Weiter IV_1",
           "nextId": "Weiter V",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Ja, hier sind sie.",
           "expressionType": 10
         },
@@ -10238,6 +10310,14 @@
         },
         {
           "id": "Anfang",
+          "nextId": "Anfang_Dialog",
+          "eventType": 11,
+          "character": 0,
+          "audioClipToPlay": "TelephoneCall",
+          "expressionType": 0
+        },
+        {
+          "id": "Anfang_Dialog",
           "nextId": "Selbstvorstellung",
           "eventType": 4,
           "character": 4,
@@ -10792,7 +10872,7 @@
           "id": "Selbstvorstellung",
           "nextId": "Fragebogen",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Guten Tag, ich rufe an, weil ich mein Unternehmen gerne ins Handelsregister eintragen lassen möchte.",
           "expressionType": 10
         },
@@ -10808,7 +10888,7 @@
           "id": "Termin Ja_1",
           "nextId": "Termin Ja_2",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Das werde ich. Vielen Dank und bis dann!",
           "expressionType": 10
         },
@@ -10871,7 +10951,7 @@
           "id": "Terminänderung_1",
           "nextId": "Terminänderung_2",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Das werde ich. Danke und bis dann!",
           "expressionType": 10
         },
@@ -10982,7 +11062,7 @@
           "id": "Artikel Ende_1",
           "nextId": "Artikel Ende_End",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Ich freue mich auch. Danke, dass Sie sich die Zeit genommen haben, und bis bald!",
           "expressionType": 10
         },
@@ -11279,7 +11359,7 @@
           "id": "Ende Positiv_1",
           "nextId": "Ende Positiv_End",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Danke Ihnen! Bis bald.",
           "expressionType": 10
         },
@@ -11694,7 +11774,7 @@
           "id": "Journalistin_1",
           "nextId": "Unternehmensidee",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Danke, das klingt super! Haben Sie schon eine konkrete Frage für den Artikel?",
           "expressionType": 10
         },
@@ -13225,7 +13305,7 @@
           "id": "End: Neutral_1",
           "nextId": "End: Positiv-Neutral",
           "eventType": 4,
-          "character": 0,
+          "character": 1,
           "text": "Die schicke ich Ihnen so schnell wie möglich zu. Vielen Dank und noch einen schönen Tag.",
           "expressionType": 10
         },

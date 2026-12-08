@@ -58,6 +58,29 @@ def load_expression_map(mapping_path=None):
 
 EXPRESSION_MAP = load_expression_map()
 
+def load_sound_map(mapping_path=None):
+    """Lädt sounds.txt (SoundName:Audiodatei) — Analog zu Unitys SoundMapping.txt,
+    aber mit Dateinamen statt Array-Indizes."""
+    if mapping_path is None:
+        mapping_path = os.path.join(os.path.dirname(__file__), 'app', 'assets', 'mappings', 'sounds.txt')
+        if not os.path.exists(mapping_path):
+            mapping_path = os.path.join(os.path.dirname(__file__), '..', 'app', 'assets', 'mappings', 'sounds.txt')
+    sound_map = {}
+    try:
+        with open(mapping_path, 'r', encoding='utf-8') as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                name, _, value = line.rpartition(':')
+                sound_map[name.strip()] = value.strip()
+        return sound_map
+    except FileNotFoundError as e:
+        print(f"Warnung: sounds.txt nicht geladen: {e}")
+        return {}
+
+SOUND_MAP = load_sound_map()
+
 UMLAUT_CORRECTIONS = {
     'õ': 'ö', 'Õ': 'Ö', '³': 'ü', '÷': 'ö', '▀': 'ä', 'Æ': 'Ä',
     'f³r': 'für', 'F³r': 'Für', 'Gr³ndung': 'Gründung', 'Gr³nder': 'Gründer',
@@ -259,6 +282,8 @@ def process_passage(passage, start_passage):
                     current_text_parts = []
             elif macro_name in ['End', 'Ende']:
                 passage_has_end = True
+            elif macro_name == 'Sound':
+                events.append({'type': 'sound', 'name': macro_value})
             elif macro_name in ['Character1', 'Character2', 'Character3', 'Player', 'Info', 'Notarin']:
                 current_character = macro_name
                 current_expression = EXPRESSION_MAP.get(macro_value or 'NeutralRelaxed', 10)
@@ -302,7 +327,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     passage_name = passage['name']
     
     # Local character map
-    local_char_map = {'Character1': 10, 'Character2': 11, 'Character3': 12, 'Notarin': 10, 'Player': 0, 'Info': 4}
+    local_char_map = {'Character1': 10, 'Character2': 11, 'Character3': 12, 'Notarin': 10, 'Player': 1, 'Info': 4}
     if character_map:
         local_char_map.update(character_map)
     
@@ -311,20 +336,51 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     
     # Trenne die Events nach Typ
     dialogs = [e for e in passage_events if e['type'] == 'dialog']
+    sounds = [e for e in passage_events if e['type'] == 'sound']
+
+    # Sound-Events (eventType 11, >>Sound|Name<<) am Passagen-Anfang abspielen:
+    # Das erste Sound-Event bekommt den Passagen-Namen als ID (Einstiegs-Anker),
+    # der letzte Sound der Kette zeigt auf den ersten Dialog der Passage.
+    sound_chain = []
+    for s in sounds:
+        sname = s['name'] or ''
+        sfile = SOUND_MAP.get(sname) or SOUND_MAP.get(sname[:1].upper() + sname[1:])
+        if not sfile:
+            print(f"Warnung: unbekannter Sound '{sname}' in Passage '{passage_name}' - uebersprungen")
+            continue
+        sound_chain.append({
+            'id': None, 'nextId': None, 'eventType': 11, 'character': 0,
+            'audioClipToPlay': sfile, 'expressionType': 0
+        })
+    if sound_chain:
+        anchor_id = generate_event_id(passage_name, all_events)
+        for idx, sc in enumerate(sound_chain):
+            if idx == 0:
+                sc['id'] = anchor_id
+            else:
+                sc['id'] = generate_event_id(anchor_id + '_S' + str(idx), all_events)
+                sound_chain[idx - 1]['nextId'] = sc['id']
+            all_events.append(sc)
+
+    # Basis-ID des ersten Dialog-Events: ohne Sounds wie bisher der Passagen-Name,
+    # mit Sounds stattdessen <Passage>_Dialog (der Passagen-Name ist vom Sound belegt).
+    first_dialog_base = passage_name if not sound_chain else passage_name + '_Dialog'
+    if sound_chain and dialogs:
+        sound_chain[-1]['nextId'] = first_dialog_base
     
     # Füge Dialog-Events hinzu
     for i, dialog in enumerate(dialogs):
         if i == 0:
-            event_id = passage_name
+            event_id = first_dialog_base
         else:
-            event_id = f"{passage_name}_{i}"
+            event_id = f"{first_dialog_base}_{i}"
         
         event_id = generate_event_id(event_id, all_events)
         
         # Bestimme nextId
         next_id = None
         if i < len(dialogs) - 1:
-            next_id = f"{passage_name}_{i+1}"
+            next_id = f"{first_dialog_base}_{i+1}"
         elif passage_links:
             next_id = f"OptionsLabel{option_counter['next_label']}"
         elif passage_has_end:
@@ -347,7 +403,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     continue_target = None
     if len(passage_links) == 1 and (passage_links[0]['target'] is None or passage_links[0]['target'] == passage_links[0]['text']):
         continue_target = passage_links[0]['target'] or passage_links[0]['text']
-        if dialogs:
+        if dialogs or sound_chain:
             for e in reversed(all_events):
                 if e['id'] == passage_name or e['id'].startswith(passage_name + '_'):
                     e['nextId'] = continue_target
@@ -412,7 +468,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     if passage_has_end:
         # Passagen ohne Dialog-Events (nur >>End<<): End-Event bekommt den Passagen-Namen
         # als ID, damit Choice-Targets (onChoice -> Passagen-Name) via switchTo() aufloesen.
-        if not dialogs:
+        if not dialogs and not sound_chain:
             end_event_id = generate_event_id(passage_name, all_events)
         else:
             end_event_id = generate_event_id(f"{passage_name}_End", all_events)
@@ -455,7 +511,7 @@ def convert_novel(source_dir, append=False):
         metadata['folderName'] = novel_name
     
     # Character-Map
-    character_map = {'Player': 0, 'Info': 4, 'Notarin': 10, 'Character1': 10, 'Character2': 8, 'Character3': 9}
+    character_map = {'Player': 1, 'Info': 4, 'Notarin': 10, 'Character1': 10, 'Character2': 8, 'Character3': 9}
     
     # Abbilde talkingPartner
     for i in range(1, 4):
