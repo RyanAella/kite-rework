@@ -568,15 +568,30 @@ def convert_novel(source_dir, append=False):
     # Konvertiere Passagen in Events
     all_events = []
     
-    # InitialCharacterJoinsEvent
-    expr_type = EXPRESSION_MAP.get(metadata.get('startTalkingPartnerExpression', 'NeutralRelaxed'), 10)
-    all_events.append({
-        'id': 'InitialCharacterJoinsEvent001',
-        'nextId': start_passage,
-        'eventType': 2,
-        'character': character_map['Character1'],
-        'expressionType': expr_type
-    })
+    # InitialCharacterJoinsEvents: Unity zeigt alle talkingPartner aus den Metadaten
+    # (talkingPartner01-03) von Novel-Start an (NovelImageController setzt die
+    # Charakter-Container vorab, characterJoin-Events sind dort visuell ein No-Op).
+    # Fuer jeden talkingPartner wird daher ein Join-Event erzeugt, verkettet:
+    # InitialCharacterJoinsEvent001 -> 002 -> ... -> Start-Passage.
+    initial_expr = EXPRESSION_MAP.get(metadata.get('startTalkingPartnerExpression', 'NeutralRelaxed'), 10)
+    initial_joins = []
+    for i in range(1, 4):
+        partner_name = (metadata.get(f'talkingPartner{i:02d}') or '').strip()
+        if not partner_name:
+            continue
+        char_id = char_name_to_id.get(partner_name, character_map.get(f'Character{i}', 10))
+        initial_joins.append((char_id, initial_expr if len(initial_joins) == 0 else 10))
+    if not initial_joins:
+        initial_joins = [(character_map['Character1'], initial_expr)]
+    for idx, (char_id, expr_type) in enumerate(initial_joins, start=1):
+        next_id = start_passage if idx == len(initial_joins) else f'InitialCharacterJoinsEvent{idx + 1:03d}'
+        all_events.append({
+            'id': f'InitialCharacterJoinsEvent{idx:03d}',
+            'nextId': next_id,
+            'eventType': 2,
+            'character': char_id,
+            'expressionType': expr_type
+        })
     
     # Option-Counter
     option_counter = {'next_label': 1}
