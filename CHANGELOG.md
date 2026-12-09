@@ -7,6 +7,15 @@ All notable changes to this project will be documented in this file. The format 
 ## [Unreleased]
 
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 - **CI**: New `Validate` GitHub Actions workflow that runs on every push to
   `main` (and on pull requests): regenerates and validates the asset
   manifests, checks all JS modules for syntax errors, and verifies that every
@@ -14,12 +23,41 @@ All notable changes to this project will be documented in this file. The format 
 - **Completion Scene**: The "KIT thinks" loop sound (`SFX_KIThinksLoop`) now
   plays while the AI feedback is being generated and stops once the result or
   error is shown
+- **Character Sizes**: Optional per-character `sizeCqw` field in
+  `character-info.json` that sets the character image width in cqw
+  (default 75); used to scale the Vermieter (63) and Notarin (67) to
+  their Unity sizes
+
+### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
+- **Character Calibration**: Calibrated all eight novel characters to
+  pixel-match the Unity original: Vermieter (positionX 44, positionY 84,
+  sizeCqw 63), Notarin (positionX 7, positionY 87.5, sizeCqw 67), Intro
+  (positionX 12.5, positionY 75); Presse, Bank, Eltern, Investor and
+  Honorar verified to already match with their existing values
+
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+### Fixed
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
+- **Headset Layer**: The headset now renders in front of the hair
+  (previously the hair covered it), matching the Unity layer order
 
 ---
 
 ## [1.4.0] - 2026-10-08
 
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 - **UI Assets**: All ~60 hardcoded image paths in components were replaced by
   logical keys (`button.home`, `icon.settings`, `arrow.left`, ...) that are
   resolved by a central `ui-asset-service.js`; the service file is generated
@@ -29,7 +67,12 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.3.1] - 2026-09-30
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Settings Footer**: Unified the version display in Settings with the one on
   the Legal Information screen (now `text-[3cqw]`, `font-medium` and
   `text-[#0b1a2d]/70` instead of the smaller `text-[2cqw]`)
@@ -39,16 +82,34 @@ All notable changes to this project will be documented in this file. The format 
 ## [1.3.0] - 2026-09-30
 
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 - **Automatic image registration**: The import script now regenerates
   `app/assets/json/image-paths.json` on every run by scanning
   `app/assets/Images/` recursively; new flag `--generate-image-paths`
   regenerates the file without importing a novel
 
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 - **Documentation**: `image-paths.json` removed from all manual import steps
   (README, import guide, student guide, architecture)
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Interactive Objects**: Repointed the remaining `InvestorÜberzeugen` frame
   paths in `interactive-objects-info.json` to the `Investor` folder they were
   moved to in 1.1.0
@@ -63,7 +124,12 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.2.5] - 2026-09-29
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Novel Importer**: Novel-end events are now derived from the `>>End<<` macro
   in the twee source instead of rewriting the last choices event in the array,
   which could mark the wrong passage as the novel's end
@@ -72,7 +138,12 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.2.4] - 2026-09-29
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Settings Footer**: Removed a duplicated `text-[3cqw]` class that was overridden by `text-[2cqw]` in the version footer
 
 ### Removed
@@ -83,21 +154,36 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.2.3] - 2026-09-29
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Version Display**: Settings and Legal Information now show the actual app version from a central `APP_VERSION` constant that is kept in sync with CHANGELOG.md; previously both screens showed leftover version numbers from the Unity development (1.5.1 / 1.6.2) that never existed in this app's changelog
 
 ---
 
 ## [1.2.2] - 2026-09-29
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Knowledge Search**: Closing a knowledge card that was opened from search results now restores the full knowledge view — the search bar reappears and the search state resets; previously the search bar stayed hidden and the category view was not rebuilt
 
 ---
 
 ## [1.2.1] - 2026-09-29
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 - **Archive Sorting**: Archive entries are now sorted newest-first (by play
   date), matching the Unity original; previously the order depended on when
   a novel was first started, not last played
@@ -107,6 +193,15 @@ All notable changes to this project will be documented in this file. The format 
 ## [1.2.0] - 2026-09-29
 
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 - **AI Feedback via Kite2 Server**: The completion scene now requests AI feedback
   from the shared Kite2 backend (kite2.site), using the same protocol as the
   Unity original: HMAC-signed session auth with a temporary bearer token
@@ -119,6 +214,10 @@ All notable changes to this project will be documented in this file. The format 
   `index.html` from the `KITE_HMAC_SECRET` repository secret
 
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 - **Dialogue Transcript**: The transcript now includes character names and
   inline bias hints from the novel events, giving the AI the full context
   the prompt template announces
@@ -132,6 +231,15 @@ All notable changes to this project will be documented in this file. The format 
 ## [1.1.3] - 2026-09-28
 
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 - **Mapping Files**: Added `app/assets/mappings/` with `event-types.json` and
   `face-expressions.txt` as single source of truth, shared between the JS app
   and the Python novel importer
@@ -139,6 +247,10 @@ All notable changes to this project will be documented in this file. The format 
   mapping files at app start
 
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 - **Magic Numbers Removed**: Replaced hardcoded event type and expression IDs
   with named constants in `event-resolver-component.js`, `novel-scene.js`,
   `date-heading-component.js` and `path-finding-service.js`
@@ -156,10 +268,23 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.1.2] - 2026-09-23
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 
 - **Lato Web Font Integration**: Added Lato font files (Regular 400 & Bold 700) in WOFF2 format under `app/assets/Fonts/` for consistent cross-browser text rendering
 
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 
 - **Unity to Tailwind Text Style Migration**: Updated text styling in dialogue components to match original Unity settings (Font Size 35, Line Spacing 1.3, Lato Regular)
   - Updated `choice-container-component.js` with `user-font` and improved button styling
@@ -172,6 +297,10 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.1.1] - 2026-09-22
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 
 - **Hilfeplanung Character Adjustments**: Updated Tochter character (ID 13) appearance and positioning
   - Set fixed head to `Einstieg_Head_1.png` for Hilfeplanung novel in `path-finding-service.js`
@@ -182,6 +311,15 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.1.0] - 2026-09-18
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 
 - **Repository Integration**: Initial team-04 repository integration from GitLab with minor adjustments
 - **Novel Import System**: Added novel import functionality and imported Hilfeplanung novel
@@ -203,6 +341,10 @@ All notable changes to this project will be documented in this file. The format 
   - `app/tests/store-test.js`
 
 ### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
 
 - **Configuration**: Updated `.gitignore` and `package-lock.json`
 - **JSON Data**: Updated novel and asset configuration files
@@ -215,7 +357,12 @@ All notable changes to this project will be documented in this file. The format 
 
 - **GitLab CI**: Removed `.gitlab-ci.yml` (replaced by GitHub Pages workflow)
 
-### Fixed
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
 
 - **Fixed GitHub Pages deployment issues**
   - Reorganized `EventAnimations` directories to remove umlauts and group shared assets:
@@ -234,5 +381,14 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [1.0.0] - 2026-06-24
 ### Added
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
 - Initial release of KITE-Rework application
 

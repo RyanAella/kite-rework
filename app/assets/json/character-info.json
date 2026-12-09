@@ -2,6 +2,7 @@
   "characters": [
     {
       "id": 0,
+      "female": false,
       "name": "None",
       "positionX": 0,
       "positionY": 0,
@@ -13,6 +14,7 @@
     },
     {
       "id": 1,
+      "female": false,
       "name": "Player",
       "positionX": 0,
       "positionY": 0,
@@ -24,9 +26,10 @@
     },
     {
       "id": 2,
+      "female": true,
       "name": "Intro",
       "folderName": "Einstieg",
-      "positionX": 10,
+      "positionX": 12.5,
       "positionY": 75,
       "glasses": false,
       "headset": false,
@@ -36,6 +39,7 @@
     },
     {
       "id": 4,
+      "female": false,
       "name": "Info",
       "positionX": 0,
       "positionY": 0,
@@ -47,6 +51,7 @@
     },
     {
       "id": 5,
+      "female": true,
       "name": "Journalistin",
       "folderName": "Presse",
       "positionX": 12,
@@ -59,10 +64,12 @@
     },
     {
       "id": 6,
+      "female": false,
       "name": "Vermieter",
       "folderName": "Vermieter",
-      "positionX": 40,
-      "positionY": 78,
+      "positionX": 44,
+      "sizeCqw": 63,
+      "positionY": 84,
       "glasses": false,
       "headset": false,
       "hasHands": true,
@@ -71,6 +78,7 @@
     },
     {
       "id": 7,
+      "female": false,
       "name": "Vater",
       "folderName": "Eltern/Vater",
       "positionX": 38,
@@ -83,6 +91,7 @@
     },
     {
       "id": 8,
+      "female": true,
       "name": "Mutter",
       "folderName": "Eltern/Mutter",
       "positionX": -13,
@@ -95,6 +104,7 @@
     },
     {
       "id": 9,
+      "female": false,
       "name": "Investor",
       "folderName": "Investor",
       "positionX": -8,
@@ -107,10 +117,12 @@
     },
     {
       "id": 10,
+      "female": true,
       "name": "Notarin",
       "folderName": "Notarin",
-      "positionX": 5,
-      "positionY": 85,
+      "positionX": 7,
+      "positionY": 87.5,
+      "sizeCqw": 67,
       "glasses": false,
       "headset": true,
       "hasHands": false,
@@ -119,18 +131,20 @@
     },
     {
       "id": 11,
+      "female": false,
       "name": "Sachbearbeiter",
       "folderName": "Bank",
       "positionX": 5,
       "positionY": 75,
       "glasses": false,
-      "headset": true,
+      "headset": false,
       "hasHands": false,
       "maxHair": 4,
       "maxClothes": 4
     },
     {
       "id": 12,
+      "female": true,
       "name": "Kundin",
       "folderName": "Honorar",
       "positionX": 2,
@@ -143,6 +157,7 @@
     },
     {
       "id": 13,
+      "female": true,
       "name": "Tochter",
       "folderName": "Hilfeplanung",
       "positionX": 2,
