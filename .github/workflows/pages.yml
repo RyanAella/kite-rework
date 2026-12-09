@@ -36,6 +36,14 @@ jobs:
           echo "Injecting version: ${VERSION}"
           sed -i "s/APP_VERSION_PLACEHOLDER/${VERSION}/g" app/src/shared-services/app-version.js
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate image-paths.json (Preload-Manifest)
+        run: python import_novel.py --generate-image-paths
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 

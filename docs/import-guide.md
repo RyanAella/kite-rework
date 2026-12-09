@@ -38,7 +38,7 @@ kite-rework/
     ├── assets/
     │   ├── json/
     │   │   ├── character-info.json   # Manuell anpassen
-    │   │   ├── image-paths.json      # Wird automatisch generiert
+    │   │   ├── image-paths.json      # Wird beim Deploy generiert (liegt nicht im Repo)
     │   │   └── novels.json           # Wird automatisch generiert
     │   └── Images/Character/         # Bilder hier ablegen
     └── assets/json/novels.json    # Wird automatisch generiert
@@ -77,11 +77,12 @@ kite-rework/
 ## 4. Bilder registrieren (für Preloading)
 
 **Nichts manuell zu tun:** Die Datei `app/assets/json/image-paths.json` wird
-**automatisch** vom Import-Skript erzeugt, indem `app/assets/Images/` rekursiv
-nach Bilddateien durchsucht wird.
+**automatisch** erzeugt, indem `app/assets/Images/` rekursiv nach Bilddateien
+durchsucht wird. Sie liegt **nicht im Repo**, sondern wird beim GitHub-Pages-Deploy
+vom Workflow erzeugt (Preload-Manifest für den Ladebalken).
 
-- Das passiert bei jedem `python import_novel.py …`-Aufruf automatisch
-- Manuell neu erzeugen (ohne Novel-Import): `python import_novel.py --generate-image-paths`
+- Beim Novel-Import wird sie lokal mit erzeugt
+- Für lokale Entwicklung manuell erzeugen: `python import_novel.py --generate-image-paths`
 - **Format:** JSON-Array mit allen Bildpfaden (relativ zu `/app/`), deterministisch sortiert
 
 ---
@@ -278,7 +279,7 @@ Um eine **neue Novel "Test"** hinzuzufügen:
 | **Python-Skript** | `/import_novel.py` | ❌ (vorhanden) |
 | **Quelldaten (Twee)** | Quellverzeichnis | ✅ |
 | **Bilder** | `/app/assets/Images/Character/...` | ✅ |
-| **Bildpfade** | `/app/assets/json/image-paths.json` | ❌ (automatisch) |
+| **Bildpfade** | `/app/assets/json/image-paths.json` | ❌ (Deploy-generiert, nicht im Repo) |
 | **Charaktere** | `/app/assets/json/character-info.json` | ✅ |
 | **novels.json** | `/app/assets/json/novels.json` | ❌ (automatisch via Python) |
 

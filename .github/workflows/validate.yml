@@ -23,14 +23,13 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Asset-Validierung (image-paths + ui-asset-service)
+      - name: Asset-Validierung (ui-asset-service)
         run: |
           python import_novel.py --generate-image-paths
-          git diff --exit-code app/ || {
-            echo "::error::Generierte Dateien sind nicht aktuell, oder es fehlen referenzierte Assets. Bitte 'python import_novel.py --generate-image-paths' ausführen und committen."
+          git diff --exit-code app/src || {
+            echo "::error::ui-asset-service.js ist nicht aktuell, oder es fehlen referenzierte UI-Assets. Bitte python import_novel.py --generate-image-paths ausfuehren und committen."
             exit 1
           }
-
       - name: JS-Syntax-Check
         run: |
           find app/src -name "*.js" -print0 | xargs -0 -n1 node --check

@@ -143,8 +143,9 @@ Nur falls dein Charakter noch nicht existiert, trag ihn in
    - `folderName` = dein Bildordner-Name
    - `maxHair`/`maxClothes` = Anzahl deiner Hair-/Clothes-Bilder (mind. 1)
 
-Die Bildpfade (`image-paths.json`) werden **automatisch** vom Import-Skript
-erzeugt — du musst da nichts eintragen.
+Die Bildpfade (`image-paths.json`) werden **automatisch** erzeugt (beim Import
+bzw. beim GitHub-Pages-Deploy; die Datei liegt nicht im Repo) — du musst da nichts
+eintragen.
 
 ## Schritt 5: Import ausführen und testen
 
