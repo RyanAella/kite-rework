@@ -33,7 +33,12 @@ export function pathFinding(characterInfo, imageType, id, speaking) {
       return `${baseImagePath}/HairImages/${folderName}/${filePrefix}_Hair_${characterInfo.hairSpriteId}.png`;
     case "Hands":
       return `${baseImagePath}/HandsImages/${folderName}/${filePrefix}_Hands_${characterInfo.skinSpriteId}.png`;
-    case "Head":
-      return `${baseImagePath}/HeadImages/${(characterInfo.novelName === "Einstieg" || characterInfo.novelName === "Hilfeplanung") ? "Einstieg_Head_1" : `Head_${characterInfo.headSpriteId}/Head_${characterInfo.headSpriteId}_${characterInfo.skinSpriteId}`}.png`;
+    case "Head": {
+      // Es gibt nur noch die slim-Kopf-Ordner (Head_1_slim, Head_2_slim).
+      if (characterInfo.novelName === "Einstieg" || characterInfo.novelName === "Hilfeplanung") {
+        return `${baseImagePath}/HeadImages/Einstieg_Head_1.png`;
+      }
+      return `${baseImagePath}/HeadImages/Head_${characterInfo.headSpriteId}_slim/Head_${characterInfo.headSpriteId}_slim_${characterInfo.skinSpriteId}.png`;
+    }
   }
 }

@@ -55,13 +55,12 @@ export async function characterInfoLoader(novelName, characterId) {
   characterInfo["clothesSpriteId"] = Math.floor(Math.random() * maxClothes) + 1;
 
   characterInfo["skinSpriteId"] = skinSprites[Math.floor(Math.random() * skinSprites.length)];
-  characterInfo["headSpriteId"] = Math.floor(Math.random() * headSpriteCount) + 1;
-  // Fester Augenbrauen-Typ für Einstieg und Hilfeplanung/Tochter
-  if (novelName === "Einstieg" || novelName === "Hilfeplanung" || characterId === 13) {
-    characterInfo["eyebrowType"] = "Strong";
-  } else {
-    characterInfo["eyebrowType"] = Math.random() > 0.5 ? "Fine" : "Strong";
-  }
+
+  // Frauen bekommen immer Head_1_slim, Maenner zufaellig Head_1_slim/Head_2_slim
+  // (es gibt nur noch die slim-Kopf-Ordner, die normalen Head_1/Head_2 sind entfernt).
+  const isFemale = characterInfo["female"] === true;
+  characterInfo["headSpriteId"] = isFemale ? 1 : Math.floor(Math.random() * headSpriteCount) + 1;
+  characterInfo["eyebrowType"] = isFemale ? "Fine" : "Strong";
 
   return characterInfo;
 }
