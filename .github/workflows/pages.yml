@@ -2,22 +2,20 @@ name: GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    # Löst den Workflow bei Push auf allen relevanten Branches aus
+    branches: [ main, Hilfeplanung ]
+  workflow_dispatch:
 
+# Erlaubt GitHub Actions, den gh-pages Branch zu erstellen/aktualisieren
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Checkout
+      - name: Checkout Code
         uses: actions/checkout@v4
         with:
           lfs: true
@@ -44,30 +42,28 @@ jobs:
       - name: Generate image-paths.json (Preload-Manifest)
         run: python import_novel.py --generate-image-paths
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-
-      - name: Copy all assets to public
+      - name: Create public folder
         run: |
-          mkdir -p public
-          # Copy entire app directory
-          cp -r ./app/* public/
-          # Copy root assets (images, etc.)
-          if [ -d ./assets ]; then cp -r ./assets/* public/; fi
-          # Copy root files
-          if [ -f ./style.css ]; then cp ./style.css public/; fi
-          # Copy tools (scene tuner)
-          if [ -d ./tools ]; then mkdir -p public/tools; cp -r ./tools/* public/tools/; fi
+          rm -rf public && mkdir public
+          cp -r app/* public/
+          if [ -f style.css ]; then cp style.css public/; fi
+          if [ -d tools ]; then mkdir -p public/tools; cp -r tools/* public/tools/; fi
 
-      - name: Verify files
+      - name: Determine Branch Subpath
+        id: subpath
         run: |
-          ls -R public/
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            echo "SUB_PATH=." >> $GITHUB_ENV
+          else
+            CLEAN_NAME=$(echo "${{ github.ref_name }}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9]/-/g')
+            echo "SUB_PATH=$CLEAN_NAME" >> $GITHUB_ENV
+          fi
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Deploy to GitHub Pages (Peaceiris)
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: public
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          destination_dir: ${{ env.SUB_PATH }}
+          keep_files: true
+          commit_message: "Deploy ${{ github.ref_name }} (${{ github.sha }})"
