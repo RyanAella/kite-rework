@@ -244,7 +244,12 @@ class NovelScene extends HTMLElement {
    */
   async addInteractiveObjects() {
     const interactiveObjectData = await fetchFromJson("assets/json/interactive-objects-info.json");
-    this.background.appendChild(InteractiveObjects.create(interactiveObjectData.visualNovels.find((element) => element.name == this.novel['name']).interactiveObjects));
+    const entry = interactiveObjectData.visualNovels.find((element) => element.name == this.novel['name']);
+    if (entry && entry.background) {
+      // optionale Hintergrund-Referenz (statt NAME_BG.png), ohne Bild-Duplikat im Repo
+      this.background.style.backgroundImage = 'url(assets/Images/Background/' + entry.background + ')';
+    }
+    this.background.appendChild(InteractiveObjects.create(entry.interactiveObjects));
   }
 
   /**
