@@ -65,6 +65,9 @@ export class ImageLoadingService {
 
     } catch (error) {
       console.error("Error at preloading service: ", error);
+      if (error instanceof SyntaxError) {
+        console.warn("Hinweis: assets/json/image-paths.json fehlt lokal (im Deploy wird sie automatisch erzeugt). Lokal einmalig erzeugen mit: python import_novel.py --generate-image-paths");
+      }
     }
   }
 }
