@@ -12,9 +12,9 @@ This is a lightweight, web-based Visual Novel application. The project prioritiz
 
 ## Folder structure
 
-- For the folder strucutre we are using four main files:
+- For the folder structure we are using four main files:
     - Top level folder (named ...-scene). All files should be in here.
         - ...-scene: Only one in every scene (in named exactly like the folder its in)
-        - ...-service: Represents a non-class service which exports methods that should be seperated from the rest (named after what the service does exp: scroll-service)
-        - ...-component: Represents a UI-Component which should be seperatet from the rest (named after what the component is exp: honeycomb-component)
-        - ...-handler: Represents a class, which needs its own constructer and has its own methods.
+        - ...-service: Represents a non-class service which exports methods that should be separated from the rest (named after what the service does e.g.: scroll-service)
+        - ...-component: Represents a UI-Component which should be separated from the rest (named after what the component is e.g.: honeycomb-component)
+        - ...-handler: Represents a class, which needs its own constructor and has its own methods.

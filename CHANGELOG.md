@@ -27,6 +27,12 @@ All notable changes to this project will be documented in this file. The format 
   `character-info.json` that sets the character image width in cqw
   (default 75); used to scale the Vermieter (63) and Notarin (67) to
   their Unity sizes
+- **Scene Tuner**: New static tool `tools/scene-tuner.html` (also deployed to
+  GitHub Pages under `/tools/`) for visual scene composition: load assets
+  locally or from the deployed site, drag/resize characters and interactive
+  objects with app-identical cqw math, undo/redo, new-novel mode with
+  background selection, and download buttons for merged
+  `interactive-objects-info.json` / `character-info.json`
 
 ### Changed
 - **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
@@ -43,10 +49,19 @@ All notable changes to this project will be documented in this file. The format 
   (positionX 12.5, positionY 75); Presse, Bank, Eltern, Investor and
   Honorar verified to already match with their existing values
 
+- **Background Reference**: Novels can now share a background image without
+  duplicating it: an optional `background` field in the novel's
+  `interactive-objects-info.json` entry overrides the default
+  `<Name>_BG.png` lookup; the scene tuner writes this field automatically
+- **pages.yml Cleanup**: Removed dead deploy code (`server/public` copy,
+  `master` branch trigger); the deploy now also ships `tools/` (scene tuner)
 ### Removed
 - Legacy non-slim head variant images (`Head_1/Head_2` with
   skins a-d); `image-paths.json` regenerated accordingly
 
+- **Preloading**: Missing local `image-paths.json` (generated at deploy time)
+  now logs a clear hint instead of a bare JSON syntax error
+- **AGENT.md**: Fixed typos (structure, separated, constructor, e.g.)
 ### Fixed
 - **Novel Importer**: `import_novel.py` now auto-joins events on their
   first appearance
