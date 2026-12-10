@@ -2,7 +2,7 @@ name: GitHub Pages
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main ]
 
 permissions:
   contents: read
@@ -56,7 +56,8 @@ jobs:
           if [ -d ./assets ]; then cp -r ./assets/* public/; fi
           # Copy root files
           if [ -f ./style.css ]; then cp ./style.css public/; fi
-          if [ -d ./server/public ]; then cp -r ./server/public/* public/; fi
+          # Copy tools (scene tuner)
+          if [ -d ./tools ]; then mkdir -p public/tools; cp -r ./tools/* public/tools/; fi
 
       - name: Verify files
         run: |
