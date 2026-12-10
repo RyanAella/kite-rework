@@ -1,0 +1,6 @@
+WaterPouring: WaterPouring
+LeaveScene: LeaveScene
+TelephoneCall: TelephoneCall
+PaperRustling: Paper
+Paper: Paper
+ManLaughing: ManLaughing

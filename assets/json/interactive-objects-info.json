@@ -1,0 +1,444 @@
+{
+  "visualNovels": [
+    {
+      "name":"Einstieg",
+      "interactiveObjects": [
+        {
+          "id": "vordergrund_leiste",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 115,
+          "zIndex": 45,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Einstieg/Einstieg_Desk.png"
+          }
+        }
+      ]
+    },
+    {
+      "name":"Eltern",
+      "interactiveObjects": [
+        {
+          "id": "wohnzimmer_lampe",
+          "x": 0,
+          "y": -370,
+          "width": 1000,
+          "height": 2000,
+          "zIndex": 10,
+          "classes": "object-cover pointer-events-auto",
+          "currentState": "off",
+          "interaction": "toggle",
+          "states": {
+            "off": "assets/Images/EventAnimations/Eltern/BG_parents_light_off.png",
+            "on": "assets/Images/EventAnimations/Eltern/BG_parents_light_on.png"
+          },
+          "sounds": {
+            "off": "LightSwitch_off",
+            "on": "LightSwitch_on"
+          }
+        },
+        {
+          "id": "tisch_vordergrund",
+          "x": 0,
+          "y": 1550,
+          "width": 1000,
+          "height": 600,
+          "zIndex": 40,
+          "classes": "object-fill pointer-events-none",
+          "currentState": "default",
+          "states": {
+            "default": "assets/Images/EventAnimations/Eltern/Eltern_Table.png"
+          }
+        },
+        {
+          "id": "teekanne_blau",
+          "x": 300,
+          "y": 1345,
+          "width": 400,
+          "height": 333,
+          "zIndex": 45,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Eltern/Jug_1.png",
+            "steaming_1": "assets/Images/EventAnimations/Eltern/Jug_2.png",
+            "steaming_2": "assets/Images/EventAnimations/Eltern/Jug_3.png", 
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Jug_4.png"  
+          },
+          "sound": "BoilingWater"
+        },
+        {
+          "id": "tasse_gruen",
+          "x": 600,
+          "y": 1294,
+          "width": 400,
+          "height": 434,
+          "zIndex": 45,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Eltern/Mug_G1.png",
+            "steaming_1": "assets/Images/EventAnimations/Eltern/Mug_G2.png",
+            "steaming_2": "assets/Images/EventAnimations/Eltern/Mug_G3.png",
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_G4.png" 
+
+          },
+          "sound": "BoilingWater"
+        },
+        {
+          "id": "tasse_violett",
+          "x": 50,
+          "y": 1160,
+          "width": 380,
+          "height": 440,
+          "zIndex": 35,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Eltern/Mug_V1.png",
+            "steaming_1": "assets/Images/EventAnimations/Eltern/Mug_V2.png",
+            "steaming_2": "assets/Images/EventAnimations/Eltern/Mug_V3.png",
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_V4.png" 
+          },
+          "sound": "BoilingWater",
+          "syncToCharacter": 8
+        }
+      ]
+    },
+    {
+      "name":"Honorar",
+      "interactiveObjects":[
+        {
+          "id": "tisch",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 125,
+          "zIndex": 40,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Honorar/Table_FG.png"
+          }
+        },
+        {
+          "id": "schraenkchen",
+          "x": 650,
+          "y": 1532,
+          "width": 350,
+          "height": 153,
+          "zIndex": 20,
+          "currentState": "default",
+          "classes": "object-fill",
+          "states": {
+            "default": "assets/Images/EventAnimations/Honorar/DrawerCabinet.png"
+          }
+        },
+        {
+          "id": "blumen_vase",
+          "x": 775,
+          "y": 1225,
+          "width": 200,
+          "height": 333,
+          "zIndex": 21,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Honorar/Vase_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Honorar/Vase_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Honorar/Vase_3@4x.png"
+          },
+          "sound": "VaseSound"
+        }
+      ]
+    },
+    {
+      "name":"Investor",
+      "interactiveObjects":[
+        {
+          "id": "pflanze",
+          "x": 680,
+          "y": 1175,
+          "width": 350,
+          "height": 525,
+          "zIndex": 10,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Investor/Plant_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Investor/Plant_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Investor/Plant_3@4x.png"
+          },
+          "sound": "PlantSound"
+        }
+      ]
+    },
+    {
+      "name":"Bank",
+      "interactiveObjects":[
+        {
+          "id": "pflanze",
+          "x": 680,
+          "y": 1073,
+          "width": 350,
+          "height": 477,
+          "zIndex": 10,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Bank/Plant_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Bank/Plant_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Bank/Plant_3@4x.png"
+          },
+          "sound": "PlantSound"
+        },
+        {
+          "id": "vordergrund_leiste",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 115,
+          "zIndex": 45,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Bank/Desk.png"
+          }
+        },
+        {
+          "id": "glas",
+          "x": 35,
+          "y": 1573,
+          "width": 160,
+          "height": 197,
+          "zIndex": 50,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Bank/Glass_1.png",
+            "frame_2": "assets/Images/EventAnimations/Bank/Glass_2.png",
+            "frame_3": "assets/Images/EventAnimations/Bank/Glass_3.png",
+            "frame_4": "assets/Images/EventAnimations/Bank/Glass_4.png",
+            "frame_5": "assets/Images/EventAnimations/Bank/Glass_5.png",
+            "frame_6": "assets/Images/EventAnimations/Bank/Glass_6.png",
+            "frame_7": "assets/Images/EventAnimations/Bank/Glass_7.png"
+          },
+          "sound": "WaterGlass"
+        }
+      ]
+    },
+    {
+      "name":"Notarin",
+      "interactiveObjects":[
+        {
+          "id": "pflanze",
+          "x": 680,
+          "y": 1075,
+          "width": 360,
+          "height": 540,
+          "zIndex": 15,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Notarin/Plant_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Notarin/Plant_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Notarin/Plant_3@4x.png"
+          },
+          "sound": "PlantSound"
+        },
+        {
+          "id": "vordergrund_leiste",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 115,
+          "zIndex": 45,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Notarin/Desk.png"
+          }
+        },
+        {
+          "id": "bücherregal",
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 1800,
+          "zIndex": 10,
+          "currentState": "default",
+          "classes": "object-fill",
+          "states": {
+            "default": "assets/Images/EventAnimations/Notarin/Notarin_Cabinet.png"
+          }
+        },
+        {
+          "id": "glas",
+          "x": 75,
+          "y": 1603,
+          "width": 160,
+          "height": 197,
+          "zIndex": 50,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Notarin/Glass_1.png",
+            "frame_2": "assets/Images/EventAnimations/Notarin/Glass_2.png",
+            "frame_3": "assets/Images/EventAnimations/Notarin/Glass_3.png",
+            "frame_4": "assets/Images/EventAnimations/Notarin/Glass_4.png",
+            "frame_5": "assets/Images/EventAnimations/Notarin/Glass_5.png",
+            "frame_6": "assets/Images/EventAnimations/Notarin/Glass_6.png",
+            "frame_7": "assets/Images/EventAnimations/Notarin/Glass_7.png"
+          },
+          "sound": "WaterGlass"
+        }
+      ]
+    },
+    {
+      "name":"Presse",
+      "interactiveObjects":[
+        {
+          "id": "tisch",
+          "x": -60,
+          "y": 1675,
+          "width": 1120,
+          "height": 300,
+          "zIndex": 45,
+          "currentState": "default",
+          "classes": "max-w-none",
+          "states": {
+          "default": "assets/Images/EventAnimations/Presse/Presse_Desk.png"
+          }
+        },  
+        {
+          "id": "glas",
+          "x": 180,
+          "y": 1605,
+          "width": 130,
+          "height": 195,
+          "zIndex": 50,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Presse/Glass_1.png",
+            "frame_2": "assets/Images/EventAnimations/Presse/Glass_2.png",
+            "frame_3": "assets/Images/EventAnimations/Presse/Glass_3.png",
+            "frame_4": "assets/Images/EventAnimations/Presse/Glass_4.png",
+            "frame_5": "assets/Images/EventAnimations/Presse/Glass_5.png",
+            "frame_6": "assets/Images/EventAnimations/Presse/Glass_6.png",
+            "frame_7": "assets/Images/EventAnimations/Presse/Glass_7.png"
+          },
+          "sound": "WaterGlass"
+        },
+        {
+          "id": "blumen_vase",
+          "x": 415,
+          "y": 1467,
+          "width": 200,
+          "height": 333,
+          "zIndex": 50,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Presse/Vase_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Presse/Vase_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Presse/Vase_3@4x.png"
+          },
+          "sound": "VaseSound"
+        }
+      ]
+    },
+    {
+      "name":"Vermieter",
+      "interactiveObjects":[
+        {
+          "id": "pflanze",
+          "x": 105,
+          "y": 1205,
+          "width": 240,
+          "height": 360,
+          "zIndex": 10,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Investor/Plant_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Investor/Plant_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Investor/Plant_3@4x.png"
+          },
+          "sound": "PlantSound"
+        }
+      ]
+    },
+    {
+      "name":"Hilfeplanung",
+      "interactiveObjects": [
+        {
+          "id": "wohnzimmer_lampe",
+          "x": 0,
+          "y": -370,
+          "width": 1000,
+          "height": 2000,
+          "zIndex": 10,
+          "classes": "object-cover pointer-events-auto",
+          "currentState": "off",
+          "interaction": "toggle",
+          "states": {
+            "off": "assets/Images/EventAnimations/Eltern/BG_parents_light_off.png",
+            "on": "assets/Images/EventAnimations/Eltern/BG_parents_light_on.png"
+          },
+          "sounds": {
+            "off": "LightSwitch_off",
+            "on": "LightSwitch_on"
+          }
+        },
+        {
+          "id": "tisch_vordergrund",
+          "x": 0,
+          "y": 1550,
+          "width": 1000,
+          "height": 600,
+          "zIndex": 40,
+          "classes": "object-fill pointer-events-none",
+          "currentState": "default",
+          "states": {
+            "default": "assets/Images/EventAnimations/Eltern/Eltern_Table.png"
+          }
+        },
+        {
+          "id": "tasse_gruen",
+          "x": 620,
+          "y": 1300,
+          "width": 380,
+          "height": 440,
+          "zIndex": 45,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Eltern/Mug_G1.png",
+            "steaming_1": "assets/Images/EventAnimations/Eltern/Mug_G2.png",
+            "steaming_2": "assets/Images/EventAnimations/Eltern/Mug_G3.png",
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_G4.png"
+
+          },
+          "sound": "BoilingWater"
+        }
+      ]
+    }
+  ]
+}
