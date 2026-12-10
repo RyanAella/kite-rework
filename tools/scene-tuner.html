@@ -120,6 +120,14 @@
 
   <details id="secObjs" open>
     <summary>Objekte im Raum</summary>
+    <div class="row">
+      <select id="objLibSelect" disabled><option value="">— Einzelnes Objekt —</option></select>
+      <button id="addObjFromLib" class="ghost" disabled style="flex:0 0 auto" title="Objekt aus einer anderen Novel in die Szene setzen">＋</button>
+    </div>
+    <div class="row">
+      <select id="objNovelSelect" disabled><option value="">— Komplette Novel übernehmen —</option></select>
+      <button id="copyObjNovel" class="ghost" disabled style="flex:0 0 auto" title="Alle Objekte dieser Novel übernehmen">⇉</button>
+    </div>
     <div id="objList"></div>
     <div class="hint">Ziehen = Position · Ecke = Größe · Haken blendet nur die Vorschau ein/aus</div>
     <div id="objStats" class="stats"></div>
@@ -249,6 +257,7 @@
     sel.innerHTML = novels.map(n => `<option>${n}</option>`).join('');
     sel.disabled = false;
     $('newNovelBtn').disabled = false;
+    fillObjLibrary();
     $('loadStatus').textContent = `✅ ${novels.length} Novels · ${characterInfo.characters.length} Charaktere · ${assetsBase ? 'Remote' : 'lokal'}`;
     $('secLoad').open = false;   // Laden-Bereich nach erfolgreichem Laden einklappen
     $('secHelp').open = false;   // Kurzanleitung ebenfalls einklappen
@@ -382,6 +391,55 @@
     $('newNovelName').value = ''; $('newNovelBg').value = ''; $('newNovelRepoBg').value = '';
     $('objList').innerHTML = '';
     $('objStats').textContent = '';
+  });
+
+  // ---------- Objekt-Bibliothek: bestehende Objekte laden ----------
+  function fillObjLibrary() {
+    if (!objectsInfo) return;
+    const entries = objectsInfo.visualNovels.filter(v => (v.interactiveObjects || []).length);
+    const nSel = $('objNovelSelect');
+    nSel.innerHTML = '<option value="">— Komplette Novel übernehmen —</option>' +
+      entries.map(v => `<option value="${v.name}">${v.name} (${v.interactiveObjects.length})</option>`).join('');
+    nSel.disabled = entries.length === 0;
+    const seen = new Map();
+    entries.forEach(v => v.interactiveObjects.forEach(o => { if (!seen.has(o.id)) seen.set(o.id, o); }));
+    const oSel = $('objLibSelect');
+    oSel.innerHTML = '<option value="">— Einzelnes Objekt wählen —</option>' +
+      [...seen.keys()].sort().map(id => `<option value="${id}">${id}</option>`).join('');
+    oSel.disabled = seen.size === 0;
+    $('addObjFromLib').disabled = seen.size === 0;
+    $('copyObjNovel').disabled = entries.length === 0;
+  }
+
+  function findObjCfg(id) {
+    for (const v of objectsInfo.visualNovels) {
+      const o = (v.interactiveObjects || []).find(o => o.id === id);
+      if (o) return structuredClone(o);
+    }
+    return null;
+  }
+
+  $('addObjFromLib').addEventListener('click', () => {
+    const id = $('objLibSelect').value;
+    if (!id) return;
+    const cfg = findObjCfg(id);
+    if (cfg) { addSceneObject(cfg); pushHistory(); }
+    $('objLibSelect').value = '';
+  });
+
+  $('copyObjNovel').addEventListener('click', () => {
+    const name = $('objNovelSelect').value;
+    if (!name) return;
+    const entry = objectsInfo.visualNovels.find(v => v.name === name);
+    if (!entry) return;
+    let added = 0, skipped = 0;
+    entry.interactiveObjects.forEach(cfg => {
+      if (sceneObjects.some(r => r.cfg.id === cfg.id)) { skipped++; return; }
+      addSceneObject(structuredClone(cfg)); added++;
+    });
+    pushHistory();
+    $('objNovelSelect').value = '';
+    if (skipped) alert(added + ' Objekt(e) übernommen, ' + skipped + ' übersprungen (ID bereits in der Szene).');
   });
 
   // ---------- Interactive Objects ----------
