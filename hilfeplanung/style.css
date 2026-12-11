@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/Fonts/lato-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/Fonts/lato-latin-700-normal.woff2") format("woff2");
+}
+
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Discover utility classes used in markup and vanilla JS templates */
+@source "./app/index.html";
+@source "./app/src/**/*.js";
+
+@layer utilities {
+  .spa-main-style {
+    @apply aspect-1/2 max-w-screen max-h-screen outline-5 outline-white;
+    @media (max-aspect-ratio: 1/2) {
+      @apply w-screen;
+    }
+    @media (min-aspect-ratio: 1/2) {
+      @apply h-screen;
+    }
+  }
+
+  .bg-blue {
+    @apply bg-[url(assets/Images/SceneBase/Background_Blue.png)]
+  }
+
+  .bg-blue-ud {
+    @apply bg-[url(assets/Images/SceneBase/Background_Blue_upside_down.png)]
+  }
+
+  .bg-bright {
+    @apply bg-[url(assets/Images/SceneBase/Background_Bright.png)]
+  }
+
+  /* Verbirgt die visuelle Repräsentation, erhält aber den Touch-/Maus-Scroll-Vektor */
+  .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+      display: none;
+  }
+
+  .legal-scroll-viewport {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+  }
+
+  @keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  }
+
+  .animate-breathe {
+    animation: breathe 1s ease-in-out infinite;
+  }
+
+  @keyframes swipeBlue {
+    0% {
+      width: 0;
+    }
+    100% {
+      width: 100%;
+    }
+  }
+
+  .animate-swipe-blue {
+    animation: swipeBlue 0.5s ease-in-out forwards;
+  }
+
+
+  @keyframes popInBounce {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    45% {
+      opacity: 1;
+      transform: scale(1.01);  
+    }
+    75% {
+      transform: scaleX(0.7) scaleY(1);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  .animate-pop-in {
+    animation: popInBounce 0.4s forwards;
+  }
+
+  .bg-panorama {
+    @apply bg-[url(assets/Images/FoundersBubble/Panorama.png)]
+  }
+
+  .bg-panorama-landschaft {
+    @apply bg-[url(assets/Images/FoundersBubble/Panorama_Landschaft.png)]
+  }
+
+  .button-play {
+    @apply bg-[url(assets/Images/Buttons/button_play.png)]
+  }
+
+  .button-bookmark {
+    @apply bg-[url(assets/Images/Buttons/Button_Remeber.png)]
+  }
+
+  .button-unbookmark {
+    @apply bg-[url(assets/Images/Buttons/Button_Forget.png)]
+  }
+
+  .hex-bookmarked-marker {
+    @apply pointer-events-none absolute z-20 top-[1cqw] left-1/2 w-[8cqw] h-[8cqw] translate-x-[calc(-50%+3.5cqw)] bg-contain bg-no-repeat bg-top bg-[url(assets/Images/FoundersBubble/bookmark_sign.png)];
+  }
+}
+
+@utility user-font {
+  font-size: var(--user-font-size, 3cqw);
+}
+
+@utility slider {
+  @apply [&::-webkit-slider-runnable-track]:h-[3cqw];
+  @apply [&::-webkit-slider-runnable-track]:bg-[#0a1622];
+  @apply [&::-webkit-slider-runnable-track]:mx-[6cqw];
+  @apply [&::-webkit-slider-thumb]:appearance-none;
+  @apply [&::-webkit-slider-thumb]:w-[12cqw];
+  @apply [&::-webkit-slider-thumb]:h-[12cqw];
+  @apply [&::-webkit-slider-thumb]:bg-[#0a1622];
+  @apply [&::-webkit-slider-thumb]:rounded-full;
+  @apply [&::-webkit-slider-thumb]:mt-[-4.5cqw];
+
+  @apply [&::-moz-range-track]:h-[4cqw];
+  @apply [&::-moz-range-track]:bg-[#0a1622];
+  @apply [&::-moz-range-thumb]:w-[12cqw];
+  @apply [&::-moz-range-thumb]:h-[12cqw];
+  @apply [&::-moz-range-thumb]:bg-[#0a1622];
+  @apply [&::-moz-range-thumb]:border-none;
+  @apply [&::-moz-range-thumb]:rounded-full;
+}
