@@ -6,13 +6,13 @@ class StartScene extends HTMLElement {
   connectedCallback() {
 
     this.innerHTML = `
-          <div class="flex flex-col items-center justify-center h-full w-full bg-blue-ud bg-cover">
+          <div class="relative h-full w-full bg-blue-ud bg-cover">
             
-            <img src="${uiAsset('logo.kite.circle')}" alt="Kite Emblem" class="pointer-events-none object-contain w-[64%] aspect-square mb-[6%]">
+            <img src="${uiAsset('logo.rkiso.white')}" alt="reallabor ki im sozialwesen" class="pointer-events-none object-contain" style="position: absolute; left: 50%; top: 48%; transform: translate(-50%, -50%); width: 65%;">
 
-            <img src="${uiAsset('logo.kite.white')}" alt="Kite Text" class="pointer-events-none object-contain w-[68%] h-[17%] mb-[12%]">
+            <img src="${uiAsset('logo.rkiso')}" alt="R-KISO Logo" class="pointer-events-none object-contain" style="position: absolute; left: 50%; top: 52.5%; transform: translate(-50%, -50%); width: 65%; filter: drop-shadow(0 6px 18px rgba(0,0,0,.25));">
 
-            <button id="start-btn" class="w-[32.4%] h-[4.6%] border-[0.5cqw] border-white text-white flex items-center justify-center rounded-[0.6cqw] mb-[8%]">
+            <button id="start-btn" class="w-[32.4%] h-[4.6%] border-[0.5cqw] border-white text-white flex items-center justify-center rounded-[0.6cqw]" style="position: absolute; left: 50%; top: 65%; transform: translate(-50%, -50%);">
               <span class="text-[3cqw]">STARTEN</span>
             </button>
           </div>
