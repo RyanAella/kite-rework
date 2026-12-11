@@ -1,6 +1,6 @@
 {
   "idNumberOfNovel": 13,
-  "titleOfNovel": "Mehr zu KITE",
+  "titleOfNovel": "Mehr zu dieser App",
   "descriptionOfNovel": "Hier kannst du den Einstiegs-Dialog erneut spielen.",
   "contextForPrompt": "",
   "startTalkingPartnerExpression": "NeutralRelaxed",

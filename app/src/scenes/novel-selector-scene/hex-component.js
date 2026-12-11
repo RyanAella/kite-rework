@@ -50,7 +50,7 @@ export function createHex(posX, posY, novel, isInfo = false, isBookmarked, archi
         />
       </svg>
       ${bookmarkMarker}
-      <div class="relative z-10 w-[80%] text-center text-white text-[3.6cqw] font-normal select-none pointer-events-none">
+      <div class="relative z-10 w-[80%] text-center text-white text-[3.6cqw] font-normal select-none pointer-events-none" style="text-wrap: balance; line-height: 1.25;">
         ${novel.title}
       </div>
       ${counterBubble}

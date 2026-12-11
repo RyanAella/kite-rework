@@ -15,6 +15,17 @@ Einstiegsdialog_Hilfeplanung
   "zoom": 0.6
 }
 
+
+:: Anfang {"position":"200,300","size":"100,100"}
+>>Info<<
+Hallo und herzlich willkommen zum Training Hilfeplanung! Schön, dass du hier bist.
+
+Möchtest du direkt loslegen oder erst mehr darüber erfahren, wie das Training funktioniert?
+
+[[Ich möchte direkt loslegen.->Spielstart]]
+[[Erzähl mir mehr über das Training.->Mehr über die App]]
+
+
 :: Beispiel Spielsituation {"position":"800,300","size":"100,100"}
 >>Character1|Smiling<<
 Stell dir vor, du sprichst mit einer Tochter in der Familie. Sie ist 15 und erzählt, dass sie nachmittags ihren kleinen Bruder abholt und Abendessen macht, wenn ihre Mutter Spätschicht hat.
@@ -24,6 +35,8 @@ Du kannst dann zum Beispiel nachfragen, wie oft das vorkommt, sie für ihr Veran
 
 [[Und wo kommen da Biases ins Spiel?->Bias Beispiel]]
 [[Ich verstehe, lass uns loslegen.->Spielstart]]
+
+
 :: Bias Beispiel {"position":"1000,300","size":"100,100"}
 >>Character1|Smiling<<
 Biases stecken in den Aussagen, die du als Fachkraft auswählst, nicht bei deinen Gesprächspartner*innen. Was die Familienmitglieder sagen, ist vorgegeben. Entscheidend ist, wie du darauf reagierst.
@@ -36,12 +49,16 @@ Weitere Beispiele sind die Annahme, eine Jugendliche wisse schon, worum es beim 
 
 [[Und wie sieht das Feedback aus?->Noch eine Frage]]
 [[Ich verstehe, lass uns loslegen.->Spielstart]]
+
+
 :: Letzter Schritt {"position":"1600,300","size":"100,100"}
 >>Character1|Smiling<<
 Im nächsten Schritt landest du auf der Auswahlseite. Dort wählst du aus, mit welchem Familienmitglied du sprechen möchtest. Jede Entscheidung beeinflusst den Verlauf des Gesprächs.
 
 [[Los geht's!->Spielstart]]
 [[Ich möchte nochmal alle Informationen hören.->Mehr über die App]]
+
+
 :: Mehr Details {"position":"600,300","size":"100,100"}
 >>Character1|Smiling<<
 Du formulierst nicht frei, sondern wählst in jedem Schritt aus mehreren vorgegebenen Fragen und Antworten. Je nachdem, wie du wählst, verläuft das Gespräch anders.
@@ -49,8 +66,13 @@ Du formulierst nicht frei, sondern wählst in jedem Schritt aus mehreren vorgege
 >>Character1|Smiling<<
 Am Ende bekommst du ein KI-generiertes Feedback zu dem Gesprächsweg, den du gewählt hast.
 
+>>Character1|Smiling<<
+Ziel des Spieles ist nicht, alles richtig zu machen, sondern eine erweitertes Bewusstsein zu geschlechtsspezifische Biases zu entwickeln – und aufbauend darauf in Zukunft bewusster mit solchen Formulierungen umgehen zu können.
+
 [[Gibt es ein Beispiel für so eine Situation?->Beispiel Spielsituation]]
 [[Ich bin bereit, lass uns starten.->Spielstart]]
+
+
 :: Mehr Funktionen {"position":"1200,300","size":"100,100"}
 >>Character1|Smiling<<
 Alle Dialoge und die KI-Analysen werden gespeichert. Du kannst sie im Archiv jederzeit wieder abrufen.
@@ -60,12 +82,18 @@ Du kannst dir auch Gespräche merken, die du später spielen möchtest, und sehe
 
 [[Danke für die Infos, lass uns anfangen.->Spielstart]]
 [[Kannst du mir alles nochmal zusammenfassen?->Zusammenfassung]]
+
+
 :: Mehr über die App {"position":"400,300","size":"100,100"}
 >>Character1|Smiling<<
+Diese App beschäftigt sich spielerisch mit Biases, also impliziten Annahmen oder Erwartungen. Konkret wird am Beispiel von Vorgesprächen vor einem Hilfeplangespräch im Jugendamt erprobt, wie geschlechtsspezifische Biases wirken.
+
 In diesem Training übernimmst du die Rolle einer Fachkraft im Jugendamt. In zwei Wochen steht ein Hilfeplangespräch an, und vorher sprichst du mit den Beteiligten einzeln.
 
 [[Klingt interessant, erzähl mir mehr.->Mehr Details]]
 [[Okay, lass uns anfangen.->Spielstart]]
+
+
 :: Noch eine Frage {"position":"1000,300","size":"100,100"}
 >>Character1|Smiling<<
 Das Feedback bezieht sich nur auf den Weg, den du tatsächlich gewählt hast. Es zeigt dir, was deine Reaktionen im Gespräch ermöglicht haben, wo Biases mitschwingen können, und ordnet das Gespräch am Ende fachlich ein.
@@ -75,18 +103,10 @@ Bewertet werden deine gewählten Formulierungen, nicht du als Person. Es gibt ke
 
 [[Gibt es noch mehr Funktionen?->Mehr Funktionen]]
 [[Danke, ich bin bereit.->Spielstart]]
+
+
 :: Spielstart {"position":"1525,650","size":"100,100"}
 >>End<<
-
-
-:: Anfang {"position":"200,300","size":"100,100"}
->>Info<<
-Hallo und herzlich willkommen zum Training Hilfeplanung! Schön, dass du hier bist.
-
-Möchtest du direkt loslegen oder erst mehr darüber erfahren, wie das Training funktioniert?
-
-[[Ich möchte direkt loslegen.->Spielstart]]
-[[Erzähl mir mehr über das Training.->Mehr über die App]]
 
 
 :: Zusammenfassung {"position":"1400,300","size":"100,100"}

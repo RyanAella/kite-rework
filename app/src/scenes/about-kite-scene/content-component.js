@@ -6,57 +6,57 @@ import {
 // The sections for the About Kite content component
 const ABOUT_KITE_SECTIONS = [
   {
-    heading: "Was ist KITE?",
+    heading: "Was ist diese App?",
     paragraphs: [
-      "KITE ist eine gamifizierte Web-App. Du erlebst typische Situationen im Gründungsprozess – z. B. Bankgespräch oder Raumanmietung – und trainierst Reflexion, Handlungskompetenz und Resilienz im Umgang mit Bias.",
+      "Dies ist eine gamifizierte Web-App. Du schlüpfst in die Rolle einer Fachkraft im Jugendamt und erlebst beispielhaft vier Gespräche mit den Mitgliedern einer Familie im Vorfeld eines Hilfeplangesprächs. Dabei trainierst du Reflexion und Handlungskompetenz in solchen Gesprächen.",
     ],
   },
   {
-    heading: "Für wen ist KITE gedacht?",
+    heading: "Für wen ist diese App gedacht?",
     paragraphs: [
-      "KITE richtet sich an Gründerinnen, an Menschen, die mit Gründerinnen arbeiten – z. B. Investor*innen, Berater*innen, Journalist*innen, Vermietende – sowie an Interessierte, die durch Perspektivenübernahme lernen möchten.",
+      "Die Anwendung richtet sich an Fachkräfte im Sozialwesen. In spielerischer Weise setzen sich die Nutzenden mit typischen Rollenverteilungen in Familien, mit Erwartungen und geschlechtsspezifischen Vorurteilen und Verzerrungen auseinander und reflektieren diese mithilfe des KI-generierten Feedbacks. So entsteht ein tieferes Bewusstsein zu Biases in Beratungsgesprächen – und die Möglichkeit, darauf aufbauend in der Praxis reflektierter mit dieser Art der Verzerrung von Erwartungen umzugehen.",
     ],
   },
   {
-    heading: "Wozu dient KITE?",
+    heading: "Wozu dient diese App?",
     paragraphs: [
-      "Die App hilft dir, Diskriminierung in Gründungssituationen zu erkennen, souverän zu reagieren und Resilienz aufzubauen. Ziel ist nicht, dass du dich „anpasst“, sondern dass diskriminierende Muster sichtbar und benennbar werden und du deine Optionen reflektieren kannst.",
+      "Die App hilft dir, geschlechterspezifische Rollenverteilung in Familien zu reflektieren, Vorurteile zu erkennen und im Beratungsprozess zur Sprache zu bringen. Ziel ist es, dass Fachkräfte gestärkt werden, durch das Sichtbarmachen von Vorurteilen und Rollenbildern mit den Klient*innen gemeinsam neue Handlungsoptionen zu entwickeln.",
+    ],
+  },
+  {
+    heading: "Wie kam es zu dieser App?",
+    paragraphs: [
+      "Die Anwendung wurde entwickelt auf der Basis von KITE, einer App zu Diskriminierungserfahrungen von Gründerinnen. Die App zu den Hilfeplan-Vorgesprächen prüft, inwieweit die Funktionsweise von KITE anpassbar ist für verschiedene Anwendungsfälle im Bereich des Sozialwesens. Die Vorgespräche mit den Familienmitgliedern im Vorfeld des Hilfeplangesprächs sind ein beispielhafter Anwendungsfall für das Sozialwesen.",
     ],
   },
   {
     heading: "Wie funktionieren die Visual Novels?",
     paragraphs: [
-      "Du spielst realistische, von wahren Begebenheiten inspirierte Dialoge. Eine Visual Novel ist eine interaktive Erzählform aus Text und Bildern. Du triffst Dialogentscheidungen und bestimmst den Verlauf. Du schlüpfst in die Rolle einer Gründerin und erlebst ihre Herausforderungen.",
+      "Eine Visual Novel ist eine interaktive Erzählform aus Text und Bildern. Du triffst Dialogentscheidungen und bestimmst den Verlauf. Du schlüpfst in die Rolle einer Fachkraft und erlebst die Gespräche mit den verschiedenen Klient*innen.",
     ],
   },
   {
     heading: "Wie funktioniert das KI-Feedback?",
     paragraphs: [
-      "Nach jedem Dialog erhältst du ein KI-basiertes Feedback. Die KI analysiert die Gespräche, weist auf Vorurteile hin (z. B. Zweifel an Müttern, Technik-Stereotype) und zeigt Strategien mit Vor- und Nachteilen auf. Eine Übersicht und Erklärung der verschiedenen Biases findest du in der Wissensbasis.",
+      "Nach jedem Dialog erhältst du ein KI-basiertes Feedback. Die KI analysiert die Gespräche, weist auf Vorurteile hin (z. B. Erwartungen an Töchter, traditionelle Rollenverteilung in Familien) und zeigt Strategien mit Vor- und Nachteilen auf. Eine Übersicht und Erklärung der verschiedenen Biases findest du in der Wissensbasis.",
     ],
   },
   {
-    heading: "Wie kannst du deinen Fortschritt verfolgen?",
+    heading: "Wer hat die Anwendung entwickelt?",
     paragraphs: [
-      "Im Archiv findest du gespielte Dialoge und Analysen. Du kannst dir Novels merken, sie erneut spielen und sehen, welche Entscheidungen du schon ausprobiert hast.",
-    ],
-  },
-  {
-    heading: "Wer hat KITE entwickelt?",
-    paragraphs: [
-      "KITE wurde an der Hochschule Heilbronn im Lab für Sozioinformatik von einem Team unter Leitung von Prof. Dr. Nicola Marsden entwickelt. Die bundesweite gründerinnenagentur (bga) ist zentrale Partnerin für die App. Gefördert wurde die Entwicklung durch das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (BMBFSFJ) im Rahmen der Förderrichtlinie „Künstliche Intelligenz für das Gemeinwohl“.",
+      "Die Anwendung wurde an der Hochschule Heilbronn im Lab für Sozioinformatik von einem Team unter Leitung von Prof. Dr. Nicola Marsden entwickelt.",
     ],
   },
   {
     heading: "Wie kann ich starten?",
     paragraphs: [
-      "Gehe zur Novel-Auswahl. Wähle eine Visual Novel und tauche in die Geschichte ein. Erlebe hautnah, was es bedeutet, gegen Diskriminierung anzutreten.",
+      "Gehe zur Novel-Auswahl. Wähle eine Visual Novel und tauche in die Geschichte ein.",
     ],
   },
   {
     heading: "Wie kann ich mehr erfahren?",
     paragraphs: [
-      "Wenn du zunächst noch mehr über KITE erfahren möchtest, spiele die Einstiegs-Novel.",
+      "Wenn du zunächst noch mehr erfahren möchtest, spiele die Einstiegs-Novel.",
     ],
   },
 ];
@@ -69,7 +69,7 @@ const ABOUT_KITE_SECTIONS = [
 function buildAboutKiteHexHtml(novel) {
   const fill = novel.novelColor ?? "#aa1c02";
   const stroke = novel.novelFrameColor ?? "#d04c03";
-  const title = escapeHtml(novel.title ?? "Mehr zu KITE");
+  const title = escapeHtml(novel.title ?? "Mehr zu dieser App");
   return `
     <div class="relative mx-auto flex h-[26.6cqw] w-[29.6cqw] items-center justify-center">
       <svg viewBox="5 0 296 266" class="absolute inset-0 z-0 h-full w-full overflow-visible">
@@ -80,7 +80,7 @@ function buildAboutKiteHexHtml(novel) {
           stroke-width="12"
         />
       </svg>
-      <div class="relative z-10 w-[80%] select-none pointer-events-none text-center text-[3.6cqw] font-semibold text-white">
+      <div class="relative z-10 w-[80%] select-none pointer-events-none text-center text-[3.6cqw] font-semibold text-white" style="text-wrap: balance; line-height: 1.25;">
         ${title}
       </div>
     </div>
@@ -96,9 +96,6 @@ export function buildAboutKiteContentComponent(introNovel) {
     <div class="flex w-full justify-center pb-[4cqw] pt-[4cqw]">
       ${buildAboutKiteHexHtml(introNovel)}
     </div>
-    <p class="user-font mb-[3.2cqw] font-semibold text-[#0b1a2d]">
-      KITE - kurz erklärt
-    </p>
     ${renderDocumentSections(ABOUT_KITE_SECTIONS, { variant: "documentUserScalable" })}
     <div class="mt-[8cqw] flex w-full max-w-full flex-col items-center gap-[3.2cqw]">
       <button type="button" data-about-nav="novel-selector-scene"
@@ -107,7 +104,7 @@ export function buildAboutKiteContentComponent(introNovel) {
       </button>
       <button type="button" data-about-nav="einstieg"
         class="w-[62cqw] max-w-full rounded border-[0.1cqw] border-[#0B1A2D] bg-transparent px-[1.8cqw] py-[3.2cqw] text-center text-[3.2cqw] font-bold uppercase tracking-wider text-[#0B1A2D] transition-opacity active:opacity-80">
-        ZUR EINSTIEGSNOVEL
+        ZUR EINSTIEGS-NOVEL
       </button>
       <button type="button" data-about-nav="knowledge"
         class="w-[62cqw] max-w-full rounded border-[0.1cqw] border-[#0B1A2D] bg-transparent px-[1.8cqw] py-[3.2cqw] text-center text-[3.2cqw] font-bold uppercase tracking-wider text-[#0B1A2D] transition-opacity active:opacity-80">
