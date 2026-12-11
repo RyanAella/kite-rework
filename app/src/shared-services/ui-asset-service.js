@@ -31,6 +31,8 @@ export const UI_ASSETS = {
   "icon.typesize": "assets/Images/IconsAndLogos/Icon_Typesize.png",
   "logo.kite.circle": "assets/Images/LoadingScreen/Kite_Logo_im_Kreis.png",
   "logo.kite.white": "assets/Images/IconsAndLogos/Logo_Kite_Lettering_White.png",
+  "logo.rkiso": "assets/Images/IconsAndLogos/R-KISO_Logo_Screen_RGB.png",
+  "logo.rkiso.white": "assets/Images/IconsAndLogos/R-KISO_Logo_Screen_negativ-weiss.png",
   "logo.sponsor": "assets/Images/IconsAndLogos/Logo_Sponsor.png",
   "popup.person": "assets/Images/PopUp/Person_PopUp.png",
   "shape.novel": "assets/Images/FoundersBubble/Novel_Shape.png",
