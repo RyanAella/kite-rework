@@ -14,6 +14,63 @@ All notable changes to this project will be documented in this file. The format 
 - **Completion Scene**: The "KIT thinks" loop sound (`SFX_KIThinksLoop`) now
   plays while the AI feedback is being generated and stops once the result or
   error is shown
+- **HHN/Kite Content Migration**: All novel content from the Unity
+  HHN/Kite repository was migrated into kite-rework via
+  `migrate_from_kite.sh`, per Unity branch (`main`, `lab01`,
+  `standalone_test`, `ai_traqc`): novels (Twee -> `novels.json`),
+  character and background images, and audio files
+- **Interactive Objects**: Per-novel foreground objects reconstructed from the
+  Unity original (e.g. Wohnzimmer-Lampe with on/off toggle and switch
+  sounds, desk/table plates, plants, bookshelf, cups and vases) driven by
+  `interactive-objects-info.json`
+- **Character Sizes**: Optional per-character `sizeCqw` field in
+  `character-info.json` that sets the character image width in cqw
+  (default 75); used to scale the Vermieter (63) and Notarin (67) to
+  their Unity sizes
+- **Scene Tuner**: New static tool `tools/scene-tuner.html` (also deployed to
+  GitHub Pages under `/tools/`) for visual scene composition: load assets
+  locally or from the deployed site, drag/resize characters and interactive
+  objects with app-identical cqw math, undo/redo, new-novel mode with
+  background selection, and download buttons for merged
+  `interactive-objects-info.json` / `character-info.json`
+
+### Changed
+- **Head Sprites**: Only the slim head folders (`Head_1_slim`, `Head_2_slim`)
+  remain; women always use `Head_1_slim`, men pick randomly between both,
+  Einstieg/Hilfeplanung keep the fixed `Einstieg_Head_1.png`; eyebrow types
+  are now set per gender (Fine/Strong)
+- **Preload Manifest**: `image-paths.json` is now generated during the GitHub
+  Pages deploy instead of being committed to the repository; it is
+  ignored via `.gitignore`, and the Validate workflow now only checks
+  `ui-asset-service.js` against the asset inventory
+- **Character Calibration**: Calibrated all eight novel characters to
+  pixel-match the Unity original: Vermieter (positionX 44, positionY 84,
+  sizeCqw 63), Notarin (positionX 7, positionY 87.5, sizeCqw 67), Intro
+  (positionX 12.5, positionY 75); Presse, Bank, Eltern, Investor and
+  Honorar verified to already match with their existing values
+
+- **Background Reference**: Novels can now share a background image without
+  duplicating it: an optional `background` field in the novel's
+  `interactive-objects-info.json` entry overrides the default
+  `<Name>_BG.png` lookup; the scene tuner writes this field automatically
+- **pages.yml Cleanup**: Removed dead deploy code (`server/public` copy,
+  `master` branch trigger); the deploy now also ships `tools/` (scene tuner)
+- **Manifest Script**: Manifest generation (`image-paths.json`,
+  `ui-asset-service.js`) moved from `import_novel.py` into the dedicated
+  script `generate_manifests.py`; `import_novel.py` only imports novels
+  again and both CI workflows call the new script
+### Removed
+- Legacy non-slim head variant images (`Head_1/Head_2` with
+  skins a-d); `image-paths.json` regenerated accordingly
+
+- **Preloading**: Missing local `image-paths.json` (generated at deploy time)
+  now logs a clear hint instead of a bare JSON syntax error
+- **AGENT.md**: Fixed typos (structure, separated, constructor, e.g.)
+### Fixed
+- **Novel Importer**: `import_novel.py` now auto-joins events on their
+  first appearance
+- **Headset Layer**: The headset now renders in front of the hair
+  (previously the hair covered it), matching the Unity layer order
 
 ---
 

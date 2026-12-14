@@ -39,7 +39,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
-      - name: Copy all assets to public
+      - name: Generate image-paths.json (Preload-Manifest)
+        run: python generate_manifests.py
+
+      - name: Create public folder
         run: |
           mkdir -p public
           # Copy entire app directory

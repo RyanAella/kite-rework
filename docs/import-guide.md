@@ -80,8 +80,8 @@ kite-rework/
 **automatisch** vom Import-Skript erzeugt, indem `app/assets/Images/` rekursiv
 nach Bilddateien durchsucht wird.
 
-- Das passiert bei jedem `python import_novel.py …`-Aufruf automatisch
-- Manuell neu erzeugen (ohne Novel-Import): `python import_novel.py --generate-image-paths`
+- Beim Novel-Import wird sie lokal mit erzeugt
+- Für lokale Entwicklung manuell erzeugen: `python generate_manifests.py`
 - **Format:** JSON-Array mit allen Bildpfaden (relativ zu `/app/`), deterministisch sortiert
 
 ---

@@ -25,9 +25,9 @@ jobs:
 
       - name: Asset-Validierung (image-paths + ui-asset-service)
         run: |
-          python import_novel.py --generate-image-paths
-          git diff --exit-code app/ || {
-            echo "::error::Generierte Dateien sind nicht aktuell, oder es fehlen referenzierte Assets. Bitte 'python import_novel.py --generate-image-paths' ausführen und committen."
+          python generate_manifests.py
+          git diff --exit-code app/src || {
+            echo "::error::ui-asset-service.js ist nicht aktuell, oder es fehlen referenzierte UI-Assets. Bitte python generate_manifests.py ausfuehren und committen."
             exit 1
           }
 
