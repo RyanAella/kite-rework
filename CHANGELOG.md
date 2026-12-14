@@ -247,7 +247,7 @@ All notable changes to this project will be documented in this file. The format 
   - `visual_novel_event_list.txt`
   - `visual_novel_meta_data.txt`
 - **New Novel Assets**: Added Hilfeplanung character and background images
-  - `app/assets/Images/Background/Hilfeplanung_BG.png`
+  - `app/assets/Images/Background/Hilfeplanung_Jonas_BG.png`
   - `app/assets/Images/Character/ClothesImages/Hilfeplanung/Hilfeplanung_Clothes_1.png`
   - `app/assets/Images/Character/HairImages/Hilfeplanung/Hilfeplanung_Hair_1.png`
 - **Python Import Script**: Added `import_novel.py` for dynamic novel import

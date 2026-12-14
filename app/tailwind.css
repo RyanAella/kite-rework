@@ -1611,10 +1611,7 @@
     animation: popInBounce 0.4s forwards;
   }
   .bg-panorama {
-    background-image: url(assets/Images/FoundersBubble/Panorama.png);
-  }
-  .bg-panorama-landschaft {
-    background-image: url(assets/Images/FoundersBubble/Panorama_Landschaft.png);
+    background-image: url(assets/Images/FoundersBubble/neutral_BG.png);
   }
   .button-play {
     background-image: url(assets/Images/Buttons/button_play.png);
