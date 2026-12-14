@@ -13,23 +13,48 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Asset-Validierung (ui-asset-service)
+      - name: UI-Asset-Validierung (Keys und Dateien)
         run: |
-          python generate_manifests.py
-          git diff --exit-code app/src || {
-            echo "::error::ui-asset-service.js ist nicht aktuell, oder es fehlen referenzierte UI-Assets. Bitte python generate_manifests.py ausfuehren und committen."
-            exit 1
+          node --input-type=module -e "
+          import { readFileSync, readdirSync, statSync, existsSync } from 'fs';
+          import { join } from 'path';
+          const svc = readFileSync('app/src/shared-services/ui-asset-service.js', 'utf8');
+          const map = {};
+          for (const m of svc.matchAll(/\"([^\"]+)\":\s*\"assets\/(Images\/[^\"]+)\"/g)) {
+            map[m[1]] = m[2];
           }
+          if (Object.keys(map).length === 0) { console.error('UI_ASSETS map nicht lesbar'); process.exit(1); }
+          let bad = 0;
+          for (const [key, rel] of Object.entries(map)) {
+            if (!existsSync(join('app/assets', rel))) {
+              console.log('::error::UI-Asset-Datei fehlt: ' + key + ' -> app/assets/' + rel);
+              bad++;
+            }
+          }
+          const files = [];
+          (function walk(d) {
+            for (const f of readdirSync(d)) {
+              const p = join(d, f);
+              statSync(p).isDirectory() ? walk(p) : f.endsWith('.js') && files.push(p);
+            }
+          })('app/src');
+          for (const f of files) {
+            const src = readFileSync(f, 'utf8');
+            for (const m of src.matchAll(/uiAsset\(\s*['\"]([^'\"]+)['\"]/g)) {
+              if (!map[m[1]]) {
+                console.log('::error::Unbekannter UI-Asset-Key ' + m[1] + ' in ' + f);
+                bad++;
+              }
+            }
+          }
+          if (bad > 0) { process.exit(1); }
+          console.log('UI-Assets OK (' + Object.keys(map).length + ' Keys, ' + files.length + ' Module geprueft)');
+          "
       - name: JS-Syntax-Check
         run: |
           find app/src -name "*.js" -print0 | xargs -0 -n1 node --check
