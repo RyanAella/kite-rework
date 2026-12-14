@@ -82,7 +82,7 @@ durchsucht wird. Sie liegt **nicht im Repo**, sondern wird beim GitHub-Pages-Dep
 vom Workflow erzeugt (Preload-Manifest für den Ladebalken).
 
 - Beim Novel-Import wird sie lokal mit erzeugt
-- Für lokale Entwicklung manuell erzeugen: `python import_novel.py --generate-image-paths`
+- Für lokale Entwicklung manuell erzeugen: `python generate_manifests.py`
 - **Format:** JSON-Array mit allen Bildpfaden (relativ zu `/app/`), deterministisch sortiert
 
 ---

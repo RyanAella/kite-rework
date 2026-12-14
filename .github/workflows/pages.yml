@@ -40,7 +40,7 @@ jobs:
           python-version: '3.12'
 
       - name: Generate image-paths.json (Preload-Manifest)
-        run: python import_novel.py --generate-image-paths
+        run: python generate_manifests.py
 
       - name: Create public folder
         run: |

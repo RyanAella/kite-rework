@@ -59,7 +59,7 @@ Nach dem Release zeigt `git diff vVorherige vX.Y.Z` sofort, was in der Version g
 
 Bei jedem Push auf `main` (und bei Pull Requests) läuft der Workflow **Validate** (`.github/workflows/validate.yml`):
 
-1. **Asset-Validierung:** `import_novel.py --generate-image-paths` wird ausgeführt; schlagen Assets fehl oder sind die generierten Dateien (`image-paths.json`, `ui-asset-service.js`) nicht committet, schlägt der Lauf rot.
+1. **Asset-Validierung:** `generate_manifests.py` wird ausgeführt; schlagen Assets fehl oder sind die generierten Dateien (`image-paths.json`, `ui-asset-service.js`) nicht committet, schlägt der Lauf rot.
 2. **JS-Syntax-Check:** alle Module in `app/src` werden geparst.
 3. **Import-Pfad-Check:** jeder relative Import muss auf eine existierende Datei zeigen.
 
