@@ -56,6 +56,7 @@ kite-rework/
 │   └── assets/               # Bilder, Audio, Novel-Daten (JSON), Twee-Quellen
 ├── docs/                     # Dokumentation
 ├── import_novel.py           # Twee → KITE-Importer
+├── generate_manifests.py     # Erzeugt image-paths.json & ui-asset-service.js
 ├── style.css                 # Tailwind-Quelle (@layer utilities)
 └── CHANGELOG.md              # Versionierung
 ```

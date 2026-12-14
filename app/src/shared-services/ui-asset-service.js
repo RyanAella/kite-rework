@@ -1,5 +1,5 @@
-// Managed by import_novel.py (--generate-image-paths). Do not edit by hand;
-// run "python import_novel.py --generate-image-paths" to regenerate.
+// Managed by generate_manifests.py. Do not edit by hand;
+// run "python generate_manifests.py" to regenerate.
 // Maps logical asset keys to their file paths under app/assets/Images.
 export const UI_ASSETS = {
   "arrow.down": "assets/Images/DropDown/Arrow_Down.png",

@@ -25,9 +25,9 @@ jobs:
 
       - name: Asset-Validierung (ui-asset-service)
         run: |
-          python import_novel.py --generate-image-paths
+          python generate_manifests.py
           git diff --exit-code app/src || {
-            echo "::error::ui-asset-service.js ist nicht aktuell, oder es fehlen referenzierte UI-Assets. Bitte python import_novel.py --generate-image-paths ausfuehren und committen."
+            echo "::error::ui-asset-service.js ist nicht aktuell, oder es fehlen referenzierte UI-Assets. Bitte python generate_manifests.py ausfuehren und committen."
             exit 1
           }
       - name: JS-Syntax-Check
