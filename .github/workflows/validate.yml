@@ -31,8 +31,8 @@ jobs:
           if (Object.keys(map).length === 0) { console.error('UI_ASSETS map nicht lesbar'); process.exit(1); }
           let bad = 0;
           for (const [key, rel] of Object.entries(map)) {
-            if (!existsSync(join('app/assets', rel))) {
-              console.log('::error::UI-Asset-Datei fehlt: ' + key + ' -> app/assets/' + rel);
+            if (!existsSync(join('app', rel))) {
+              console.log('::error::UI-Asset-Datei fehlt: ' + key + ' -> app/' + rel);
               bad++;
             }
           }
