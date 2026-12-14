@@ -55,10 +55,13 @@ All notable changes to this project will be documented in this file. The format 
   `<Name>_BG.png` lookup; the scene tuner writes this field automatically
 - **pages.yml Cleanup**: Removed dead deploy code (`server/public` copy,
   `master` branch trigger); the deploy now also ships `tools/` (scene tuner)
-- **Manifest Script**: Manifest generation (`image-paths.json`,
-  `ui-asset-service.js`) moved from `import_novel.py` into the dedicated
-  script `generate_manifests.py`; `import_novel.py` only imports novels
-  again and both CI workflows call the new script
+- **Manifest Script**: `import_novel.py` only imports novels again;
+  `generate_manifests.py` just scans `image-paths.json` at deploy time;
+  `ui-asset-service.js` became a regular hand-maintained source file and the
+  Validate workflow now derives the used UI-asset keys from the code and
+  checks them against the asset inventory, so the build tooling carries no
+  branch-specific content
+
 ### Removed
 - Legacy non-slim head variant images (`Head_1/Head_2` with
   skins a-d); `image-paths.json` regenerated accordingly

@@ -1,6 +1,7 @@
-// Managed by generate_manifests.py. Do not edit by hand;
-// run "python generate_manifests.py" to regenerate.
 // Maps logical asset keys to their file paths under app/assets/Images.
+// Hand-maintained source file: edit UI_ASSETS below to add or change assets.
+// The Validate workflow checks that every uiAsset(...) key used in the code
+// exists in this map and that every mapped file is present.
 export const UI_ASSETS = {
   "arrow.down": "assets/Images/DropDown/Arrow_Down.png",
   "arrow.left": "assets/Images/DropDown/Arrow_Left.png",
