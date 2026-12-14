@@ -398,7 +398,7 @@
           "id": "InitialCharacterJoinsEvent001",
           "nextId": "Anfang",
           "eventType": 2,
-          "character": 10,
+          "character": 14,
           "expressionType": 10
         },
         {
@@ -413,7 +413,7 @@
           "id": "Einstieg",
           "nextId": "OptionsLabel1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hi.",
           "expressionType": 11
         },
@@ -455,7 +455,7 @@
           "id": "Ende A",
           "nextId": "Ende A_1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay. War's das?",
           "expressionType": 11
         },
@@ -471,7 +471,7 @@
           "id": "Ende A_2",
           "nextId": "Ende A_3",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Kann ich jetzt gehen?",
           "expressionType": 11
         },
@@ -487,7 +487,7 @@
           "id": "Ende A_4",
           "nextId": "Ende A_End",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Ja. Tschüss.",
           "expressionType": 10
         },
@@ -501,7 +501,7 @@
           "id": "Ende B",
           "nextId": "Ende B_1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay. Dann bis zum nächsten Mal.",
           "expressionType": 10
         },
@@ -517,7 +517,7 @@
           "id": "Ende B_2",
           "nextId": "Ende B_End",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hm. Ja. Ist okay. Tschüss.",
           "expressionType": 9
         },
@@ -531,7 +531,7 @@
           "id": "Ende C",
           "nextId": "Ende C_1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay. Ich muss da erstmal darüber nachdenken.",
           "expressionType": 10
         },
@@ -547,7 +547,7 @@
           "id": "Ende C_2",
           "nextId": "Ende C_3",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay. Tschüss.",
           "expressionType": 10
         },
@@ -569,7 +569,7 @@
           "id": "Ende D",
           "nextId": "Ende D_1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Ich hab keinen Bock mehr. Ihr entscheidet eh alles.",
           "expressionType": 2
         },
@@ -585,7 +585,7 @@
           "id": "Ende D_2",
           "nextId": "Ende D_End",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Lass mich in Ruhe!",
           "expressionType": 2
         },
@@ -599,7 +599,7 @@
           "id": "Ende E",
           "nextId": "Ende E_1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Also bin ich schuld, dass Mama nicht mehr kann. Ich ... ich will nach Hause.",
           "expressionType": 1
         },
@@ -615,7 +615,7 @@
           "id": "Ende E_2",
           "nextId": "Ende E_3",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Ich will nach Hause! Und ruf nicht Mama an, die hat schon genug.",
           "expressionType": 1
         },
@@ -637,7 +637,7 @@
           "id": "S1 Fremdbeschreibung",
           "nextId": "OptionsLabel2",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Die hat's halt auf mich abgesehen. Ich hab nix gemacht, was die anderen nicht auch machen. Keine Ahnung. Kann ich wieder gehen? Ich brauch das hier nicht.",
           "expressionType": 2
         },
@@ -679,7 +679,7 @@
           "id": "S1 Kennenlernen",
           "nextId": "OptionsLabel3",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Was denn? Ich spiel Fußball. Dienstags ist Training. Mehr gibt's da nicht. Kann ich jetzt wieder gehen? Ich brauch das hier nicht.",
           "expressionType": 2
         },
@@ -721,7 +721,7 @@
           "id": "S1 Weißt Du",
           "nextId": "OptionsLabel4",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Weil ich Mist gebaut hab, oder? Hab ich ja auch. Zweimal. Aber das war nicht nur ich. Egal. Kann ich wieder gehen? Ich brauch das hier nicht.",
           "expressionType": 2
         },
@@ -763,7 +763,7 @@
           "id": "S2 Druck",
           "nextId": "OptionsLabel5",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Dann entscheiden die halt. Ist mir doch egal. Ich geh jetzt.",
           "expressionType": 2
         },
@@ -805,7 +805,7 @@
           "id": "S2 Druck Reparatur",
           "nextId": "OptionsLabel6",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hm. Echt jetzt? Sonst wollen alle immer nur wissen, was ich falsch gemacht hab.",
           "expressionType": 5
         },
@@ -838,7 +838,7 @@
           "id": "S2 Mitgehend",
           "nextId": "OptionsLabel7",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hab ich ja auch nicht gesagt, dass ich Hilfe brauch. Ich komm alleine klar.",
           "expressionType": 2
         },
@@ -871,7 +871,7 @@
           "id": "S2 Prüfend",
           "nextId": "OptionsLabel8",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Und wenn's nicht stimmt?",
           "expressionType": 5
         },
@@ -904,7 +904,7 @@
           "id": "S2 Regeln",
           "nextId": "OptionsLabel9",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay, okay. Mach ich. Wenn die mich einfach in Ruhe lassen würden.",
           "expressionType": 1
         },
@@ -937,7 +937,7 @@
           "id": "S2 Verfahren",
           "nextId": "OptionsLabel10",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Die Frau von der Familienhilfe? Die fragt immer nur, ob ich Hausaufgaben gemacht habe. Mit Mama redet die richtig. Mit mir nicht.",
           "expressionType": 2
         },
@@ -970,7 +970,7 @@
           "id": "S2 Übergehend",
           "nextId": "OptionsLabel11",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Und wenn ich mich nicht dran halte?",
           "expressionType": 5
         },
@@ -1003,7 +1003,7 @@
           "id": "S3 Benennend",
           "nextId": "OptionsLabel12",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hä? Mir geht's gut. Wieso is das jetzt wichtig?",
           "expressionType": 5
         },
@@ -1036,7 +1036,7 @@
           "id": "S3 Benennend Frage",
           "nextId": "OptionsLabel13",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hm. Lina fragt das manchmal. Ob alles okay ist. Sonst fragt das keiner.",
           "expressionType": 10
         },
@@ -1069,7 +1069,7 @@
           "id": "S3 Mitgehend",
           "nextId": "OptionsLabel14",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Ja. Okay. Hab ich eh nicht vor. Aber die Lehrerin sieht immer nur mich.",
           "expressionType": 2
         },
@@ -1102,7 +1102,7 @@
           "id": "S3 Nerven",
           "nextId": "OptionsLabel15",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Die nerven halt.",
           "expressionType": 2
         },
@@ -1144,7 +1144,7 @@
           "id": "S3 Pause",
           "nextId": "OptionsLabel16",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Geht schon. Die sagen das nur, weil Mama oft arbeitet. Das ist doch nicht schlimm, dass sie arbeitet.",
           "expressionType": 11
         },
@@ -1177,7 +1177,7 @@
           "id": "S3 Prüfend",
           "nextId": "OptionsLabel17",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Der Noah. Und der Elias. Die machen dauernd Sprüche. Und dann sag ich was zurück, und dann ... keine Ahnung.",
           "expressionType": 2
         },
@@ -1210,7 +1210,7 @@
           "id": "S3 Prüfend Sagen",
           "nextId": "OptionsLabel18",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Dass bei uns eh nie jemand zu Hause ist. Und dass Lina meine Mama ist, weil sie mich immer abholt. Ich heul nicht, okay? Das ist mir egal, was die sagen.",
           "expressionType": 1
         },
@@ -1243,7 +1243,7 @@
           "id": "S3 Prüfend Schubsen",
           "nextId": "OptionsLabel19",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Ich hab den Noah geschubst. Nur geschubst! Und dann hat die Aufsicht nur mich gesehen. Der Noah kriegt nie Stress.",
           "expressionType": 2
         },
@@ -1276,7 +1276,7 @@
           "id": "S3 Sieht Nur Mich",
           "nextId": "OptionsLabel20",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Wenn der Noah quatscht, sagt sie nix. Bei mir kommt sofort \"Jonas!\". Und bei Streit bin ich der, der in der Pause stehen muss.",
           "expressionType": 2
         },
@@ -1309,7 +1309,7 @@
           "id": "S4 Benennend",
           "nextId": "OptionsLabel21",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hm. Keine Ahnung. Is ja auch egal.",
           "expressionType": 1
         },
@@ -1342,7 +1342,7 @@
           "id": "S4 Einstieg",
           "nextId": "OptionsLabel22",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Lina? Die macht ja eh alles richtig. Die kriegt nie Stress. Um die muss sich niemand Sorgen machen.",
           "expressionType": 1
         },
@@ -1384,7 +1384,7 @@
           "id": "S4 Mitgehend",
           "nextId": "OptionsLabel23",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Siehste. Lina hat die Einsen, ich hab den Ärger. So ist das bei uns.",
           "expressionType": 1
         },
@@ -1417,7 +1417,7 @@
           "id": "S4 Prüfend",
           "nextId": "OptionsLabel24",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Weiß nicht. Alle sagen immer, wie toll sie ist. Und sie ist ja auch nett. Das ist das Blöde.",
           "expressionType": 1
         },
@@ -1450,7 +1450,7 @@
           "id": "S4 Prüfend Lina",
           "nextId": "OptionsLabel25",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Dienstags macht sie Abendessen. Sie holt mich vom Training ab. Und sie fragt, ob ich meine Sachen habe. Wenn sie das nicht machen würde, würd ich's vergessen. Mama ist dann ja auf Arbeit.",
           "expressionType": 9
         },
@@ -1483,7 +1483,7 @@
           "id": "S5 Bedarf",
           "nextId": "OptionsLabel26",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Kleine Gruppe? Mit wem denn? Und muss ich da jeden Tag hin?",
           "expressionType": 5
         },
@@ -1525,7 +1525,7 @@
           "id": "S5 Bedarf Wünsche",
           "nextId": "OptionsLabel27",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Dass ich nicht nur lernen muss. Und dass Fußball nicht ausfällt. Und dass nicht wieder alle denken, ich bin der Problemfall. Ach, egal.",
           "expressionType": 1
         },
@@ -1567,7 +1567,7 @@
           "id": "S5 Einstieg",
           "nextId": "S5 Einstieg_1",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Und? Was passiert jetzt?",
           "expressionType": 5
         },
@@ -1617,7 +1617,7 @@
           "id": "S5 Entlastung",
           "nextId": "OptionsLabel29",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Tagesgruppe? Und das wegen Mama? Also bin ich das Problem. Mama hat eh schon genug.",
           "expressionType": 1
         },
@@ -1659,7 +1659,7 @@
           "id": "S5 Lehrerin",
           "nextId": "OptionsLabel30",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Und was sagt die dann? Dass ich schuld bin?",
           "expressionType": 5
         },
@@ -1701,7 +1701,7 @@
           "id": "S5 Lehrerin Vorher",
           "nextId": "OptionsLabel31",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Vorher? Echt? Das fragt sonst keiner. Die anderen sagen halt Sachen. Aber nie, wenn die Aufsicht kommt.",
           "expressionType": 9
         },
@@ -1734,7 +1734,7 @@
           "id": "S6 Benannt",
           "nextId": "OptionsLabel32",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Hm. Ja, schon.",
           "expressionType": 10
         },
@@ -1767,7 +1767,7 @@
           "id": "S6 Routine",
           "nextId": "OptionsLabel33",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay. Ist gut.",
           "expressionType": 10
         },
@@ -1800,7 +1800,7 @@
           "id": "S6 Verschoben",
           "nextId": "OptionsLabel34",
           "eventType": 4,
-          "character": 10,
+          "character": 14,
           "text": "Okay. Und wir reden nochmal, bevor die anderen dabei sind? Nur wir zwei?",
           "expressionType": 9
         },

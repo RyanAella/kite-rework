@@ -59,7 +59,7 @@ export async function characterInfoLoader(novelName, characterId) {
   // Frauen bekommen immer Head_1_slim, Maenner zufaellig Head_1_slim/Head_2_slim
   // (es gibt nur noch die slim-Kopf-Ordner, die normalen Head_1/Head_2 sind entfernt).
   const isFemale = characterInfo["female"] === true;
-  characterInfo["headSpriteId"] = isFemale ? 1 : Math.floor(Math.random() * headSpriteCount) + 1;
+  characterInfo["headSpriteId"] = characterInfo.headSpriteId ?? (isFemale ? 1 : Math.floor(Math.random() * headSpriteCount) + 1);
   characterInfo["eyebrowType"] = isFemale ? "Fine" : "Strong";
 
   return characterInfo;

@@ -223,6 +223,7 @@ class NovelScene extends HTMLElement {
   async addCharacter(characterId) {
     let characterBox = await CharacterBox.create(this.novel['name'], characterId, this.characterObjectSync[characterId] ?? []);
     this.background.appendChild(characterBox);
+    this.attachSyncedObjects(characterBox, characterId);
     this.eventResolver.addCharacterCallback();
   }
 
@@ -236,6 +237,27 @@ class NovelScene extends HTMLElement {
       this.characterObjectSync[characterId] = [];
     }
     this.characterObjectSync[characterId].push(object);
+    const characterBox = this.background.querySelector(`#character-${characterId}`);
+    if (characterBox) {
+      this.attachSyncedObjects(characterBox, characterId);
+    }
+  }
+
+  /**
+   * Attaches objects synced to a character into the character box, mirroring the Unity
+ * prefab hierarchy where decorations (e.g. the mug) are children of the character.
+   * The character box spans the whole background (its origin equals the scene
+   * container origin), so attached objects keep their scene coordinates while
+   * following the character like children of the Unity prefab.
+   * @param {HTMLElement} characterBox
+   * @param {Number} characterId
+   */
+  attachSyncedObjects(characterBox, characterId) {
+    for (const object of this.characterObjectSync[characterId] ?? []) {
+      if (object.dataset.attachedToCharacter) continue;
+      object.dataset.attachedToCharacter = `true`;
+      characterBox.appendChild(object);
+    }
   }
 
   /**
@@ -264,6 +286,7 @@ class NovelScene extends HTMLElement {
       switch (oldEvent.eventType) {
         case EVENT_TYPES.characterJoin:
           let characterBox = await CharacterBox.create(this.novel['name'], oldEvent.character, this.characterObjectSync[oldEvent.character] ?? []);
+          this.attachSyncedObjects(characterBox, oldEvent.character);
           if (oldEvent.expressionType) {
             characterBox.updateCharacterExpression(oldEvent.expressionType);
           }

@@ -21,7 +21,7 @@ export async function addElements(CharacterBox, characterInfo) {
   
   //Hands
   if(characterInfo["hasHands"]) {
-    paths.push(['ImgHands', pathFinding(characterInfo, "Hands"), "z-40"]);
+    paths.push(["ImgHands", pathFinding(characterInfo, "Hands"), "z-30"]);
   }
 
   //Hair was moved up (before Headset) so the headset renders in front of the hair, as in Unity.
@@ -33,7 +33,8 @@ export async function addElements(CharacterBox, characterInfo) {
     img.className = `pointer-events-none absolute col-start-1 row-start-1 object-contain ${paths[i][2]}`;
     img.style.width = `${characterInfo["sizeCqw"] ?? 75}cqw`;
     img.style.left = `${characterInfo["positionX"]}cqw`;
-    img.style.top = `${characterInfo["positionY"]}cqw`;
+    img.style.top = `${characterInfo["positionY"] + (paths[i][0] === "ImgHands" ? (characterInfo["handsOffsetY"] ?? 0) : 0)}cqw`;
+    if (paths[i][0] === "ImgHands") img.style.zIndex = 31;
     img.style.rotate = "0deg";
     CharacterBox.appendChild(img);
   }
