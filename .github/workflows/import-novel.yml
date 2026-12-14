@@ -1,0 +1,81 @@
+name: Novel Import
+
+# Importiert Novels aus app/assets/novels_twee/ automatisch, sobald dort
+# Dateien per GitHub-Weboberflaeche angelegt oder geaendert werden.
+# Der Kollegin reichen Browser + Schreibrechte; kein Python, keine IDE noetig.
+
+on:
+  push:
+    branches: [ main, Hilfeplanung ]
+    paths:
+      - "app/assets/novels_twee/**"
+  workflow_dispatch:
+    inputs:
+      novel_folder:
+        description: "Novel-Ordner unter app/assets/novels_twee/ (leer lassen = alle Ordner)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novel-import-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ermittle Novel-Ordner
+        id: folders
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ github.event.inputs.novel_folder }}" ]; then
+            FOLDERS="${{ github.event.inputs.novel_folder }}"
+          elif [ "${{ github.event_name }}" = "push" ] && [ -n "${{ github.event.before }}" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            FOLDERS=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- app/assets/novels_twee/ | cut -d/ -f4 | sort -u)
+          else
+            # Erster Lauf auf einem Branch oder Force-Push: alle gueltigen Ordner
+            FOLDERS=$(for d in app/assets/novels_twee/*/; do
+              [ -f "${d}visual_novel_meta_data.txt" ] && basename "$d"
+            done)
+          fi
+          FOLDERS=$(echo "$FOLDERS" | xargs)
+          echo "folders=$FOLDERS" >> $GITHUB_OUTPUT
+          echo "Zu importierende Ordner: $FOLDERS"
+
+      - name: Importiere Novels
+        run: |
+          for folder in ${{ steps.folders.outputs.folders }}; do
+            if [ ! -f "app/assets/novels_twee/$folder/visual_novel_meta_data.txt" ]; then
+              echo "::warning::Ordner '$folder' hat keine visual_novel_meta_data.txt - uebersprungen"
+              continue
+            fi
+            echo "::group::Import: $folder"
+            python import_novel.py "app/assets/novels_twee/$folder" --append
+            echo "::endgroup::"
+          done
+
+      - name: Manifeste aktualisieren
+        run: python generate_manifests.py
+
+      - name: Committen und pushen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/assets/json/novels.json app/src/shared-services/ui-asset-service.js
+          if git diff --staged --quiet; then
+            echo "Keine Aenderungen - nichts zu committen."
+            exit 0
+          fi
+          git commit -m "chore(content): import novels from novels_twee (automated)"
+          git push
