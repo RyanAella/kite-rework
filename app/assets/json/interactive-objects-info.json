@@ -1,7 +1,7 @@
 {
   "visualNovels": [
     {
-      "name":"Einstieg",
+      "name": "Einstieg",
       "interactiveObjects": [
         {
           "id": "vordergrund_leiste",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "name":"Eltern",
+      "name": "Eltern",
       "interactiveObjects": [
         {
           "id": "wohnzimmer_lampe",
@@ -66,8 +66,8 @@
           "states": {
             "idle": "assets/Images/EventAnimations/Eltern/Jug_1.png",
             "steaming_1": "assets/Images/EventAnimations/Eltern/Jug_2.png",
-            "steaming_2": "assets/Images/EventAnimations/Eltern/Jug_3.png", 
-            "steaming_3": "assets/Images/EventAnimations/Eltern/Jug_4.png"  
+            "steaming_2": "assets/Images/EventAnimations/Eltern/Jug_3.png",
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Jug_4.png"
           },
           "sound": "BoilingWater"
         },
@@ -85,8 +85,7 @@
             "idle": "assets/Images/EventAnimations/Eltern/Mug_G1.png",
             "steaming_1": "assets/Images/EventAnimations/Eltern/Mug_G2.png",
             "steaming_2": "assets/Images/EventAnimations/Eltern/Mug_G3.png",
-            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_G4.png" 
-
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_G4.png"
           },
           "sound": "BoilingWater"
         },
@@ -104,7 +103,7 @@
             "idle": "assets/Images/EventAnimations/Eltern/Mug_V1.png",
             "steaming_1": "assets/Images/EventAnimations/Eltern/Mug_V2.png",
             "steaming_2": "assets/Images/EventAnimations/Eltern/Mug_V3.png",
-            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_V4.png" 
+            "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_V4.png"
           },
           "sound": "BoilingWater",
           "syncToCharacter": 8
@@ -112,8 +111,8 @@
       ]
     },
     {
-      "name":"Honorar",
-      "interactiveObjects":[
+      "name": "Honorar",
+      "interactiveObjects": [
         {
           "id": "tisch",
           "x": 0,
@@ -160,8 +159,8 @@
       ]
     },
     {
-      "name":"Investor",
-      "interactiveObjects":[
+      "name": "Investor",
+      "interactiveObjects": [
         {
           "id": "pflanze",
           "x": 680,
@@ -182,8 +181,8 @@
       ]
     },
     {
-      "name":"Bank",
-      "interactiveObjects":[
+      "name": "Bank",
+      "interactiveObjects": [
         {
           "id": "pflanze",
           "x": 680,
@@ -238,8 +237,8 @@
       ]
     },
     {
-      "name":"Notarin",
-      "interactiveObjects":[
+      "name": "Notarin",
+      "interactiveObjects": [
         {
           "id": "pflanze",
           "x": 680,
@@ -307,8 +306,8 @@
       ]
     },
     {
-      "name":"Presse",
-      "interactiveObjects":[
+      "name": "Presse",
+      "interactiveObjects": [
         {
           "id": "tisch",
           "x": -60,
@@ -319,9 +318,9 @@
           "currentState": "default",
           "classes": "max-w-none",
           "states": {
-          "default": "assets/Images/EventAnimations/Presse/Presse_Desk.png"
+            "default": "assets/Images/EventAnimations/Presse/Presse_Desk.png"
           }
-        },  
+        },
         {
           "id": "glas",
           "x": 180,
@@ -363,8 +362,8 @@
       ]
     },
     {
-      "name":"Vermieter",
-      "interactiveObjects":[
+      "name": "Vermieter",
+      "interactiveObjects": [
         {
           "id": "pflanze",
           "x": 105,
@@ -385,7 +384,7 @@
       ]
     },
     {
-      "name":"Hilfeplanung",
+      "name": "Hilfeplanung",
       "interactiveObjects": [
         {
           "id": "wohnzimmer_lampe",
@@ -434,11 +433,18 @@
             "steaming_1": "assets/Images/EventAnimations/Eltern/Mug_G2.png",
             "steaming_2": "assets/Images/EventAnimations/Eltern/Mug_G3.png",
             "steaming_3": "assets/Images/EventAnimations/Eltern/Mug_G4.png"
-
           },
           "sound": "BoilingWater"
         }
       ]
+    },
+    {
+      "name": "Controlling",
+      "interactiveObjects": []
+    },
+    {
+      "name": "Vertrieb",
+      "interactiveObjects": []
     }
   ]
 }
