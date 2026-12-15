@@ -8,25 +8,14 @@ const ABOUT_KITE_SECTIONS = [
   {
     heading: "Was ist diese App?",
     paragraphs: [
-      "Dies ist eine gamifizierte Web-App. Du schlüpfst in die Rolle einer Fachkraft im Jugendamt und erlebst beispielhaft vier Gespräche mit den Mitgliedern einer Familie im Vorfeld eines Hilfeplangesprächs. Dabei trainierst du Reflexion und Handlungskompetenz in solchen Gesprächen.",
-    ],
-  },
-  {
-    heading: "Für wen ist diese App gedacht?",
-    paragraphs: [
-      "Die Anwendung richtet sich an Fachkräfte im Sozialwesen. In spielerischer Weise setzen sich die Nutzenden mit typischen Rollenverteilungen in Familien, mit Erwartungen und geschlechtsspezifischen Vorurteilen und Verzerrungen auseinander und reflektieren diese mithilfe des KI-generierten Feedbacks. So entsteht ein tieferes Bewusstsein zu Biases in Beratungsgesprächen – und die Möglichkeit, darauf aufbauend in der Praxis reflektierter mit dieser Art der Verzerrung von Erwartungen umzugehen.",
-    ],
-  },
-  {
-    heading: "Wozu dient diese App?",
-    paragraphs: [
-      "Die App hilft dir, geschlechterspezifische Rollenverteilung in Familien zu reflektieren, Vorurteile zu erkennen und im Beratungsprozess zur Sprache zu bringen. Ziel ist es, dass Fachkräfte gestärkt werden, durch das Sichtbarmachen von Vorurteilen und Rollenbildern mit den Klient*innen gemeinsam neue Handlungsoptionen zu entwickeln.",
+      "Dies ist eine gamifizierte Web-App. Du schlüpfst in verschiedene Rollen und führst Gespräche mit unterschiedlichen Gesprächspartner*innen, die auf verschiedene Weise herausfordernd sein können. Dabei trainierst du Reflexion und Handlungskompetenz in Gesprächen.",
+      "Diese Anwendung ist zunächst eine Testversion. Mit ihr übertragen wir ein erprobtes System – die App KITE – auf ein neues Anwendungsfeld, nämlich verschiedene Arten von herausfordernden Gesprächen. In spielerischer Weise tauchen die Nutzenden in verschiedene Gesprächssituationen ein und reflektieren anschließend die genutzten Gesprächshaltungen und gewählte Aussagen mithilfe des KI-generierten Feedbacks.",
     ],
   },
   {
     heading: "Wie kam es zu dieser App?",
     paragraphs: [
-      "Die Anwendung wurde entwickelt auf der Basis von KITE, einer App zu Diskriminierungserfahrungen von Gründerinnen. Die App zu den Hilfeplan-Vorgesprächen prüft, inwieweit die Funktionsweise von KITE anpassbar ist für verschiedene Anwendungsfälle im Bereich des Sozialwesens. Die Vorgespräche mit den Familienmitgliedern im Vorfeld des Hilfeplangesprächs sind ein beispielhafter Anwendungsfall für das Sozialwesen.",
+      "Die Anwendung wurde entwickelt auf der Basis von KITE, einer App zu Diskriminierungserfahrungen von Gründerinnen. Die vorliegende App prüft, inwieweit die Funktionsweise von KITE anpassbar ist für verschiedene Anwendungsfälle im Bereich des Sozialwesens.",
     ],
   },
   {
@@ -38,7 +27,7 @@ const ABOUT_KITE_SECTIONS = [
   {
     heading: "Wie funktioniert das KI-Feedback?",
     paragraphs: [
-      "Nach jedem Dialog erhältst du ein KI-basiertes Feedback. Die KI analysiert die Gespräche, weist auf Vorurteile hin (z. B. Erwartungen an Töchter, traditionelle Rollenverteilung in Familien) und zeigt Strategien mit Vor- und Nachteilen auf. Eine Übersicht und Erklärung der verschiedenen Biases findest du in der Wissensbasis.",
+      "Nach jedem Dialog erhältst du ein KI-basiertes Feedback. Die KI analysiert die Gespräche, weist auf Vorurteile hin (z.B. Erwartungen an Töchter, traditionelle Rollenverteilung in Familien) und zeigt Strategien mit Vor- und Nachteilen auf. Eine Übersicht und Erklärung der verschiedenen Biases findest du in der Wissensbasis.",
     ],
   },
   {

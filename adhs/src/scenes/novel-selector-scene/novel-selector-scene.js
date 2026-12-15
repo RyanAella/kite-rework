@@ -50,6 +50,11 @@ class NovelSelectorScene extends HTMLElement {
     this.renderHTML();
     this.addEventListeners();
     this.boundMovedElements = moveElements.bind(this, hexScrollingFactor, viewportSize, hexSizeX);
+    // Ohne Intro-Animation (eine Novel im Panorama): Startposition direkt setzen,
+    // damit das Panorama beim Betreten nicht in die Mitte hineingleitet.
+    if (this.novels.length <= 1) {
+      this.bgPos = (this.firstHexPos - (viewportSize - hexSizeX) / 2) / hexScrollingFactor;
+    }
     this.boundMovedElements();
     if (this.args && this.args.fromCompletion) {
       playNumberBlinkSequence();
@@ -60,7 +65,7 @@ class NovelSelectorScene extends HTMLElement {
 
     this.sceneManager = document.querySelector("scene-manager");
     this.boundPlayAnimation = playIntroAnimation.bind(this, hexScrollingFactor, viewportSize, hexSizeX);
-    if (this.sceneManager.enterFirstTime) {
+    if (this.sceneManager.enterFirstTime && this.novels.length > 1) {
       setTimeout(() => this.boundPlayAnimation(), 1000);
     }
   }
