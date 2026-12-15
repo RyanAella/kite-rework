@@ -10,18 +10,18 @@
       "novelEvents": [
         {
           "id": "InitialCharacterJoinsEvent001",
-          "nextId": "Anfang",
+          "nextId": "Willkommen",
           "eventType": 2,
           "character": 2,
           "expressionType": 10
         },
         {
-          "id": "Anfang",
+          "id": "Willkommen",
           "nextId": "OptionsLabel1",
           "eventType": 4,
-          "character": 4,
-          "text": "Hallo und herzlich willkommen zum Training Hilfeplanung! Schön, dass du hier bist. Möchtest du direkt loslegen oder erst mehr darüber erfahren, wie das Training funktioniert?",
-          "expressionType": 10
+          "character": 2,
+          "text": "Willkommen! Schön, dass du da bist. Diese App bietet dir interaktive Gesprächstrainings für den professionellen Umgang mit Menschen in unterschiedlichen Lebens- und Arbeitssituationen.",
+          "expressionType": 9
         },
         {
           "id": "OptionsLabel1",
@@ -38,7 +38,7 @@
           "eventType": 5,
           "character": 0,
           "onChoice": "Mehr über die App",
-          "text": "Erzähl mir mehr über das Training.",
+          "text": "Erzähl mir mehr über die App.",
           "expressionType": 0
         },
         {
@@ -49,19 +49,19 @@
           "expressionType": 0
         },
         {
-          "id": "Beispiel Spielsituation",
-          "nextId": "Beispiel Spielsituation_1",
+          "id": "Abkuerzung",
+          "nextId": "Abkuerzung_1",
           "eventType": 4,
           "character": 2,
-          "text": "Stell dir vor, du sprichst mit einer Tochter in der Familie. Sie ist 15 und erzählt, dass sie nachmittags ihren kleinen Bruder abholt und Abendessen macht, wenn ihre Mutter Spätschicht hat.",
+          "text": "KITE steht für KI-Thinktank Entrepreneurship.",
           "expressionType": 9
         },
         {
-          "id": "Beispiel Spielsituation_1",
+          "id": "Abkuerzung_1",
           "nextId": "OptionsLabel2",
           "eventType": 4,
           "character": 2,
-          "text": "Du kannst dann zum Beispiel nachfragen, wie oft das vorkommt, sie für ihr Verantwortungsbewusstsein loben oder zu einem anderen Thema wechseln. Jede dieser Reaktionen führt das Gespräch in eine andere Richtung.",
+          "text": "Das Grundgerüst dieser Anwendung ist in einem Projekt gefördert vom Bundesministerium für Bildung, Familie, Soziales, Frauen und Jugend (BMBFSFJ) entstanden. Dort ging es um Gründerinnen, deshalb \"Entrepreneurship\".",
           "expressionType": 9
         },
         {
@@ -69,8 +69,8 @@
           "nextId": "OptionsLabel2OptionsLabel2",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Bias Beispiel",
-          "text": "Und wo kommen da Biases ins Spiel?",
+          "onChoice": "Spielstart",
+          "text": "Danke, ich bin bereit.",
           "expressionType": 0
         },
         {
@@ -78,8 +78,8 @@
           "nextId": "OptionsLabel2OptionsLabel2OptionsLabel2",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
-          "text": "Ich verstehe, lass uns loslegen.",
+          "onChoice": "KI Rolle",
+          "text": "Und welche Rolle spielt KI?",
           "expressionType": 0
         },
         {
@@ -90,27 +90,19 @@
           "expressionType": 0
         },
         {
-          "id": "Bias Beispiel",
-          "nextId": "Bias Beispiel_1",
+          "id": "Beispiel Spielsituation",
+          "nextId": "Beispiel Spielsituation_1",
           "eventType": 4,
           "character": 2,
-          "text": "Biases stecken in den Aussagen, die du als Fachkraft auswählst, nicht bei deinen Gesprächspartner*innen. Was die Familienmitglieder sagen, ist vorgegeben. Entscheidend ist, wie du darauf reagierst.",
+          "text": "Stell dir vor, du sprichst mit einer Kollegin, die von AD(H)S betroffen ist. Sie soll eine Veranstaltung planen, doch es fällt ihr schwer, Ordnung in die Sache zu bringen.",
           "expressionType": 9
         },
         {
-          "id": "Bias Beispiel_1",
-          "nextId": "Bias Beispiel_2",
-          "eventType": 4,
-          "character": 2,
-          "text": "Ein Lob wie „Du bist für dein Alter schon ziemlich verantwortungsbewusst\" kann wertschätzend gemeint sein und zugleich festigen, dass ein Mädchen wie selbstverständlich Sorgearbeit übernimmt.",
-          "expressionType": 9
-        },
-        {
-          "id": "Bias Beispiel_2",
+          "id": "Beispiel Spielsituation_1",
           "nextId": "OptionsLabel3",
           "eventType": 4,
           "character": 2,
-          "text": "Weitere Beispiele sind die Annahme, eine Jugendliche wisse schon, worum es beim Hilfeplan geht, oder einem Jungen eher einen technischen Beruf nahezulegen.",
+          "text": "Du bekommst verschiedene Antwortmöglichkeiten, um zu reagieren. Abschließend analysiert die KI dein Verhalten und deine Reaktionen.",
           "expressionType": 9
         },
         {
@@ -119,7 +111,7 @@
           "eventType": 5,
           "character": 0,
           "onChoice": "Noch eine Frage",
-          "text": "Und wie sieht das Feedback aus?",
+          "text": "Verlaufen die Gespräche immer gleich?",
           "expressionType": 0
         },
         {
@@ -128,7 +120,7 @@
           "eventType": 5,
           "character": 0,
           "onChoice": "Spielstart",
-          "text": "Ich verstehe, lass uns loslegen.",
+          "text": "Danke, ich bin bereit.",
           "expressionType": 0
         },
         {
@@ -139,11 +131,11 @@
           "expressionType": 0
         },
         {
-          "id": "Letzter Schritt",
+          "id": "KI Rolle",
           "nextId": "OptionsLabel4",
           "eventType": 4,
           "character": 2,
-          "text": "Im nächsten Schritt landest du auf der Auswahlseite. Dort wählst du aus, mit welchem Familienmitglied du sprechen möchtest. Jede Entscheidung beeinflusst den Verlauf des Gesprächs.",
+          "text": "Die KI in KITE analysiert die Dialoge, um dir zu helfen, dein Verhalten zu reflektieren. So kannst du lernen, wie du besser durch ein schwieriges Gespräch kommst.",
           "expressionType": 9
         },
         {
@@ -152,7 +144,7 @@
           "eventType": 5,
           "character": 0,
           "onChoice": "Spielstart",
-          "text": "Los geht's!",
+          "text": "Ich bin bereit, lass uns starten.",
           "expressionType": 0
         },
         {
@@ -161,7 +153,7 @@
           "eventType": 5,
           "character": 0,
           "onChoice": "Mehr über die App",
-          "text": "Ich möchte nochmal alle Informationen hören.",
+          "text": "Ich möchte nochmal alle Informationen bekommen.",
           "expressionType": 0
         },
         {
@@ -172,27 +164,11 @@
           "expressionType": 0
         },
         {
-          "id": "Mehr Details",
-          "nextId": "Mehr Details_1",
-          "eventType": 4,
-          "character": 2,
-          "text": "Du formulierst nicht frei, sondern wählst in jedem Schritt aus mehreren vorgegebenen Fragen und Antworten. Je nachdem, wie du wählst, verläuft das Gespräch anders.",
-          "expressionType": 9
-        },
-        {
-          "id": "Mehr Details_1",
-          "nextId": "Mehr Details_2",
-          "eventType": 4,
-          "character": 2,
-          "text": "Am Ende bekommst du ein KI-generiertes Feedback zu dem Gesprächsweg, den du gewählt hast.",
-          "expressionType": 9
-        },
-        {
-          "id": "Mehr Details_2",
+          "id": "Letzter Schritt",
           "nextId": "OptionsLabel5",
           "eventType": 4,
           "character": 2,
-          "text": "Ziel des Spieles ist nicht, alles richtig zu machen, sondern eine erweitertes Bewusstsein zu geschlechtsspezifische Biases zu entwickeln – und aufbauend darauf in Zukunft bewusster mit solchen Formulierungen umgehen zu können.",
+          "text": "Im nächsten Schritt landest du auf der Auswahlseite. Dort kannst du eine Gesprächssituation auswählen.",
           "expressionType": 9
         },
         {
@@ -200,8 +176,8 @@
           "nextId": "OptionsLabel5OptionsLabel5",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Beispiel Spielsituation",
-          "text": "Gibt es ein Beispiel für so eine Situation?",
+          "onChoice": "Spielstart",
+          "text": "Los geht's!",
           "expressionType": 0
         },
         {
@@ -209,12 +185,62 @@
           "nextId": "OptionsLabel5OptionsLabel5OptionsLabel5",
           "eventType": 5,
           "character": 0,
+          "onChoice": "Mehr über die App",
+          "text": "Ich möchte nochmal alle Informationen bekommen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Mehr Details",
+          "nextId": "Mehr Details_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Du kannst hier in verschiedenen realitätsnahen Szenarien erproben, wie sich Gespräche entwickeln, wenn du unterschiedliche Gesprächshaltungen und Reaktionen wählst.",
+          "expressionType": 9
+        },
+        {
+          "id": "Mehr Details_1",
+          "nextId": "OptionsLabel6",
+          "eventType": 4,
+          "character": 2,
+          "text": "Zu jedem Dialog bekommst du ein KI-generiertes Feedback, das dir zeigt, wie du dich geschlagen hast.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Beispiel Spielsituation",
+          "text": "Gibt es ein Beispiel für so eine Situation?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Was ist KITEII",
+          "text": "Was ist die Geschichte hinter dieser App?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
           "onChoice": "Spielstart",
           "text": "Ich bin bereit, lass uns starten.",
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -230,43 +256,10 @@
         },
         {
           "id": "Mehr Funktionen_1",
-          "nextId": "OptionsLabel6",
-          "eventType": 4,
-          "character": 2,
-          "text": "Du kannst dir auch Gespräche merken, die du später spielen möchtest, und sehen, wie oft du sie schon gespielt hast.",
-          "expressionType": 9
-        },
-        {
-          "id": "OptionsLabel6",
-          "nextId": "OptionsLabel6OptionsLabel6",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "Spielstart",
-          "text": "Danke für die Infos, lass uns anfangen.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel6OptionsLabel6",
-          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "Zusammenfassung",
-          "text": "Kannst du mir alles nochmal zusammenfassen?",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel6OptionsLabel6OptionsLabel6",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
-          "id": "Mehr über die App",
           "nextId": "OptionsLabel7",
           "eventType": 4,
           "character": 2,
-          "text": "Diese App beschäftigt sich spielerisch mit Biases, also impliziten Annahmen oder Erwartungen. Konkret wird am Beispiel von Vorgesprächen vor einem Hilfeplangespräch im Jugendamt erprobt, wie geschlechtsspezifische Biases wirken. In diesem Training übernimmst du die Rolle einer Fachkraft im Jugendamt. In zwei Wochen steht ein Hilfeplangespräch an, und vorher sprichst du mit den Beteiligten einzeln.",
+          "text": "Du kannst dir auch Novels merken, die du später spielen möchtest, und sehen, wie oft du sie schon gespielt hast.",
           "expressionType": 9
         },
         {
@@ -274,8 +267,8 @@
           "nextId": "OptionsLabel7OptionsLabel7",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Mehr Details",
-          "text": "Klingt interessant, erzähl mir mehr.",
+          "onChoice": "Spielstart",
+          "text": "Danke für die Infos, lass uns anfangen.",
           "expressionType": 0
         },
         {
@@ -283,8 +276,8 @@
           "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
-          "text": "Okay, lass uns anfangen.",
+          "onChoice": "Zusammenfassung",
+          "text": "Kannst du mir alles nochmal zusammenfassen?",
           "expressionType": 0
         },
         {
@@ -295,19 +288,19 @@
           "expressionType": 0
         },
         {
-          "id": "Noch eine Frage",
-          "nextId": "Noch eine Frage_1",
+          "id": "Mehr über die App",
+          "nextId": "Mehr über die App_1",
           "eventType": 4,
           "character": 2,
-          "text": "Das Feedback bezieht sich nur auf den Weg, den du tatsächlich gewählt hast. Es zeigt dir, was deine Reaktionen im Gespräch ermöglicht haben, wo Biases mitschwingen können, und ordnet das Gespräch am Ende fachlich ein.",
+          "text": "Du befindest dich in einer Lernumgebung, die dir hilft, besser mit herausfordernden Gesprächssituationen umzugehen.",
           "expressionType": 9
         },
         {
-          "id": "Noch eine Frage_1",
+          "id": "Mehr über die App_1",
           "nextId": "OptionsLabel8",
           "eventType": 4,
           "character": 2,
-          "text": "Bewertet werden deine gewählten Formulierungen, nicht du als Person. Es gibt keine Musterlösung, sondern Anregungen für weitere Handlungsmöglichkeiten. Du kannst also ruhig verschiedene Wege ausprobieren.",
+          "text": "Wir bieten dir realistische Dialoge, in denen du lernen kannst, Gespräche erfolgreich zu führen.",
           "expressionType": 9
         },
         {
@@ -315,8 +308,8 @@
           "nextId": "OptionsLabel8OptionsLabel8",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Mehr Funktionen",
-          "text": "Gibt es noch mehr Funktionen?",
+          "onChoice": "Spielstart",
+          "text": "Okay, lass uns anfangen.",
           "expressionType": 0
         },
         {
@@ -324,12 +317,53 @@
           "nextId": "OptionsLabel8OptionsLabel8OptionsLabel8",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
-          "text": "Danke, ich bin bereit.",
+          "onChoice": "Mehr Details",
+          "text": "Klingt interessant, erzähl mir mehr.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel8OptionsLabel8OptionsLabel8",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Noch eine Frage",
+          "nextId": "Noch eine Frage_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Die Dialoge verlaufen immer anders, je nachdem, wie du reagierst. So kannst du verschiedene Ansätze testen.",
+          "expressionType": 9
+        },
+        {
+          "id": "Noch eine Frage_1",
+          "nextId": "OptionsLabel9",
+          "eventType": 4,
+          "character": 2,
+          "text": "Die App hilft dir, die Situation einzuschätzen und deine Stärken zu nutzen. Jede Situation bietet dir neue Möglichkeiten.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Mehr Funktionen",
+          "text": "Gibt es noch etwas, das ich wissen sollte?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Dann los zum Spiel.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9OptionsLabel9",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -342,24 +376,115 @@
           "expressionType": 0
         },
         {
+          "id": "Was ist KITEII",
+          "nextId": "Was ist KITEII_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Diese App wurde entwickelt aufbauend auf KITE. KITE ist eine KI-App, die den Nutzenden hilft, sich auf die Herausforderungen in schwierigen Gesprächen vorzubereiten.",
+          "expressionType": 9
+        },
+        {
+          "id": "Was ist KITEII_1",
+          "nextId": "OptionsLabel10",
+          "eventType": 4,
+          "character": 2,
+          "text": "Das Besondere an KITE ist, dass die KI die Dialoge analysiert und dir Feedback gibt, wie du am besten auf schwieriges Gesprächsverhalten wie Einwände reagieren kannst. Es ist eine spielerische Unterstützung, die dir hilft, Gesprächskompetenz aufzubauen.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel10",
+          "nextId": "OptionsLabel10OptionsLabel10",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Wer KITE II",
+          "text": "Wer hat KITE gemacht?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel10OptionsLabel10",
+          "nextId": "OptionsLabel10OptionsLabel10OptionsLabel10",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Toll. Jetzt will ich spielen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel10OptionsLabel10OptionsLabel10",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Wer KITE II",
+          "nextId": "Wer KITE II_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "KITE wurde von einem Projektteam an der Hochschule Heilbronn entwickelt. Für die Inhalte ist Prof. Dr. Nicola Marsden verantwortlich, die das Projektteam leitet.",
+          "expressionType": 9
+        },
+        {
+          "id": "Wer KITE II_1",
+          "nextId": "OptionsLabel11",
+          "eventType": 4,
+          "character": 2,
+          "text": "Wir arbeiten mit vielen Partner*innen zusammen, um realistische Gesprächssituationen zu identifizieren und aufzubereiten.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "KI Rolle",
+          "text": "Welche Rolle spielt KI in der App?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Abkuerzung",
+          "text": "Wofür steht eigentlich \"KITE\"?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Lass uns das Spiel starten.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
           "id": "Zusammenfassung",
           "nextId": "Zusammenfassung_1",
           "eventType": 4,
           "character": 2,
-          "text": "Du führst als Fachkraft Vorgespräche zur Hilfeplanung und wählst dabei aus vorgegebenen Antworten.",
+          "text": "Diese Anwendung hilft dir, verschiedene herausfordernde Gespräche gut zu führen. Du übst in verschiedenen Situationen und erhältst Feedback, um dein Verhalten zu reflektieren.",
           "expressionType": 9
         },
         {
           "id": "Zusammenfassung_1",
-          "nextId": "OptionsLabel9",
+          "nextId": "OptionsLabel12",
           "eventType": 4,
           "character": 2,
-          "text": "Danach erhältst du ein Feedback, das zeigt, wo in deinen gewählten Aussagen Biases mitschwingen können und was deine Reaktionen ermöglicht haben. Unsere KI analysiert deine Reaktionen und hilft dir, immer besser zu werden.",
+          "text": "Unsere KI unterstützt dich dabei, Herausforderungen zu meistern. Deine Reaktionen werden analysiert und helfen dir, immer besser zu werden.",
           "expressionType": 9
         },
         {
-          "id": "OptionsLabel9",
-          "nextId": "OptionsLabel9OptionsLabel9",
+          "id": "OptionsLabel12",
+          "nextId": "OptionsLabel12OptionsLabel12",
           "eventType": 5,
           "character": 0,
           "onChoice": "Spielstart",
@@ -367,8 +492,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel9OptionsLabel9",
-          "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "id": "OptionsLabel12OptionsLabel12",
+          "nextId": "OptionsLabel12OptionsLabel12OptionsLabel12",
           "eventType": 5,
           "character": 0,
           "onChoice": "Letzter Schritt",
@@ -376,7 +501,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "id": "OptionsLabel12OptionsLabel12OptionsLabel12",
           "nextId": null,
           "eventType": 6,
           "character": 0,
