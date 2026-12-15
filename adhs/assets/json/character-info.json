@@ -35,7 +35,8 @@
       "headset": false,
       "hasHands": false,
       "maxHair": 1,
-      "maxClothes": 1
+      "maxClothes": 1,
+      "eyebrowType": "Strong"
     },
     {
       "id": 4,
