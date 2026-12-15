@@ -1,0 +1,292 @@
+{
+  "visualNovels": [
+    {
+      "name": "Einstieg",
+      "interactiveObjects": [
+        {
+          "id": "vordergrund_leiste",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 115,
+          "zIndex": 45,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Einstieg/Einstieg_Desk.png"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hilfeplanung_Jonas",
+      "interactiveObjects": [
+        {
+          "id": "wohnzimmer_lampe",
+          "x": 0,
+          "y": -349,
+          "width": 1000,
+          "height": 2349,
+          "zIndex": 10,
+          "classes": "object-fill pointer-events-auto",
+          "currentState": "off",
+          "interaction": "toggle",
+          "states": {
+            "off": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_off.png",
+            "on": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_on.png"
+          },
+          "sounds": {
+            "off": "LightSwitch_off",
+            "on": "LightSwitch_on"
+          }
+        },
+        {
+          "id": "tisch_vordergrund",
+          "x": 0,
+          "y": 1550,
+          "width": 1000,
+          "height": 273,
+          "zIndex": 40,
+          "classes": "object-fill pointer-events-none",
+          "currentState": "default",
+          "states": {
+            "default": "assets/Images/EventAnimations/Hilfeplanung/Eltern_Table.png"
+          }
+        },
+        {
+          "id": "tasse_gruen",
+          "x": 150,
+          "y": 1511,
+          "width": 250,
+          "height": 271,
+          "zIndex": 45,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Hilfeplanung/Mug_G1.png",
+            "steaming_1": "assets/Images/EventAnimations/Hilfeplanung/Mug_G2.png",
+            "steaming_2": "assets/Images/EventAnimations/Hilfeplanung/Mug_G3.png",
+            "steaming_3": "assets/Images/EventAnimations/Hilfeplanung/Mug_G4.png"
+          },
+          "sound": "BoilingWater"
+        }
+      ]
+    },
+    {
+      "name": "Hilfeplanung_Lina",
+      "interactiveObjects": [
+        {
+          "id": "wohnzimmer_lampe",
+          "x": 0,
+          "y": -349,
+          "width": 1000,
+          "height": 2349,
+          "zIndex": 10,
+          "classes": "object-fill pointer-events-auto",
+          "currentState": "off",
+          "interaction": "toggle",
+          "states": {
+            "off": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_off.png",
+            "on": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_on.png"
+          },
+          "sounds": {
+            "off": "LightSwitch_off",
+            "on": "LightSwitch_on"
+          }
+        },
+        {
+          "id": "tisch_vordergrund",
+          "x": 0,
+          "y": 1550,
+          "width": 1000,
+          "height": 273,
+          "zIndex": 40,
+          "classes": "object-fill pointer-events-none",
+          "currentState": "default",
+          "states": {
+            "default": "assets/Images/EventAnimations/Hilfeplanung/Eltern_Table.png"
+          }
+        },
+        {
+          "id": "tasse_gruen",
+          "x": 620,
+          "y": 1300,
+          "width": 380,
+          "height": 440,
+          "zIndex": 45,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Hilfeplanung/Mug_G1.png",
+            "steaming_1": "assets/Images/EventAnimations/Hilfeplanung/Mug_G2.png",
+            "steaming_2": "assets/Images/EventAnimations/Hilfeplanung/Mug_G3.png",
+            "steaming_3": "assets/Images/EventAnimations/Hilfeplanung/Mug_G4.png"
+          },
+          "sound": "BoilingWater"
+        }
+      ]
+    },
+    {
+      "name": "Hilfeplanung_Vater",
+      "interactiveObjects": [
+        {
+          "id": "wohnzimmer_lampe",
+          "x": 0,
+          "y": -349,
+          "width": 1000,
+          "height": 2349,
+          "zIndex": 10,
+          "classes": "object-fill pointer-events-auto",
+          "currentState": "off",
+          "interaction": "toggle",
+          "states": {
+            "off": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_off.png",
+            "on": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_on.png"
+          },
+          "sounds": {
+            "off": "LightSwitch_off",
+            "on": "LightSwitch_on"
+          }
+        },
+        {
+          "id": "tisch_vordergrund",
+          "x": 0,
+          "y": 1550,
+          "width": 1000,
+          "height": 273,
+          "zIndex": 40,
+          "classes": "object-fill pointer-events-none",
+          "currentState": "default",
+          "states": {
+            "default": "assets/Images/EventAnimations/Hilfeplanung/Eltern_Table.png"
+          }
+        },
+        {
+          "id": "tasse_gruen",
+          "x": 620,
+          "y": 1300,
+          "width": 380,
+          "height": 440,
+          "zIndex": 45,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Hilfeplanung/Mug_G1.png",
+            "steaming_1": "assets/Images/EventAnimations/Hilfeplanung/Mug_G2.png",
+            "steaming_2": "assets/Images/EventAnimations/Hilfeplanung/Mug_G3.png",
+            "steaming_3": "assets/Images/EventAnimations/Hilfeplanung/Mug_G4.png"
+          },
+          "sound": "BoilingWater"
+        }
+      ]
+    },
+    {
+      "name": "Hilfeplanung_Mutter",
+      "interactiveObjects": [
+        {
+          "id": "wohnzimmer_lampe",
+          "x": 0,
+          "y": -349,
+          "width": 1000,
+          "height": 2349,
+          "zIndex": 10,
+          "classes": "object-fill pointer-events-auto",
+          "currentState": "off",
+          "interaction": "toggle",
+          "states": {
+            "off": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_off.png",
+            "on": "assets/Images/EventAnimations/Hilfeplanung/BG_parents_light_on.png"
+          },
+          "sounds": {
+            "off": "LightSwitch_off",
+            "on": "LightSwitch_on"
+          }
+        },
+        {
+          "id": "tisch_vordergrund",
+          "x": 0,
+          "y": 1550,
+          "width": 1000,
+          "height": 273,
+          "zIndex": 40,
+          "classes": "object-fill pointer-events-none",
+          "currentState": "default",
+          "states": {
+            "default": "assets/Images/EventAnimations/Hilfeplanung/Eltern_Table.png"
+          }
+        },
+        {
+          "id": "tasse_hand",
+          "x": 175,
+          "y": 1176,
+          "width": 405,
+          "height": 470,
+          "syncToCharacter": 8,
+          "zIndex": 30,
+          "classes": "pointer-events-auto",
+          "currentState": "idle",
+          "interaction": "sequence",
+          "states": {
+            "idle": "assets/Images/EventAnimations/Mug_V/Mug_V1.png",
+            "steaming_1": "assets/Images/EventAnimations/Mug_V/Mug_V2.png",
+            "steaming_2": "assets/Images/EventAnimations/Mug_V/Mug_V3.png",
+            "steaming_3": "assets/Images/EventAnimations/Mug_V/Mug_V4.png"
+          },
+          "sound": "BoilingWater"
+        }
+      ]
+    },
+    {
+      "name": "ADHS",
+      "interactiveObjects": [
+        {
+          "id": "tisch",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 125,
+          "zIndex": 40,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Honorar/Table_FG.png"
+          }
+        },
+        {
+          "id": "schraenkchen",
+          "x": 650,
+          "y": 1532,
+          "width": 350,
+          "height": 153,
+          "zIndex": 20,
+          "currentState": "default",
+          "classes": "object-fill",
+          "states": {
+            "default": "assets/Images/EventAnimations/Honorar/DrawerCabinet.png"
+          }
+        },
+        {
+          "id": "blumen_vase",
+          "x": 775,
+          "y": 1225,
+          "width": 200,
+          "height": 333,
+          "zIndex": 21,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Honorar/Vase_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Honorar/Vase_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Honorar/Vase_3@4x.png"
+          },
+          "sound": "VaseSound"
+        }
+      ],
+      "background": "Honorar_BG.png"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "characters": [
+    {
+      "id": 0,
+      "female": false,
+      "name": "None",
+      "positionX": 0,
+      "positionY": 0,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 1,
+      "maxClothes": 1
+    },
+    {
+      "id": 1,
+      "female": false,
+      "name": "Player",
+      "positionX": 0,
+      "positionY": 0,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 1,
+      "maxClothes": 1
+    },
+    {
+      "id": 2,
+      "female": true,
+      "name": "Intro",
+      "folderName": "Einstieg",
+      "positionX": 12.5,
+      "positionY": 75,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 1,
+      "maxClothes": 1
+    },
+    {
+      "id": 4,
+      "female": false,
+      "name": "Info",
+      "positionX": 0,
+      "positionY": 0,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 1,
+      "maxClothes": 1
+    },
+    {
+      "id": 7,
+      "female": false,
+      "name": "Vater",
+      "folderName": "Eltern/Vater",
+      "positionX": 2,
+      "positionY": 72,
+      "glasses": true,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 4,
+      "maxClothes": 4,
+      "sizeCqw": 70
+    },
+    {
+      "id": 8,
+      "female": true,
+      "name": "Mutter",
+      "folderName": "Eltern/Mutter",
+      "positionX": 2,
+      "positionY": 82,
+      "glasses": false,
+      "headset": false,
+      "hasHands": true,
+      "maxHair": 4,
+      "maxClothes": 4,
+      "sizeCqw": 70
+    },
+    {
+      "id": 13,
+      "female": true,
+      "name": "Tochter",
+      "folderName": "Hilfeplanung",
+      "positionX": 2,
+      "positionY": 78,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 1,
+      "maxClothes": 1,
+      "sizeCqw": 61
+    },
+    {
+      "id": 14,
+      "female": false,
+      "name": "Jonas",
+      "folderName": "Jonas",
+      "positionX": 12,
+      "positionY": 84,
+      "sizeCqw": 59,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 1,
+      "maxClothes": 1,
+      "headSpriteId": 1
+    },
+    {
+      "id": 12,
+      "female": true,
+      "name": "Kundin",
+      "folderName": "ADHS",
+      "positionX": 2,
+      "positionY": 75,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 3,
+      "maxClothes": 4
+    }
+  ]
+}

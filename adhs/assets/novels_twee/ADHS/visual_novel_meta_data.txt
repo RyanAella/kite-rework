@@ -1,0 +1,13 @@
+{
+  "idNumberOfNovel": 1,
+  "titleOfNovel": "AD(H)S",
+  "descriptionOfNovel": "Du sitzt im Büro. Für die nächste Team-Veranstaltung sollst du gemeinsam mit deiner Kollegin Mira die Organisation übernehmen.",
+  "contextForPrompt": "",
+  "startTalkingPartnerExpression": "NeutralRelaxed",
+  "talkingPartner01" : "Kundin",
+  "talkingPartner02" : "",
+  "talkingPartner03" : "",
+  "isKiteNovel": true,
+  "novelColor": "#0E1A2D",
+  "novelFrameColor": "#234169"
+}

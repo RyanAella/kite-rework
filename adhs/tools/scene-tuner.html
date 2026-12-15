@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>KITE Szenen-Tuner</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0b1a2d; color: #e8eef5; display: flex; height: 100vh; overflow: hidden; }
+  #sidebar { width: 380px; min-width: 380px; overflow-y: auto; padding: 14px; background: #12233a; border-right: 1px solid #24405f; }
+  #main { flex: 1; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; overflow: auto; padding: 20px; }
+  h1 { font-size: 18px; margin-bottom: 8px; }
+  summary { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #7fa8d0; margin: 16px 0 6px; border-bottom: 1px solid #24405f; padding-bottom: 4px; cursor: pointer; list-style: none; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▸ '; color: #7fa8d0; }
+  details[open] > summary::before { content: '▾ '; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #7fa8d0; margin: 16px 0 6px; border-bottom: 1px solid #24405f; padding-bottom: 4px; }
+  .hint { font-size: 11px; color: #8aa5c0; line-height: 1.5; margin: 6px 0; }
+  .hint b { color: #e8eef5; }
+  .hint code { background: #0b1a2d; border: 1px solid #2c4a6d; border-radius: 3px; padding: 0 4px; font-family: Consolas, monospace; }
+  .warn { border-left: 3px solid #ffd54f; padding-left: 8px; }
+  .or { text-align: center; color: #5d7c9c; font-size: 11px; margin: 8px 0 2px; }
+  ol.steps { margin: 6px 0 6px 20px; }
+  ol.steps li { font-size: 12px; line-height: 1.6; margin-bottom: 6px; color: #bcd2e8; }
+  ol.steps li b { color: #e8eef5; }
+  label { font-size: 12px; display: block; margin: 8px 0 3px; color: #bcd2e8; }
+  select, input[type=number], input[type=text] { width: 100%; background: #0b1a2d; color: #e8eef5; border: 1px solid #2c4a6d; border-radius: 4px; padding: 6px 8px; font-size: 13px; }
+  input[type=file] { width: 100%; font-size: 11px; color: #bcd2e8; background: #0b1a2d; border: 1px dashed #2c4a6d; border-radius: 4px; padding: 6px; }
+  button { background: #1d5290; color: #fff; border: none; border-radius: 4px; padding: 6px 12px; font-size: 12px; cursor: pointer; margin: 4px 4px 0 0; }
+  button:hover { background: #2668b0; }
+  button.ghost { background: transparent; border: 1px solid #2c4a6d; }
+  .row { display: flex; gap: 8px; align-items: center; }
+  .row > * { flex: 1; }
+  #undoBar { margin: 14px 0 4px; padding-top: 10px; border-top: 1px solid #24405f; }
+  #undoBar button { margin: 0; flex: 1; }
+  #canvasWrap { position: relative; width: 460px; height: 935px; border: 2px solid #3a6291; background: #000; box-shadow: 0 8px 40px rgba(0,0,0,.6); }
+  /* App-ähnliche Utility-Klassen für interactive-objects "classes" */
+  .absolute { position: absolute; }
+  .object-fill { object-fit: fill; } .object-cover { object-fit: cover; } .object-contain { object-fit: contain; }
+  .bottom-0 { bottom: 0 !important; top: auto !important; }
+  .top-0 { top: 0 !important; }
+  .left-0 { left: 0 !important; }
+  .w-full { width: 100% !important; } .h-full { height: 100% !important; }
+  .pointer-events-none { pointer-events: none; } .pointer-events-auto { pointer-events: auto; }
+  .transition-opacity { transition: opacity .3s; }
+  .obj-el, .char-layer { position: absolute; user-select: none; }
+  .char-box { position: absolute; }
+  .selected { outline: 2px solid #ffd54f; outline-offset: -1px; }
+  .handle { position: absolute; width: 12px; height: 12px; background: #ffd54f; border: 1px solid #000; border-radius: 2px; cursor: nwse-resize; z-index: 999; }
+  .badge { display: inline-block; background: #1d5290; border-radius: 3px; padding: 1px 6px; font-size: 10px; margin-left: 6px; vertical-align: middle; }
+  .list-item { display: flex; align-items: center; gap: 6px; padding: 4px 6px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+  .list-item:hover { background: #1a3151; }
+  .list-item.active { background: #24466e; }
+  .list-item .val { color: #8aa5c0; font-size: 10px; }
+  #exportArea { width: 100%; height: 110px; background: #081420; color: #9fe6a0; border: 1px solid #2c4a6d; border-radius: 4px; font-family: Consolas, monospace; font-size: 11px; padding: 6px; resize: vertical; margin-top: 6px; }
+  .stats { font-family: Consolas, monospace; font-size: 12px; color: #9fe6a0; line-height: 1.7; white-space: pre; }
+  .cb { margin-right: 6px; }
+  .zoom { transform-origin: top left; }
+</style>
+</head>
+<body>
+
+<div id="sidebar">
+  <h1>🪁 KITE Szenen-Tuner</h1>
+
+  <details id="secHelp" open>
+    <summary>❓ So funktioniert's</summary>
+    <ol class="steps">
+      <li>Unten bei <b>Daten laden</b> auf den <b>Laden</b>-Knopf klicken. Die Bilder und Einstellungen werden automatisch aus dem Internet geholt – es muss nichts installiert werden.</li>
+      <li>Bei <b>Novel</b> die Geschichte auswählen, an der du arbeiten willst.</li>
+      <li><b>Charaktere:</b> Namen aus der Liste wählen und auf <b>＋</b> klicken. Mit der Maus ziehen zum Platzieren, an der <b>gelben Ecke unten rechts</b> ziehen zum Verkleinern/Vergrößern. <b>🎲</b> würfelt ein anderes Aussehen.</li>
+      <li><b>Objekte im Raum</b> (Möbel usw.) genauso mit der Maus verschieben.</li>
+      <li>Fertig? Bei <b>Export &amp; Speichern</b> die Datei mit dem <b>⬇-Knopf</b> herunterladen und <b>ins Projekt (Repo) legen</b>: unter <code>app/assets/json/</code> die gleichnamige Datei ersetzen – oder die Datei zum Einbauen bereitstellen.</li>
+      <li>Etwas verbockt? <b>↩ Rückgängig</b> macht den letzten Schritt rückgängig.</li>
+    </ol>
+  </details>
+
+  <details id="secLoad" open>
+    <summary>Daten laden</summary>
+    <label>Lokal: app/assets-Ordner wählen (lokale Bearbeitung)</label>
+    <input type="file" id="assetsDir" webkitdirectory multiple>
+    <div class="or">— oder —</div>
+    <label>Aus dem Internet laden (einfach "Laden" klicken)</label>
+    <div class="row">
+      <input type="text" id="assetsUrl" value="https://ryanaella.github.io/kite-rework/assets/">
+      <button id="loadUrl" style="flex:0 0 auto">Laden</button>
+    </div>
+  </details>
+  <div class="hint" id="loadStatus">Noch keine Daten geladen.</div>
+
+  <label>Novel</label>
+  <div class="row">
+    <select id="novelSelect" disabled><option>—</option></select>
+    <button id="newNovelBtn" class="ghost" disabled style="flex:0 0 auto" title="Neue Novel anlegen">＋ Neu</button>
+  </div>
+
+  <details id="secNewNovel" style="display:none">
+    <summary>Neue Novel anlegen</summary>
+    <label>Name der neuen Novel (ohne Leerzeichen, z. B. Bank)</label>
+    <input type="text" id="newNovelName" placeholder="z. B. Bank">
+    <label>Hintergrund: bereits vorhandenes Bild aus dem Repo</label>
+    <select id="newNovelRepoBg" disabled><option value="">— erst Daten laden —</option></select>
+    <div class="hint">Bild mit anderem Namen (z. B. <code>Vermieter_BG.png</code>)? Wird beim <b>⬇ Objekte speichern</b> automatisch als Feld <code>background</code> mit exportiert – die App lädt dann genau dieses Bild. Kein Duplikat im Repo nötig.</div>
+    <div class="or">— oder —</div>
+    <label>Hintergrund: eigenes Bild vom Rechner wählen (PNG)</label>
+    <input type="file" id="newNovelBg" accept="image/png">
+    <div class="hint">Bei einem <b>eigenen Bild</b>: Das Bild gehört zusammen mit der JSON-Datei ins Projekt (Repo), nach <code>app/assets/Images/Background/</code> mit dem Namen <code>NAME_BG.png</code> – ohne das Bild bleibt die neue Novel in der App schwarz. <b>Vorhandene Bilder aus dem Repo</b> brauchen das nicht, sie sind schon im Projekt.</div>
+    <button id="createNovel">Novel anlegen</button>
+  </details>
+
+  <details id="secChars" open>
+    <summary>Charaktere</summary>
+    <div class="row">
+      <select id="charSelect" disabled><option>—</option></select>
+      <button id="addChar" disabled style="flex:0 0 auto" title="Charakter in die Szene setzen">＋</button>
+      <button id="rerollChar" class="ghost" disabled style="flex:0 0 auto" title="Anderes Aussehen würfeln (Haare, Kleidung, Hautfarbe)">🎲</button>
+    </div>
+    <div class="hint">Ziehen = Position · gelbe Ecke = Größe · Pfeiltasten = 1px (Shift = 10px)</div>
+    <div id="charStats" class="stats"></div>
+  </details>
+
+  <details id="secObjs" open>
+    <summary>Objekte im Raum</summary>
+    <div class="row">
+      <select id="objLibSelect" disabled><option value="">— Einzelnes Objekt —</option></select>
+      <button id="addObjFromLib" class="ghost" disabled style="flex:0 0 auto" title="Objekt aus einer anderen Novel in die Szene setzen">＋</button>
+    </div>
+    <div class="row">
+      <select id="objNovelSelect" disabled><option value="">— Komplette Novel übernehmen —</option></select>
+      <button id="copyObjNovel" class="ghost" disabled style="flex:0 0 auto" title="Alle Objekte dieser Novel übernehmen">⇉</button>
+    </div>
+    <div id="objList"></div>
+    <div class="hint">Ziehen = Position · Ecke = Größe · Haken blendet nur die Vorschau ein/aus</div>
+    <div id="objStats" class="stats"></div>
+  </details>
+
+  <div class="row" id="undoBar">
+    <button id="undoBtn" class="ghost" disabled>↩ Rückgängig</button>
+    <button id="redoBtn" class="ghost" disabled>↪ Wiederherstellen</button>
+  </div>
+  <div class="hint" style="text-align:center">Strg+Z / Strg+Y</div>
+
+  <details id="secExport">
+    <summary>Export &amp; Speichern</summary>
+    <div class="hint">Der <b>⬇-Knopf</b> lädt eine Datei herunter, in der deine Veränderungen gespeichert sind. Die Datei gehört ins Projekt (Repo): unter <code>app/assets/json/</code> die gleichnamige Datei ersetzen – oder die Datei zum Einbauen bereitstellen.</div>
+    <div class="hint warn">⚠️ Wer die Datei direkt ins Projekt einbaut: vorher prüfen, welcher Branch ausgecheckt ist!</div>
+    <div class="row">
+      <button id="downloadObjects">⬇ Objekte speichern</button>
+      <button id="downloadChars" class="ghost">⬇ Charaktere speichern</button>
+    </div>
+    <details style="margin-top:10px">
+      <summary style="margin:6px 0 4px; border:none; font-size:11px">Einzelne Werte kopieren (zum direkten Einsetzen)</summary>
+      <button id="exportObjects" class="ghost">Objekte-JSON dieser Novel</button>
+      <button id="exportChars" class="ghost">Charakter-Werte</button>
+      <textarea id="exportArea" readonly placeholder="Export erscheint hier …"></textarea>
+      <button id="copyExport">In Zwischenablage kopieren</button>
+    </details>
+  </details>
+</div>
+
+<div id="main">
+  <div id="canvasWrap">
+    <div id="handleTL" class="handle" style="display:none"></div>
+  </div>
+  <div class="hint">Fenster ≙ App-Fenster 460px · 1cqw = 4,6px</div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const CW = 460, CH = 935, PX_PER_CQW = CW / 100; // 1cqw = 4.6px
+  const $ = id => document.getElementById(id);
+  const wrap = $('canvasWrap');
+
+  // ---------- Zustand ----------
+  let files = new Map();       // "Images/..." bzw. "json/..." -> File/Blob (lokaler Modus)
+  let assetsBase = null;       // URL-Präfix, z.B. https://ryanaella.github.io/kite-rework/assets/ (Remote-Modus)
+  let characterInfo = null;   // character-info.json
+  let objectsInfo = null;     // interactive-objects-info.json
+  let novels = [];            // novels.json Namen
+  let currentNovel = null;
+  let isNewNovel = false;     // aktuelle Novel existiert (noch) nicht im Repo
+  let newNovelBackground = null; // abweichender Hintergrund-Dateiname (Feld background in interactive-objects-info.json)
+  let sceneChars = [];        // {info, hairSpriteId, clothesSpriteId, skinSpriteId, headSpriteId, eyebrowType, el}
+  let sceneObjects = [];      // {cfg, el}
+  let selected = null;        // {type:'char'|'obj', ref}
+  const skinSprites = ['a','b','c','d'];
+
+  // ---------- Undo/Redo ----------
+  let history = [];   // Snapshots: {chars, objects}
+  let histIndex = -1; // Index des aktuellen Zustands
+
+  function pushHistory() {
+    history = history.slice(0, histIndex + 1);
+    history.push({
+      chars: sceneChars.map(r => ({
+        info: structuredClone(r.info),
+        hair: r.hairSpriteId, clothes: r.clothesSpriteId, skin: r.skinSpriteId,
+        head: r.headSpriteId, brow: r.eyebrowType
+      })),
+      objects: sceneObjects.map(r => ({ cfg: structuredClone(r.cfg), hidden: r.el.style.display === 'none' }))
+    });
+    histIndex = history.length - 1;
+    updateHistButtons();
+  }
+
+  function applySnapshot(snap) {
+    select(null);
+    sceneChars.forEach(r => r.el.remove());
+    sceneObjects.forEach(r => r.el.remove());
+    sceneChars = []; sceneObjects = [];
+    snap.objects.forEach(o => {
+      addSceneObject(structuredClone(o.cfg));
+      if (o.hidden) sceneObjects[sceneObjects.length - 1].el.style.display = 'none';
+    });
+    snap.chars.forEach(d => mountChar({
+      info: structuredClone(d.info),
+      hairSpriteId: d.hair, clothesSpriteId: d.clothes, skinSpriteId: d.skin,
+      headSpriteId: d.head, eyebrowType: d.brow, el: null, layers: []
+    }));
+    updateCharStats();
+    renderObjList();
+  }
+
+  function undo() { if (histIndex <= 0) return; histIndex--; applySnapshot(history[histIndex]); updateHistButtons(); }
+  function redo() { if (histIndex >= history.length - 1) return; histIndex++; applySnapshot(history[histIndex]); updateHistButtons(); }
+  function updateHistButtons() {
+    $('undoBtn').disabled = histIndex <= 0;
+    $('redoBtn').disabled = histIndex >= history.length - 1;
+  }
+  $('undoBtn').addEventListener('click', undo);
+  $('redoBtn').addEventListener('click', redo);
+
+  // ---------- Laden (lokal ODER Remote) ----------
+  async function readText(key) {
+    if (assetsBase) {
+      const res = await fetch(assetsBase + key);
+      if (!res.ok) throw new Error(`"${key}" nicht erreichbar (HTTP ${res.status}) – URL korrekt und Repo/Pages öffentlich?`);
+      return res.text();
+    }
+    const f = files.get(key);
+    if (!f) throw new Error(`"${key}" nicht gefunden – richtigen Ordner gewählt?`);
+    return f.text();
+  }
+
+  function blobURL(path) { // z.B. "Images/Character/..."
+    if (assetsBase) return assetsBase + path.split('/').map(encodeURIComponent).join('/');
+    const f = files.get(path);
+    return f ? URL.createObjectURL(f) : null;
+  }
+
+  async function initData() {
+    characterInfo = JSON.parse(await readText('json/character-info.json'));
+    objectsInfo   = JSON.parse(await readText('json/interactive-objects-info.json'));
+    const novelsJ = JSON.parse(await readText('json/novels.json'));
+    novels = novelsJ.visualNovels.map(n => n.name);
+    const sel = $('novelSelect');
+    sel.innerHTML = novels.map(n => `<option>${n}</option>`).join('');
+    sel.disabled = false;
+    $('newNovelBtn').disabled = false;
+    fillObjLibrary();
+    $('loadStatus').textContent = `✅ ${novels.length} Novels · ${characterInfo.characters.length} Charaktere · ${assetsBase ? 'Remote' : 'lokal'}`;
+    $('secLoad').open = false;   // Laden-Bereich nach erfolgreichem Laden einklappen
+    $('secHelp').open = false;   // Kurzanleitung ebenfalls einklappen
+    sel.dispatchEvent(new Event('change'));
+  }
+
+  // Lokal: Ordner auswählen
+  $('assetsDir').addEventListener('change', async (e) => {
+    files = new Map(); assetsBase = null;
+    for (const f of e.target.files) {
+      const m = f.webkitRelativePath.match(/assets\/(.+)$/);
+      if (m) files.set(m[1], f);
+    }
+    $('loadStatus').textContent = `${files.size} Dateien gefunden … JSONs werden gelesen`;
+    try {
+      await initData();
+    } catch (err) {
+      $('loadStatus').textContent = '❌ Fehler: ' + err.message;
+    }
+  });
+
+  // Remote: von GitHub Pages laden
+  $('loadUrl').addEventListener('click', async () => {
+    assetsBase = $('assetsUrl').value.trim().replace(/\/*$/, '/');
+    files = new Map();
+    $('loadStatus').textContent = `Lade von ${assetsBase} …`;
+    try {
+      await initData();
+    } catch (err) {
+      $('loadStatus').textContent = '❌ Fehler: ' + err.message;
+    }
+  });
+
+  // ---------- Novel-Szene aufbauen ----------
+  function buildScene(bgSrc) {
+    sceneChars = []; sceneObjects = []; selected = null;
+    wrap.querySelectorAll('.obj-el, .char-box, .bg-img').forEach(el => el.remove());
+    $('objList').innerHTML = ''; $('charStats').textContent = ''; $('objStats').textContent = '';
+
+    // Hintergrund (Konvention: <Novel>_BG.png)
+    const bg = document.createElement('img');
+    bg.className = 'bg-img absolute w-full h-full object-cover';
+    bg.src = bgSrc || '';
+    bg.style.left = '0'; bg.style.top = '0';
+    bg.draggable = false;
+    wrap.appendChild(bg);
+
+    // Charakter-Auswahl füllen (nur Charaktere mit folderName = mit Bildern)
+    const cs = $('charSelect');
+    cs.innerHTML = '<option value="">— Charakter wählen —</option>' +
+      characterInfo.characters.filter(c => c.folderName).map(c => `<option value="${c.id}">${c.name} (ID ${c.id})</option>`).join('');
+    cs.disabled = false;
+    $('addChar').disabled = false;
+
+    // Interactive Objects (nur bei bekannten Novels)
+    if (!isNewNovel) {
+      const entry = objectsInfo.visualNovels.find(v => v.name === currentNovel);
+      (entry ? entry.interactiveObjects : []).forEach(cfg => addSceneObject(structuredClone(cfg)));
+    }
+
+    // Ausgangszustand als Undo-Basis
+    history = []; histIndex = -1;
+    pushHistory();
+  }
+
+  $('novelSelect').addEventListener('change', () => {
+    currentNovel = $('novelSelect').value;
+    isNewNovel = false;
+    newNovelBackground = null;
+    buildScene(blobURL(`Images/Background/${currentNovel}_BG.png`));
+  });
+
+  // ---------- Neue Novel anlegen ----------
+  $('newNovelBtn').addEventListener('click', async () => {
+    const d = $('secNewNovel');
+    d.style.display = '';
+    d.open = true;
+    const sel = $('newNovelRepoBg');
+    if (!assetsBase && files.size > 0) {
+      // Lokal: Hintergrund-Liste aus dem geladenen Ordner
+      const bgs = [...files.keys()].filter(k => /^Images\/Background\/.+\.(png|jpe?g|webp|gif|svg)$/i.test(k)).sort();
+      sel.innerHTML = '<option value="">— Bild vom Rechner wählen —</option>' +
+        bgs.map(b => `<option value="${b}">${b.split('/').pop()}</option>`).join('');
+      sel.disabled = false;
+    } else if (assetsBase) {
+      // Remote: Pages hat keine Verzeichnisliste, aber das Deploy erzeugt image-paths.json mit allen Bildpfaden
+      sel.innerHTML = '<option value="">Lade Hintergrund-Liste …</option>';
+      sel.disabled = true;
+      try {
+        const paths = JSON.parse(await readText('json/image-paths.json'));
+        const bgs = paths.filter(p => /^(?:assets\/)?Images\/Background\/.+\.(png|jpe?g|webp|gif|svg)$/i.test(p)).map(p => p.replace(/^assets\//, '')).sort();
+        sel.innerHTML = '<option value="">— Bild vom Rechner wählen —</option>' +
+          bgs.map(b => `<option value="${b}">${b.split('/').pop()}</option>`).join('');
+        sel.disabled = false;
+      } catch (err) {
+        sel.innerHTML = '<option value="">— Liste nicht verfügbar —</option>';
+        sel.disabled = true;
+      }
+    } else {
+      sel.innerHTML = '<option value="">— erst Daten laden —</option>';
+      sel.disabled = true;
+    }
+  });
+  $('createNovel').addEventListener('click', () => {
+    const name = $('newNovelName').value.trim();
+    if (!name) { alert('Bitte einen Namen für die neue Novel eingeben.'); return; }
+    if (!/^[A-Za-z0-9ÄÖÜäöü_\-]+$/.test(name)) { alert('Der Name darf nur Buchstaben, Zahlen, - und _ enthalten (keine Leerzeichen).'); return; }
+    if (novels.includes(name)) { alert('Eine Novel mit diesem Namen existiert bereits.'); return; }
+
+    // Hintergrund: gewählte Datei, vorhandenes Repo-Bild, sonst Konventions-Pfad (dann schwarz, bis es eingebaut ist)
+    let bgSrc;
+    const bgFile = $('newNovelBg').files[0];
+    const repoBg = $('newNovelRepoBg').value;
+    if (repoBg) bgSrc = blobURL(repoBg); else if (bgFile) bgSrc = URL.createObjectURL(bgFile);
+    else bgSrc = blobURL(`Images/Background/${name}_BG.png`);
+    newNovelBackground = (repoBg && repoBg.split('/').pop() !== name + '_BG.png') ? repoBg.split('/').pop() : null;
+
+    // Als markierte Option in die Novel-Auswahl
+    const sel = $('novelSelect');
+    if (![...sel.options].some(o => o.value === name)) {
+      const o = document.createElement('option');
+      o.value = name;
+      o.textContent = `${name} (neu)`;
+      sel.appendChild(o);
+    }
+    sel.value = name;
+    currentNovel = name;
+    isNewNovel = true;
+    buildScene(bgSrc);
+    $('secNewNovel').open = false;
+    $('newNovelName').value = ''; $('newNovelBg').value = ''; $('newNovelRepoBg').value = '';
+    $('objList').innerHTML = '';
+    $('objStats').textContent = '';
+  });
+
+  // ---------- Objekt-Bibliothek: bestehende Objekte laden ----------
+  function fillObjLibrary() {
+    if (!objectsInfo) return;
+    const entries = objectsInfo.visualNovels.filter(v => (v.interactiveObjects || []).length);
+    const nSel = $('objNovelSelect');
+    nSel.innerHTML = '<option value="">— Komplette Novel übernehmen —</option>' +
+      entries.map(v => `<option value="${v.name}">${v.name} (${v.interactiveObjects.length})</option>`).join('');
+    nSel.disabled = entries.length === 0;
+    const seen = new Map();
+    entries.forEach(v => v.interactiveObjects.forEach(o => { if (!seen.has(o.id)) seen.set(o.id, o); }));
+    const oSel = $('objLibSelect');
+    oSel.innerHTML = '<option value="">— Einzelnes Objekt wählen —</option>' +
+      [...seen.keys()].sort().map(id => `<option value="${id}">${id}</option>`).join('');
+    oSel.disabled = seen.size === 0;
+    $('addObjFromLib').disabled = seen.size === 0;
+    $('copyObjNovel').disabled = entries.length === 0;
+  }
+
+  function findObjCfg(id) {
+    for (const v of objectsInfo.visualNovels) {
+      const o = (v.interactiveObjects || []).find(o => o.id === id);
+      if (o) return structuredClone(o);
+    }
+    return null;
+  }
+
+  $('addObjFromLib').addEventListener('click', () => {
+    const id = $('objLibSelect').value;
+    if (!id) return;
+    const cfg = findObjCfg(id);
+    if (cfg) { addSceneObject(cfg); pushHistory(); }
+    $('objLibSelect').value = '';
+  });
+
+  $('copyObjNovel').addEventListener('click', () => {
+    const name = $('objNovelSelect').value;
+    if (!name) return;
+    const entry = objectsInfo.visualNovels.find(v => v.name === name);
+    if (!entry) return;
+    let added = 0, skipped = 0;
+    entry.interactiveObjects.forEach(cfg => {
+      if (sceneObjects.some(r => r.cfg.id === cfg.id)) { skipped++; return; }
+      addSceneObject(structuredClone(cfg)); added++;
+    });
+    pushHistory();
+    $('objNovelSelect').value = '';
+    if (skipped) alert(added + ' Objekt(e) übernommen, ' + skipped + ' übersprungen (ID bereits in der Szene).');
+  });
+
+  // ---------- Interactive Objects ----------
+  function addSceneObject(cfg) {
+    const el = document.createElement('img');
+    el.className = `${cfg.classes || ''} obj-el`;
+    el.style.pointerEvents = 'auto';
+    el.src = blobURL(cfg.states[cfg.currentState].replace(/^assets\//, '')) || '';
+    el.draggable = false;
+    applyObjStyle(el, cfg);
+    el.style.zIndex = cfg.zIndex ?? 10;
+    wrap.appendChild(el);
+    const rec = { cfg, el };
+    el.addEventListener('mousedown', e => { select({ type: 'obj', ref: rec }); startDrag(e, rec, 'obj'); });
+    sceneObjects.push(rec);
+    renderObjList();
+  }
+
+  function applyObjStyle(el, cfg) {
+    el.style.left = (cfg.x ?? 0) * PX_PER_CQW / 10 + 'px';
+    if (typeof cfg.y === 'number') el.style.top = cfg.y * PX_PER_CQW / 10 + 'px';
+    el.style.width = (cfg.width ?? 1000) * PX_PER_CQW / 10 + 'px';
+    el.style.height = (cfg.height ?? 1000) * PX_PER_CQW / 10 + 'px';
+  }
+
+  function renderObjList() {
+    const list = $('objList');
+    list.innerHTML = '';
+    sceneObjects.forEach((rec, i) => {
+      const div = document.createElement('div');
+      div.className = 'list-item' + (selected && selected.ref === rec ? ' active' : '');
+      div.innerHTML = `<input type="checkbox" class="cb" ${rec.el.style.display === 'none' ? '' : 'checked'}> ${rec.cfg.id} <span class="val">z${rec.cfg.zIndex}</span>`;
+      div.querySelector('input').addEventListener('change', e => { rec.el.style.display = e.target.checked ? '' : 'none'; pushHistory(); });
+      div.addEventListener('click', e => { if (e.target.tagName !== 'INPUT') select({ type: 'obj', ref: rec }); });
+      list.appendChild(div);
+    });
+  }
+
+  // ---------- Charaktere ----------
+  $('addChar').addEventListener('click', () => {
+    const id = parseInt($('charSelect').value, 10);
+    if (!id) return;
+    const info = characterInfo.characters.find(c => c.id === id);
+    if (sceneChars.some(s => s.info.id === id)) return;
+    const ci = structuredClone(info);
+    ci.sizeCqw = ci.sizeCqw ?? 75;
+    mountChar({
+      info: ci,
+      hairSpriteId: Math.floor(Math.random() * (ci.maxHair || 1)) + 1,
+      clothesSpriteId: Math.floor(Math.random() * (ci.maxClothes || 1)) + 1,
+      skinSpriteId: skinSprites[Math.floor(Math.random() * 4)],
+      headSpriteId: (ci.female === true) ? 1 : Math.floor(Math.random() * 2) + 1,
+      eyebrowType: (ci.female === true) ? 'Fine' : 'Strong',
+      el: null, layers: []
+    });
+    $('rerollChar').disabled = false;
+    updateCharStats();
+    pushHistory();
+  });
+
+  function mountChar(rec) {
+    const box = document.createElement('div');
+    box.className = 'char-box';
+    box.style.zIndex = 30;
+    wrap.appendChild(box);
+    rec.el = box;
+    buildCharLayers(rec);
+    applyCharStyle(rec);
+    box.addEventListener('mousedown', e => { select({ type: 'char', ref: rec }); startDrag(e, rec, 'char'); });
+    sceneChars.push(rec);
+  }
+
+  $('rerollChar').addEventListener('click', () => {
+    sceneChars.forEach(rec => {
+      rec.hairSpriteId = Math.floor(Math.random() * (rec.info.maxHair || 1)) + 1;
+      rec.clothesSpriteId = Math.floor(Math.random() * (rec.info.maxClothes || 1)) + 1;
+      rec.skinSpriteId = skinSprites[Math.floor(Math.random() * 4)];
+      rec.headSpriteId = (rec.info.female === true) ? 1 : Math.floor(Math.random() * 2) + 1;
+      buildCharLayers(rec);
+    });
+    pushHistory();
+  });
+
+  // Pfad-Logik 1:1 aus path-finding-service.js
+  function charPath(rec, type) {
+    const ci = rec.info;
+    const folderName = ci.folderName || currentNovel;
+    const filePrefix = folderName.includes('/') ? folderName.split('/').pop() : folderName;
+    const base = 'Images/Character';
+    switch (type) {
+      case 'Clothes':  return `${base}/ClothesImages/${folderName}/${filePrefix}_Clothes_${rec.clothesSpriteId}.png`;
+      case 'Headset':  return `${base}/ClothesImages/${folderName}/${filePrefix}_Headset.png`;
+      case 'Eyes':     return `${base}/EyesImages/Eyes_Open.png`;
+      case 'Face':     return `${base}/FaceImages/Questioning/${rec.eyebrowType}_Questioning.png`;
+      case 'Glasses':  return `${base}/GlassesImages/Glasses.png`;
+      case 'Hair':     return `${base}/HairImages/${folderName}/${filePrefix}_Hair_${rec.hairSpriteId}.png`;
+      case 'Hands':    return `${base}/HandsImages/${folderName}/${filePrefix}_Hands_${rec.skinSpriteId}.png`;
+      case 'Head':
+        if (currentNovel === 'Einstieg' || currentNovel === 'Hilfeplanung') return `${base}/HeadImages/Einstieg_Head_1.png`;
+        return `${base}/HeadImages/Head_${rec.headSpriteId}_slim/Head_${rec.headSpriteId}_slim_${rec.skinSpriteId}.png`;
+    }
+  }
+
+  // Layer-Reihenfolge 1:1 aus add-elements-service.js (Head → Face → Eyes → Glasses → Clothes → Hair → Headset → Hands)
+  function buildCharLayers(rec) {
+    rec.layers.forEach(l => l.remove()); rec.layers = [];
+    const order = ['Head', 'Face', 'Eyes'];
+    if (rec.info.glasses) order.push('Glasses');
+    order.push('Clothes', 'Hair');
+    if (rec.info.headset) order.push('Headset');
+    order.forEach(t => {
+      const img = document.createElement('img');
+      img.className = 'char-layer';
+      img.src = blobURL(charPath(rec, t)) || '';
+      img.draggable = false;
+      rec.el.appendChild(img);
+      rec.layers.push(img);
+    });
+    if (rec.info.hasHands) {
+      const img = document.createElement('img');
+      img.className = 'char-layer';
+      img.style.zIndex = 40;                  // Hands über allem (z-40 in der App)
+      img.src = blobURL(charPath(rec, 'Hands')) || '';
+      img.draggable = false;
+      rec.el.appendChild(img);
+      rec.layers.push(img);
+    }
+  }
+
+  function applyCharStyle(rec) {
+    const c = rec.info;
+    rec.el.style.left = c.positionX * PX_PER_CQW + 'px';
+    rec.el.style.top = c.positionY * PX_PER_CQW + 'px';
+    const w = (c.sizeCqw ?? 75) * PX_PER_CQW;
+    rec.layers.forEach(l => { l.style.width = w + 'px'; l.style.height = 'auto'; });
+  }
+
+  function updateCharStats() {
+    $('charStats').textContent = sceneChars.map(r =>
+      `${r.info.name}: positionX ${r.info.positionX} · positionY ${r.info.positionY} · sizeCqw ${r.info.sizeCqw ?? 75}`
+    ).join('\n') || 'Noch kein Charakter hinzugefügt.';
+  }
+
+  // ---------- Auswahl, Drag & Resize ----------
+  let handle = null;
+  function select(sel) {
+    selected = sel;
+    wrap.querySelectorAll('.selected').forEach(el => el.classList.remove('selected'));
+    handle = null;
+    $('handleTL').style.display = 'none';
+    if (!selected) return;
+    if (sel.type === 'obj') {
+      sel.ref.el.classList.add('selected');
+      const r = sel.ref.el.getBoundingClientRect();
+      const w = wrap.getBoundingClientRect();
+      const h = $('handleTL');
+      h.style.display = 'block';
+      h.style.left = (r.right - w.left - 12) + 'px';
+      h.style.top = (r.bottom - w.top - 12) + 'px';
+      handle = { mode: 'obj-resize' };
+      h.onmousedown = e => { e.stopPropagation(); startResize(e, sel.ref); };
+      $('objStats').textContent =
+        `x ${sel.ref.cfg.x} · y ${sel.ref.cfg.y} · width ${sel.ref.cfg.width} · height ${sel.ref.cfg.height} · z ${sel.ref.cfg.zIndex}`;
+      renderObjList();
+    } else {
+      sel.ref.el.classList.add('selected');
+      const r = sel.ref.el.getBoundingClientRect();
+      const w = wrap.getBoundingClientRect();
+      // Charakter-Breite = Breite des ersten Layers
+      const lr = sel.ref.layers[0] ? sel.ref.layers[0].getBoundingClientRect().width : 100;
+      const h = $('handleTL');
+      h.style.display = 'block';
+      h.style.left = (r.left - w.left + lr - 12) + 'px';
+      h.style.top = (r.bottom - w.top - 12) + 'px';
+      handle = { mode: 'char-resize' };
+      h.onmousedown = e => { e.stopPropagation(); startCharResize(e, sel.ref); };
+      updateCharStats();
+    }
+  }
+  wrap.addEventListener('mousedown', e => { if (e.target === wrap || e.target.classList.contains('bg-img')) { select(null); renderObjList(); } });
+
+  function startDrag(e, rec, type) {
+    e.preventDefault();
+    const startX = e.clientX, startY = e.clientY;
+    const c0 = type === 'char' ? rec.info.positionX : rec.cfg.x;
+    const y0 = type === 'char' ? rec.info.positionY : rec.cfg.y;
+    let pushed = false;
+    const move = ev => {
+      const dx = ev.clientX - startX, dy = ev.clientY - startY;
+      if (type === 'char') {
+        rec.info.positionX = Math.round((c0 + dx / PX_PER_CQW) * 10) / 10;
+        rec.info.positionY = Math.round((y0 + dy / PX_PER_CQW) * 10) / 10;
+        applyCharStyle(rec); updateCharStats();
+      } else {
+        rec.cfg.x = Math.round(c0 + dx * 1000 / CW);
+        rec.cfg.y = Math.round(y0 + dy * 1000 / CW);
+        applyObjStyle(rec.el, rec.cfg);
+      }
+      if (!pushed) { pushed = true; pushHistory(); }   // erst wenn tatsächlich bewegt
+    };
+    const up = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', up); select(selected); };
+    document.addEventListener('mousemove', move); document.addEventListener('mouseup', up);
+  }
+
+  function startResize(e, rec) {
+    e.preventDefault();
+    const startX = e.clientX, startY = e.clientY;
+    const w0 = rec.cfg.width, h0 = rec.cfg.height;
+    let pushed = false;
+    const move = ev => {
+      rec.cfg.width = Math.max(10, Math.round(w0 + (ev.clientX - startX) * 1000 / CW));
+      rec.cfg.height = Math.max(10, Math.round(h0 + (ev.clientY - startY) * 1000 / CW));
+      applyObjStyle(rec.el, rec.cfg);
+      if (!pushed) { pushed = true; pushHistory(); }
+    };
+    const up = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', up); select(selected); };
+    document.addEventListener('mousemove', move); document.addEventListener('mouseup', up);
+  }
+
+  function startCharResize(e, rec) {
+    e.preventDefault();
+    const startX = e.clientX;
+    const s0 = rec.info.sizeCqw ?? 75;
+    let pushed = false;
+    const move = ev => {
+      rec.info.sizeCqw = Math.max(10, Math.round((s0 + (ev.clientX - startX) / PX_PER_CQW) * 10) / 10);
+      applyCharStyle(rec); updateCharStats();
+      if (!pushed) { pushed = true; pushHistory(); }
+    };
+    const up = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', up); select(selected); };
+    document.addEventListener('mousemove', move); document.addEventListener('mouseup', up);
+  }
+
+  // Tastatur: Undo/Redo + Pfeiltasten (Auswahl um 1px, Shift 10px)
+  document.addEventListener('keydown', e => {
+    const ae = document.activeElement.tagName;
+    const inField = ['INPUT','SELECT','TEXTAREA'].includes(ae);
+    if ((e.ctrlKey || e.metaKey) && !inField) {
+      if (e.key.toLowerCase() === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo(); return; }
+      if (e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); return; }
+    }
+    if (!selected || inField) return;
+    const step = e.shiftKey ? 10 : 1;
+    let dx = 0, dy = 0;
+    if (e.key === 'ArrowLeft') dx = -step; else if (e.key === 'ArrowRight') dx = step;
+    else if (e.key === 'ArrowUp') dy = -step; else if (e.key === 'ArrowDown') dy = step;
+    else return;
+    e.preventDefault();
+    if (selected.type === 'char') {
+      const r = selected.ref;
+      r.info.positionX = Math.round(((r.info.positionX + dx / PX_PER_CQW)) * 10) / 10;
+      r.info.positionY = Math.round(((r.info.positionY + dy / PX_PER_CQW)) * 10) / 10;
+      applyCharStyle(r); updateCharStats();
+    } else {
+      const r = selected.ref;
+      r.cfg.x += Math.round(dx * 1000 / CW);
+      r.cfg.y = Math.round((r.cfg.y ?? 0) + dy * 1000 / CW);
+      applyObjStyle(r.el, r.cfg);
+    }
+    select(selected);
+    pushHistory();
+  });
+
+  // ---------- Export ----------
+  function downloadJSON(obj, filename) {
+    const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+
+  // Vollständige interactive-objects-info.json: nur die aktuelle Novel wird ersetzt bzw. angehängt
+  $('downloadObjects').addEventListener('click', () => {
+    if (!objectsInfo) return;
+    const merged = structuredClone(objectsInfo);
+    let entry = merged.visualNovels.find(v => v.name === currentNovel);
+    if (!entry) { entry = { name: currentNovel, interactiveObjects: [] }; merged.visualNovels.push(entry); }
+    entry.interactiveObjects = sceneObjects.map(r => structuredClone(r.cfg));
+    if (newNovelBackground) entry.background = newNovelBackground; else delete entry.background;
+    downloadJSON(merged, 'interactive-objects-info.json');
+  });
+
+  // Vollständige character-info.json: nur Position/Größe der im Tuner vorhandenen Charaktere
+  $('downloadChars').addEventListener('click', () => {
+    if (!characterInfo) return;
+    const merged = structuredClone(characterInfo);
+    sceneChars.forEach(r => {
+      const c = merged.characters.find(c => c.id === r.info.id);
+      if (!c) return;
+      c.positionX = r.info.positionX;
+      c.positionY = r.info.positionY;
+      c.sizeCqw = r.info.sizeCqw ?? 75;
+    });
+    downloadJSON(merged, 'character-info.json');
+  });
+
+  $('exportObjects').addEventListener('click', () => {
+    const entry = { name: currentNovel, interactiveObjects: sceneObjects.map(r => r.cfg) };
+    if (newNovelBackground) entry.background = newNovelBackground;
+    $('exportArea').value = JSON.stringify(entry, null, 2);
+  });
+  $('exportChars').addEventListener('click', () => {
+    $('exportArea').value = JSON.stringify(sceneChars.map(r => ({
+      name: r.info.name, id: r.info.id,
+      positionX: r.info.positionX, positionY: r.info.positionY, sizeCqw: r.info.sizeCqw ?? 75
+    })), null, 2);
+  });
+  $('copyExport').addEventListener('click', async () => {
+    const ta = $('exportArea');
+    ta.select();
+    try { await navigator.clipboard.writeText(ta.value); } catch { document.execCommand('copy'); }
+  });
+})();
+</script>
+</body>
+</html>

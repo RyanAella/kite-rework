@@ -1,0 +1,1175 @@
+{
+  "visualNovels": [
+    {
+      "name": "Einstieg",
+      "title": "Mehr zu dieser App",
+      "description": "Hier kannst du den Einstiegs-Dialog erneut spielen.",
+      "context": "",
+      "novelColor": "#aa1c02",
+      "novelFrameColor": "#d04c03",
+      "novelEvents": [
+        {
+          "id": "InitialCharacterJoinsEvent001",
+          "nextId": "Anfang",
+          "eventType": 2,
+          "character": 2,
+          "expressionType": 10
+        },
+        {
+          "id": "Anfang",
+          "nextId": "OptionsLabel1",
+          "eventType": 4,
+          "character": 4,
+          "text": "Hallo und herzlich willkommen zum Training Hilfeplanung! Schön, dass du hier bist. Möchtest du direkt loslegen oder erst mehr darüber erfahren, wie das Training funktioniert?",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Ich möchte direkt loslegen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel1OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1OptionsLabel1",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Mehr über die App",
+          "text": "Erzähl mir mehr über das Training.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel1OptionsLabel1OptionsLabel1",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Beispiel Spielsituation",
+          "nextId": "Beispiel Spielsituation_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Stell dir vor, du sprichst mit einer Tochter in der Familie. Sie ist 15 und erzählt, dass sie nachmittags ihren kleinen Bruder abholt und Abendessen macht, wenn ihre Mutter Spätschicht hat.",
+          "expressionType": 9
+        },
+        {
+          "id": "Beispiel Spielsituation_1",
+          "nextId": "OptionsLabel2",
+          "eventType": 4,
+          "character": 2,
+          "text": "Du kannst dann zum Beispiel nachfragen, wie oft das vorkommt, sie für ihr Verantwortungsbewusstsein loben oder zu einem anderen Thema wechseln. Jede dieser Reaktionen führt das Gespräch in eine andere Richtung.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Bias Beispiel",
+          "text": "Und wo kommen da Biases ins Spiel?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel2OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2OptionsLabel2",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Ich verstehe, lass uns loslegen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel2OptionsLabel2OptionsLabel2",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Bias Beispiel",
+          "nextId": "Bias Beispiel_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Biases stecken in den Aussagen, die du als Fachkraft auswählst, nicht bei deinen Gesprächspartner*innen. Was die Familienmitglieder sagen, ist vorgegeben. Entscheidend ist, wie du darauf reagierst.",
+          "expressionType": 9
+        },
+        {
+          "id": "Bias Beispiel_1",
+          "nextId": "Bias Beispiel_2",
+          "eventType": 4,
+          "character": 2,
+          "text": "Ein Lob wie „Du bist für dein Alter schon ziemlich verantwortungsbewusst\" kann wertschätzend gemeint sein und zugleich festigen, dass ein Mädchen wie selbstverständlich Sorgearbeit übernimmt.",
+          "expressionType": 9
+        },
+        {
+          "id": "Bias Beispiel_2",
+          "nextId": "OptionsLabel3",
+          "eventType": 4,
+          "character": 2,
+          "text": "Weitere Beispiele sind die Annahme, eine Jugendliche wisse schon, worum es beim Hilfeplan geht, oder einem Jungen eher einen technischen Beruf nahezulegen.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Noch eine Frage",
+          "text": "Und wie sieht das Feedback aus?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel3OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Ich verstehe, lass uns loslegen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel3OptionsLabel3OptionsLabel3",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Letzter Schritt",
+          "nextId": "OptionsLabel4",
+          "eventType": 4,
+          "character": 2,
+          "text": "Im nächsten Schritt landest du auf der Auswahlseite. Dort wählst du aus, mit welchem Familienmitglied du sprechen möchtest. Jede Entscheidung beeinflusst den Verlauf des Gesprächs.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Los geht's!",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel4OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Mehr über die App",
+          "text": "Ich möchte nochmal alle Informationen hören.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel4OptionsLabel4OptionsLabel4",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Mehr Details",
+          "nextId": "Mehr Details_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Du formulierst nicht frei, sondern wählst in jedem Schritt aus mehreren vorgegebenen Fragen und Antworten. Je nachdem, wie du wählst, verläuft das Gespräch anders.",
+          "expressionType": 9
+        },
+        {
+          "id": "Mehr Details_1",
+          "nextId": "Mehr Details_2",
+          "eventType": 4,
+          "character": 2,
+          "text": "Am Ende bekommst du ein KI-generiertes Feedback zu dem Gesprächsweg, den du gewählt hast.",
+          "expressionType": 9
+        },
+        {
+          "id": "Mehr Details_2",
+          "nextId": "OptionsLabel5",
+          "eventType": 4,
+          "character": 2,
+          "text": "Ziel des Spieles ist nicht, alles richtig zu machen, sondern eine erweitertes Bewusstsein zu geschlechtsspezifische Biases zu entwickeln – und aufbauend darauf in Zukunft bewusster mit solchen Formulierungen umgehen zu können.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Beispiel Spielsituation",
+          "text": "Gibt es ein Beispiel für so eine Situation?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Ich bin bereit, lass uns starten.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Mehr Funktionen",
+          "nextId": "Mehr Funktionen_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Alle Dialoge und die KI-Analysen werden gespeichert. Du kannst sie im Archiv jederzeit wieder abrufen.",
+          "expressionType": 9
+        },
+        {
+          "id": "Mehr Funktionen_1",
+          "nextId": "OptionsLabel6",
+          "eventType": 4,
+          "character": 2,
+          "text": "Du kannst dir auch Gespräche merken, die du später spielen möchtest, und sehen, wie oft du sie schon gespielt hast.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Danke für die Infos, lass uns anfangen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zusammenfassung",
+          "text": "Kannst du mir alles nochmal zusammenfassen?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Mehr über die App",
+          "nextId": "OptionsLabel7",
+          "eventType": 4,
+          "character": 2,
+          "text": "Diese App beschäftigt sich spielerisch mit Biases, also impliziten Annahmen oder Erwartungen. Konkret wird am Beispiel von Vorgesprächen vor einem Hilfeplangespräch im Jugendamt erprobt, wie geschlechtsspezifische Biases wirken. In diesem Training übernimmst du die Rolle einer Fachkraft im Jugendamt. In zwei Wochen steht ein Hilfeplangespräch an, und vorher sprichst du mit den Beteiligten einzeln.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Mehr Details",
+          "text": "Klingt interessant, erzähl mir mehr.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel7OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Okay, lass uns anfangen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Noch eine Frage",
+          "nextId": "Noch eine Frage_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Das Feedback bezieht sich nur auf den Weg, den du tatsächlich gewählt hast. Es zeigt dir, was deine Reaktionen im Gespräch ermöglicht haben, wo Biases mitschwingen können, und ordnet das Gespräch am Ende fachlich ein.",
+          "expressionType": 9
+        },
+        {
+          "id": "Noch eine Frage_1",
+          "nextId": "OptionsLabel8",
+          "eventType": 4,
+          "character": 2,
+          "text": "Bewertet werden deine gewählten Formulierungen, nicht du als Person. Es gibt keine Musterlösung, sondern Anregungen für weitere Handlungsmöglichkeiten. Du kannst also ruhig verschiedene Wege ausprobieren.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel8",
+          "nextId": "OptionsLabel8OptionsLabel8",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Mehr Funktionen",
+          "text": "Gibt es noch mehr Funktionen?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel8OptionsLabel8",
+          "nextId": "OptionsLabel8OptionsLabel8OptionsLabel8",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Danke, ich bin bereit.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel8OptionsLabel8OptionsLabel8",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Spielstart",
+          "eventType": 10,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Zusammenfassung",
+          "nextId": "Zusammenfassung_1",
+          "eventType": 4,
+          "character": 2,
+          "text": "Du führst als Fachkraft Vorgespräche zur Hilfeplanung und wählst dabei aus vorgegebenen Antworten.",
+          "expressionType": 9
+        },
+        {
+          "id": "Zusammenfassung_1",
+          "nextId": "OptionsLabel9",
+          "eventType": 4,
+          "character": 2,
+          "text": "Danach erhältst du ein Feedback, das zeigt, wo in deinen gewählten Aussagen Biases mitschwingen können und was deine Reaktionen ermöglicht haben. Unsere KI analysiert deine Reaktionen und hilft dir, immer besser zu werden.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Spielstart",
+          "text": "Danke, ich bin bereit.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Letzter Schritt",
+          "text": "Wie geht es jetzt los?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        }
+      ],
+      "isKiteNovel": true,
+      "disablePauseMenu": true
+    },
+    {
+      "name": "ADHS",
+      "title": "AD(H)S",
+      "description": "Du sitzt im Büro. Für die nächste Team-Veranstaltung sollst du gemeinsam mit deiner Kollegin Mira die Organisation übernehmen.",
+      "context": "",
+      "novelColor": "#0e1a2d",
+      "novelFrameColor": "#234169",
+      "novelEvents": [
+        {
+          "id": "InitialCharacterJoinsEvent001",
+          "nextId": "Anfang",
+          "eventType": 2,
+          "character": 12,
+          "expressionType": 10
+        },
+        {
+          "id": "Anfang",
+          "nextId": "Einstieg",
+          "eventType": 4,
+          "character": 4,
+          "text": "Du sitzt im Büro. Für die nächste Team-Veranstaltung sollst du gemeinsam mit deiner Kollegin Mira die Organisation übernehmen.",
+          "expressionType": 10
+        },
+        {
+          "id": "Allein Lassen",
+          "nextId": "Allein Lassen_1",
+          "eventType": 4,
+          "character": 12,
+          "text": "Okay… ich versuch’s.",
+          "expressionType": 9
+        },
+        {
+          "id": "Allein Lassen_1",
+          "nextId": "OptionsLabel1",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ähm… ich will am liebsten mit allem gleichzeitig anfangen und bin mir unsicher, was gerade am wichtigsten ist.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Wir können ja erstmal die Zettel sortieren und dann einen Stapel nach dem anderen durchgehen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel1OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1OptionsLabel1",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeitplanung Unsicher",
+          "text": "Wir lassen das so und machen einfach weiter.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel1OptionsLabel1OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1OptionsLabel1OptionsLabel1",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Offen Konflikt",
+          "text": "So kann man doch nicht arbeiten. Du musst dich da einfach besser zusammenreißen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel1OptionsLabel1OptionsLabel1OptionsLabel1",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Deeskalation",
+          "nextId": "OptionsLabel2",
+          "eventType": 4,
+          "character": 12,
+          "text": "Okay… neuer Versuch. Aber bitte nicht wieder so Sprüche von wegen „zusammenreißen“.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Tut mir leid, ich nehme das wirklich ernst und will helfen, das zu strukturieren.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel2OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2OptionsLabel2",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Negativ",
+          "text": "Das war doch nicht so gemeint. Ach, wir teilen einfach die Aufgaben und planen getrennt.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel2OptionsLabel2OptionsLabel2",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Du Machst Rest",
+          "nextId": "OptionsLabel3",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ja… gut. Ich schau, wie weit ich komme.",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Nachholen",
+          "text": "Ich schaue später bei dir vorbei, um weiteres zu besprechen, ja?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel3OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Neutral",
+          "text": "Ja, das klappt schon irgendwie.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel3OptionsLabel3OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3OptionsLabel3",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeitplanung",
+          "text": "Oh, ist dir das nicht so lieb? Wir können auch erstmal die Zeitplanung anschauen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel3OptionsLabel3OptionsLabel3OptionsLabel3",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Einstieg",
+          "nextId": "Einstieg_1",
+          "eventType": 4,
+          "character": 12,
+          "text": "Hey, hast du kurz? Wir sollen doch diese Teamveranstaltung planen. Ich hab schon vieles gesammelt. Also Ideen, To-dos, Namen, aber es ist alles etwas durcheinander.",
+          "expressionType": 0
+        },
+        {
+          "id": "Einstieg_1",
+          "nextId": "OptionsLabel4",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ich wollte erst eine Liste machen, dann kam eine Mail, dann hab ich was zum Raum notiert und dann hab ich wieder vergessen, wo ich war. Können wir da gemeinsam draufschauen?",
+          "expressionType": 5
+        },
+        {
+          "id": "OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Unterstützend",
+          "text": "Klar, lass uns das in Ruhe sortieren und schauen, was zuerst dran ist.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel4OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Neutral",
+          "text": "Zeig mal her, wir kriegen das irgendwie hin.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel4OptionsLabel4OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4OptionsLabel4",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Unsensibel",
+          "text": "Ich verstehe nicht, warum du das nicht vorher strukturierst.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel4OptionsLabel4OptionsLabel4OptionsLabel4",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Ende Negativ",
+          "nextId": "Ende Negativ_End",
+          "eventType": 4,
+          "character": 12,
+          "text": "Hm, okay. Dann machen wir das so.",
+          "expressionType": 3
+        },
+        {
+          "id": "Ende Negativ_End",
+          "eventType": 10,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Ende Neutral",
+          "nextId": "Ende Neutral_End",
+          "eventType": 4,
+          "character": 12,
+          "text": "Okay, wenn du denkst, dass das so klappt...",
+          "expressionType": 6
+        },
+        {
+          "id": "Ende Neutral_End",
+          "eventType": 10,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Ende Positiv",
+          "nextId": "Ende Positiv_End",
+          "eventType": 4,
+          "character": 12,
+          "text": "So kann ich richtig gut arbeiten. Danke dir.",
+          "expressionType": 7
+        },
+        {
+          "id": "Ende Positiv_End",
+          "eventType": 10,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Gemeinsam Sortieren",
+          "nextId": "OptionsLabel5",
+          "eventType": 4,
+          "character": 12,
+          "text": "Also, Raum ist wichtig… aber das Programm hängt ja vom Raum ab. Und fürs Essen muss ich wissen, wie viele kommen, das steht aber noch gar nicht fest…",
+          "expressionType": 5
+        },
+        {
+          "id": "OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Weißt du was, ich halte die Reihenfolge fest und lese sie dir vor. Wie klingt das?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeitplanung",
+          "text": "Lass uns das doch erstmal so lassen und zur Zeitplanung gehen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Offen Konflikt",
+          "text": "So kann man nicht arbeiten. Du musst dich da einfach besser zusammenreißen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5OptionsLabel5OptionsLabel5",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Kritik Chaos",
+          "nextId": "OptionsLabel6",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ja… das ist ja genau das Problem. Ich fang an und dann zerfasert alles irgendwie.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Okay, ich helfe dir, das zu ordnen. Wir machen das einfach Schritt für Schritt.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Du Machst Rest",
+          "text": "Dann mach du das besser allein, ich steige später nochmal ein.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Notizbuch",
+          "text": "Hast du es schonmal mit einem Notizbuch versucht?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Nachholen",
+          "nextId": "OptionsLabel7",
+          "eventType": 4,
+          "character": 12,
+          "text": "Es wäre super, wenn du nochmal nachfragen könntest. Ähm… ja, ich hab mich total verheddert. Wenn wir es zusammen machen, kriege ich es sortiert.",
+          "expressionType": 9
+        },
+        {
+          "id": "OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Okay, wir setzen uns später 30 Minuten hin und gehen alles nacheinander durch.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel7OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeitplanung Unsicher",
+          "text": "Ach, schick mir deine Liste, ich baue sie in meinen Plan ein.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Neutral",
+          "nextId": "OptionsLabel8",
+          "eventType": 4,
+          "character": 12,
+          "text": "Okay… dann schauen wir halt einfach drauf. Ich weiß, da steckt alles drin, aber sobald ich anfangen will, fühlt es sich an, als ob mein Kopf drei Tabs gleichzeitig aufmacht.",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel8",
+          "nextId": "OptionsLabel8OptionsLabel8",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Wir fangen oben an und gehen zusammen Punkt für Punkt durch, ja?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel8OptionsLabel8",
+          "nextId": "OptionsLabel8OptionsLabel8OptionsLabel8",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Gemeinsam Sortieren",
+          "text": "Nenne mir mal die drei wichtigsten Dinge, dann können wir priorisieren.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel8OptionsLabel8OptionsLabel8",
+          "nextId": "OptionsLabel8OptionsLabel8OptionsLabel8OptionsLabel8",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Kritik Chaos",
+          "text": "Das ist mir zu chaotisch. Ich brauche mehr Ordnung, sonst verliere ich auch den Überblick.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel8OptionsLabel8OptionsLabel8OptionsLabel8",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Notizbuch",
+          "nextId": "OptionsLabel9",
+          "eventType": 4,
+          "character": 12,
+          "text": "Hab ich. Ich habe auch mehr als eins. Der Punkt ist nur, dass mein Kopf nicht immer so linear arbeitet wie das Notizbuch.",
+          "expressionType": 6
+        },
+        {
+          "id": "OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Verstehe, wir können ja erstmal deine Zettel sortieren und dann einen Stapel nach dem anderen durchgehen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Nachholen",
+          "text": "Probier das dann erstmal alleine und ich schaue später bei dir vorbei, um weiteres zu besprechen, ja?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9OptionsLabel9",
+          "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9OptionsLabel9",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Vorwurf Ausrede",
+          "text": "Das klingt schon etwas nach einer Ausrede. Alle können sich sortieren, wenn sie wollen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel9OptionsLabel9OptionsLabel9OptionsLabel9",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Offen Konflikt",
+          "nextId": "OptionsLabel10",
+          "eventType": 4,
+          "character": 12,
+          "text": "Zusammenreißen bringt mir hier gar nichts. So funktioniert mein Kopf einfach.",
+          "expressionType": 6
+        },
+        {
+          "id": "OptionsLabel10",
+          "nextId": "OptionsLabel10OptionsLabel10",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Deeskalation",
+          "text": "Ich hab das unglücklich gesagt. Wenn du magst, machen wir einen neuen Versuch.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel10OptionsLabel10",
+          "nextId": "OptionsLabel10OptionsLabel10OptionsLabel10",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Vorwurf Ausrede",
+          "text": "Also, das klingt ja schon wie eine Ausrede.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel10OptionsLabel10OptionsLabel10",
+          "nextId": "OptionsLabel10OptionsLabel10OptionsLabel10OptionsLabel10",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Notizbuch",
+          "text": "Hast du es schonmal mit einem Notizbuch versucht?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel10OptionsLabel10OptionsLabel10OptionsLabel10",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Struktur Durch Dich",
+          "nextId": "Zeitplanung",
+          "eventType": 4,
+          "character": 12,
+          "text": "Gut, das hilft mir. Sag du die Reihenfolge, dann fülle ich die Inhalte.",
+          "expressionType": 9
+        },
+        {
+          "id": "Unsensibel",
+          "nextId": "OptionsLabel11",
+          "eventType": 4,
+          "character": 12,
+          "text": "Hm… ja. Ich weiß, es sieht wild aus. Ich hab's echt versucht.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Gemeinsam Sortieren",
+          "text": "Komm, wir gehen es trotzdem zusammen durch.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Du Machst Rest",
+          "text": "Dann mach einfach, was du kannst, ich kümmer mich um den Rest.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Offen Konflikt",
+          "text": "So kann man nicht arbeiten. Du musst dich da einfach besser zusammenreißen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Unterstützend",
+          "nextId": "OptionsLabel12",
+          "eventType": 4,
+          "character": 12,
+          "text": "Danke. Wenn jemand mit mir da durchgeht, bekomme ich das besser in eine Reihenfolge. Allein verzettle ich mich schnell.",
+          "expressionType": 7
+        },
+        {
+          "id": "OptionsLabel12",
+          "nextId": "OptionsLabel12OptionsLabel12",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Ich schreibe mit, du sagst, was wohin gehört.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel12OptionsLabel12",
+          "nextId": "OptionsLabel12OptionsLabel12OptionsLabel12",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Gemeinsam Sortieren",
+          "text": "Wir sortieren erstmal grob: Raum, Programm, Verpflegung.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel12OptionsLabel12OptionsLabel12",
+          "nextId": "OptionsLabel12OptionsLabel12OptionsLabel12OptionsLabel12",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Allein Lassen",
+          "text": "Sortier du das mal, ich schau später drauf.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel12OptionsLabel12OptionsLabel12OptionsLabel12",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Vorwurf Ausrede",
+          "nextId": "OptionsLabel13",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ich arbeite anders, nicht weniger. Das ist keine Ausrede. Ich bin ja auch auf dich zugekommen, weil wir das zusammen planen sollen.",
+          "expressionType": 6
+        },
+        {
+          "id": "OptionsLabel13",
+          "nextId": "OptionsLabel13OptionsLabel13",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Negativ",
+          "text": "Weißt du was? Du organisierst einfach deinen Teil und ich meinen. Dann ist das auch geklärt.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel13OptionsLabel13",
+          "nextId": "OptionsLabel13OptionsLabel13OptionsLabel13",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Struktur Durch Dich",
+          "text": "Ja, tut mir leid. Okay, lass uns das Punkt für Punkt zusammen durchgehen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel13OptionsLabel13OptionsLabel13",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Zeiten Offen",
+          "nextId": "OptionsLabel14",
+          "eventType": 4,
+          "character": 12,
+          "text": "Hm… offen heißt bei mir oft: ich verliere die Hälfte unterwegs. Aber vielleicht klappt es auch.",
+          "expressionType": 5
+        },
+        {
+          "id": "OptionsLabel14",
+          "nextId": "OptionsLabel14OptionsLabel14",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeiten Strukturiert",
+          "text": "Wie wäre es, wenn wir zumindest die wichtigsten Blöcke grob abstecken?",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel14OptionsLabel14",
+          "nextId": "OptionsLabel14OptionsLabel14OptionsLabel14",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Neutral",
+          "text": "Ich finde es lockerer, wenn wir alles wirklich komplett offen lassen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel14OptionsLabel14OptionsLabel14",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Zeiten Strukturiert",
+          "nextId": "OptionsLabel15",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ja, das ist gut. Wenn du sagst „20 Minuten für den Einstieg“, kann ich das in meinem Kopf besser verankern.",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel15",
+          "nextId": "OptionsLabel15OptionsLabel15",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Positiv",
+          "text": "Super, dann machen wir das doch so.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel15OptionsLabel15",
+          "nextId": "OptionsLabel15OptionsLabel15OptionsLabel15",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Positiv",
+          "text": "Verstehe ich, geht mir genauso.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel15OptionsLabel15OptionsLabel15",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Zeiten Unsensibel",
+          "nextId": "OptionsLabel16",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ich weiß schon, was ich tue. Nur nicht in dieser linearen „Schritt 1, Schritt 2“-Logik.",
+          "expressionType": 6
+        },
+        {
+          "id": "OptionsLabel16",
+          "nextId": "OptionsLabel16OptionsLabel16",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeiten Strukturiert",
+          "text": "Es tut mir leid, das war unfair. Lass uns schauen, wie wir deine Art zu arbeiten gut einbauen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel16OptionsLabel16",
+          "nextId": "OptionsLabel16OptionsLabel16OptionsLabel16",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Negativ",
+          "text": "Dann planen wir getrennt. Du machst dein Ding, ich meins.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel16OptionsLabel16OptionsLabel16",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Zeitplanung",
+          "nextId": "OptionsLabel17",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ja, also... Wir haben zwei Stunden. Ich würde gerne etwas Interaktives einbauen, aber ich verschätze mich bei Zeiten ständig. Entweder ich rase durch alles oder ich hänge an Details fest.",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel17",
+          "nextId": "OptionsLabel17OptionsLabel17",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeiten Strukturiert",
+          "text": "Nicht schlimm, ich schlage mal Zeitrahmen vor, und wenn das für dich auch gut klingt, nehmen wir das.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel17OptionsLabel17",
+          "nextId": "OptionsLabel17OptionsLabel17OptionsLabel17",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeiten Offen",
+          "text": "Wir können es auch etwas offen lassen und schauen, wie es läuft.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel17OptionsLabel17OptionsLabel17",
+          "nextId": "OptionsLabel17OptionsLabel17OptionsLabel17OptionsLabel17",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeiten Unsensibel",
+          "text": "Also, du solltest wirklich selbst wissen, wie lange Dinge dauern.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel17OptionsLabel17OptionsLabel17OptionsLabel17",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "Zeitplanung Unsicher",
+          "nextId": "OptionsLabel18",
+          "eventType": 4,
+          "character": 12,
+          "text": "Ich hab kein gutes Gefühl dabei, aber wir können es so versuchen. Wenn ich im Ablauf stecke, verliere ich nur manchmal komplett das Zeitgefühl.",
+          "expressionType": 5
+        },
+        {
+          "id": "OptionsLabel18",
+          "nextId": "OptionsLabel18OptionsLabel18",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Zeiten Strukturiert",
+          "text": "Dann lass uns die Zeiten jetzt lieber klar festlegen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel18OptionsLabel18",
+          "nextId": "OptionsLabel18OptionsLabel18OptionsLabel18",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Ende Neutral",
+          "text": "Ach, mach dir nicht so einen Kopf, dass passt es schon irgendwie.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel18OptionsLabel18OptionsLabel18",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        }
+      ],
+      "isKiteNovel": true
+    }
+  ]
+}
