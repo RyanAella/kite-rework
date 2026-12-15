@@ -28,7 +28,7 @@
           "nextId": "OptionsLabel1OptionsLabel1",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Ich möchte direkt loslegen.",
           "expressionType": 0
         },
@@ -69,7 +69,7 @@
           "nextId": "OptionsLabel2OptionsLabel2",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Danke, ich bin bereit.",
           "expressionType": 0
         },
@@ -119,7 +119,7 @@
           "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Danke, ich bin bereit.",
           "expressionType": 0
         },
@@ -143,7 +143,7 @@
           "nextId": "OptionsLabel4OptionsLabel4",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Ich bin bereit, lass uns starten.",
           "expressionType": 0
         },
@@ -176,7 +176,7 @@
           "nextId": "OptionsLabel5OptionsLabel5",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Los geht's!",
           "expressionType": 0
         },
@@ -235,7 +235,7 @@
           "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Ich bin bereit, lass uns starten.",
           "expressionType": 0
         },
@@ -267,7 +267,7 @@
           "nextId": "OptionsLabel7OptionsLabel7",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Danke für die Infos, lass uns anfangen.",
           "expressionType": 0
         },
@@ -308,7 +308,7 @@
           "nextId": "OptionsLabel8OptionsLabel8",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Okay, lass uns anfangen.",
           "expressionType": 0
         },
@@ -358,7 +358,7 @@
           "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Dann los zum Spiel.",
           "expressionType": 0
         },
@@ -405,7 +405,7 @@
           "nextId": "OptionsLabel10OptionsLabel10OptionsLabel10",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Toll. Jetzt will ich spielen.",
           "expressionType": 0
         },
@@ -455,7 +455,7 @@
           "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Lass uns das Spiel starten.",
           "expressionType": 0
         },
@@ -487,7 +487,7 @@
           "nextId": "OptionsLabel12OptionsLabel12",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Spielstart",
+          "onChoice": "Spielstart_End",
           "text": "Danke, ich bin bereit.",
           "expressionType": 0
         },
