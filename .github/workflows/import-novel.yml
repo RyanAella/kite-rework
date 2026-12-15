@@ -68,6 +68,7 @@ jobs:
           done
 
       - name: Committen und pushen
+        id: commit_import
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -78,3 +79,8 @@ jobs:
           fi
           git commit -m "chore(content): import novels from novels_twee (automated)"
           git push
+          echo "pushed=true" >> $GITHUB_OUTPUT
+      - name: Deploy Pages mit frischem Stand
+        if: steps.commit_import.outputs.pushed == 'true'
+        uses: ./.github/workflows/pages.yml
+        secrets: inherit
