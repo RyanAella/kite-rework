@@ -3,7 +3,7 @@ name: GitHub Pages
 on:
   push:
     # Löst den Workflow bei Push auf allen relevanten Branches aus
-    branches: [ main, Hilfeplanung ]
+    branches: [ main, Hilfeplanung, adhs ]
   workflow_dispatch:
 
 # Erlaubt GitHub Actions, den gh-pages Branch zu erstellen/aktualisieren

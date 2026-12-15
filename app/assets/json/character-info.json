@@ -105,6 +105,19 @@
       "maxHair": 1,
       "maxClothes": 1,
       "headSpriteId": 1
+    },
+    {
+      "id": 12,
+      "female": true,
+      "name": "Kundin",
+      "folderName": "ADHS",
+      "positionX": 2,
+      "positionY": 75,
+      "glasses": false,
+      "headset": false,
+      "hasHands": false,
+      "maxHair": 3,
+      "maxClothes": 4
     }
   ]
 }

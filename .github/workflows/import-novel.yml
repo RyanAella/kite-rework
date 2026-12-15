@@ -6,7 +6,7 @@ name: Novel Import
 
 on:
   push:
-    branches: [ main, Hilfeplanung ]
+    branches: [ main, Hilfeplanung, adhs ]
     paths:
       - "app/assets/novels_twee/**"
   workflow_dispatch:

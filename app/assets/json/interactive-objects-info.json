@@ -238,6 +238,55 @@
           "sound": "BoilingWater"
         }
       ]
+    },
+    {
+      "name": "ADHS",
+      "interactiveObjects": [
+        {
+          "id": "tisch",
+          "x": 0,
+          "y": null,
+          "width": 1000,
+          "height": 125,
+          "zIndex": 40,
+          "currentState": "default",
+          "classes": "object-fill bottom-0",
+          "states": {
+            "default": "assets/Images/EventAnimations/Honorar/Table_FG.png"
+          }
+        },
+        {
+          "id": "schraenkchen",
+          "x": 650,
+          "y": 1532,
+          "width": 350,
+          "height": 153,
+          "zIndex": 20,
+          "currentState": "default",
+          "classes": "object-fill",
+          "states": {
+            "default": "assets/Images/EventAnimations/Honorar/DrawerCabinet.png"
+          }
+        },
+        {
+          "id": "blumen_vase",
+          "x": 775,
+          "y": 1225,
+          "width": 200,
+          "height": 333,
+          "zIndex": 21,
+          "interaction": "sequence",
+          "currentState": "frame_1",
+          "classes": "pointer-events-auto",
+          "states": {
+            "frame_1": "assets/Images/EventAnimations/Honorar/Vase_1@4x.png",
+            "frame_2": "assets/Images/EventAnimations/Honorar/Vase_2@4x.png",
+            "frame_3": "assets/Images/EventAnimations/Honorar/Vase_3@4x.png"
+          },
+          "sound": "VaseSound"
+        }
+      ],
+      "background": "Honorar_BG.png"
     }
   ]
 }
