@@ -410,6 +410,26 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     return option_counter
 
 
+def repair_choice_targets(all_events):
+    """Korrigiert onChoice-Ziele, die auf reine End-Passagen verweisen.
+
+    Twee-Links zeigen auf Passagen-Namen. Enthaelt die Ziel-Passage nur den
+    End-Marker und keine Dialoge, existiert kein Event mit dem Passagen-Namen,
+    sondern nur das Event '<Name>_End'. Solche Auswahl-Ziele werden auf das
+    End-Event umgebogen, damit die Sprunglogik der App das Ziel findet.
+    """
+    event_ids = {event['id'] for event in all_events}
+    for event in all_events:
+        target = event.get('onChoice')
+        if not target or target in event_ids:
+            continue
+        end_id = f"{target}_End"
+        if end_id in event_ids:
+            print(f"Korrigiere Auswahl-Ziel '{target}' -> '{end_id}' (Event '{event['id']}')")
+            event['onChoice'] = end_id
+        else:
+            print(f"WARNUNG: Auswahl-Ziel '{target}' (Event '{event['id']}') nicht gefunden")
+
 def convert_novel(source_dir, append=False):
     """Konvertiert eine Novel aus Twee-Format in KITE-Format"""
     meta_file = os.path.join(source_dir, 'visual_novel_meta_data.txt')
@@ -528,6 +548,10 @@ def convert_novel(source_dir, append=False):
             character_map, option_counter
         )
     
+    # Repariere Auswahl-Ziele: Twee-Links auf reine End-Passagen
+    # zeigen auf '<Name>_End'-Events, nicht auf den Passagen-Namen.
+    repair_choice_targets(all_events)
+
     # Erstelle Novel-Objekt
     novel = {
         'name': novel_name,
