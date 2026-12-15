@@ -55,13 +55,16 @@ class NovelSelectorScene extends HTMLElement {
       playNumberBlinkSequence();
     }
 
-    // Status-Flag, um die Animation bei Nutzerinteraktion abzubrechen
-    this.isAnimatingIntro = true; 
+    // Intro-Panorama nur abspielen, wenn mehrere Novels im Panorama liegen (Info-Hex zählt nicht)
+    if (this.novels.length > 1) {
+      // Status-Flag, um die Animation bei Nutzerinteraktion abzubrechen
+      this.isAnimatingIntro = true;
 
-    this.sceneManager = document.querySelector("scene-manager");
-    this.boundPlayAnimation = playIntroAnimation.bind(this, hexScrollingFactor, viewportSize, hexSizeX);
-    if (this.sceneManager.enterFirstTime) {
-      setTimeout(() => this.boundPlayAnimation(), 1000);
+      this.sceneManager = document.querySelector("scene-manager");
+      this.boundPlayAnimation = playIntroAnimation.bind(this, hexScrollingFactor, viewportSize, hexSizeX);
+      if (this.sceneManager.enterFirstTime) {
+        setTimeout(() => this.boundPlayAnimation(), 1000);
+      }
     }
   }
   

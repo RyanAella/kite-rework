@@ -20,7 +20,7 @@ export async function fetchFromJson(path) {
       return novelsCache.promise;
     }
     // Otherwise, fetch and cache
-    novelsCache.promise = fetch(path)
+    novelsCache.promise = fetch(path, { cache: "no-cache" })
       .then(response => response.json())
       .then(data => {
         novelsCache.data = data;
