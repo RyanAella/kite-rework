@@ -4,7 +4,10 @@ on:
   push:
     # Löst den Workflow bei Push auf allen relevanten Branches aus
     branches: [ main, Hilfeplanung ]
+    paths-ignore:
+      - "app/assets/novels_twee/**"
   workflow_dispatch:
+  workflow_call:
 
 # Erlaubt GitHub Actions, den gh-pages Branch zu erstellen/aktualisieren
 permissions:
@@ -19,6 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           lfs: true
+          ref: ${{ github.ref }}
 
       - name: Inject Passphrase into app/index.html
         run: |

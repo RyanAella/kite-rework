@@ -26,6 +26,8 @@ concurrency:
 jobs:
   import:
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit_import.outputs.pushed }}
 
     steps:
       - name: Checkout Code
@@ -68,6 +70,7 @@ jobs:
           done
 
       - name: Committen und pushen
+        id: commit_import
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -78,3 +81,10 @@ jobs:
           fi
           git commit -m "chore(content): import novels from novels_twee (automated)"
           git push
+          echo "pushed=true" >> $GITHUB_OUTPUT
+
+  deploy-pages:
+    needs: import
+    if: needs.import.outputs.pushed == 'true'
+    uses: ./.github/workflows/pages.yml
+    secrets: inherit
