@@ -60,7 +60,7 @@ export async function characterInfoLoader(novelName, characterId) {
   // (es gibt nur noch die slim-Kopf-Ordner, die normalen Head_1/Head_2 sind entfernt).
   const isFemale = characterInfo["female"] === true;
   characterInfo["headSpriteId"] = characterInfo.headSpriteId ?? (isFemale ? 1 : Math.floor(Math.random() * headSpriteCount) + 1);
-  characterInfo["eyebrowType"] = isFemale ? "Fine" : "Strong";
+  characterInfo["eyebrowType"] = characterInfo["eyebrowType"] ?? (isFemale ? "Fine" : "Strong");
 
   return characterInfo;
 }
