@@ -14,12 +14,14 @@ class LoadingScene extends HTMLElement {
     this.innerHTML = `
           <div class="flex flex-col items-center justify-center h-full w-full bg-blue-ud bg-cover">
             
-            <img src="assets/Images/IconsAndLogos/Fuehrung_im_Dialog_Icon_Ladebildschirm.png" alt="Fuehrung im Dialog Logo" class="pointer-events-none object-contain w-[30%] rounded-[2cqw] mb-[1%]">
+            <img src="assets/Images/IconsAndLogos/Logo_Fuehrung_im_Gespraech.png" alt="Fuehrung im Dialog Logo" class="pointer-events-none object-contain w-[56%] rounded-[2cqw] mb-[1%]">
 
             <div class="w-[68%] h-[17%] flex items-start justify-center text-white text-[5cqw] font-bold tracking-wide mb-[12%]">Führung im Dialog</div>
 
-            <!-- White progress track -->
-            <div class="w-[80cqw] h-[3cqw] bg-white rounded-full overflow-hidden">
+            <!-- Slot mit Button-Hoehe, damit der Uebergang zur Start-Szene nicht springt -->
+            <div class="h-[4.6%] flex items-center justify-center mb-[8%]">
+              <!-- White progress track -->
+              <div class="w-[80cqw] h-[3cqw] bg-white rounded-full overflow-hidden">
     
               <!-- Orange progress filler (Starts at ~8% like the image) -->
               <div 
@@ -28,6 +30,7 @@ class LoadingScene extends HTMLElement {
               ></div>
     
             </div>
+          </div>
           </div>
         `;
 

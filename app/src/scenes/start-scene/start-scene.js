@@ -7,7 +7,7 @@ class StartScene extends HTMLElement {
     this.innerHTML = `
           <div class="flex flex-col items-center justify-center h-full w-full bg-blue-ud bg-cover">
             
-            <img src="assets/Images/IconsAndLogos/Fuehrung_im_Dialog_Icon_Ladebildschirm.png" alt="Fuehrung im Dialog Logo" class="pointer-events-none object-contain w-[30%] rounded-[2cqw] mb-[1%]">
+            <img src="assets/Images/IconsAndLogos/Logo_Fuehrung_im_Gespraech.png" alt="Fuehrung im Dialog Logo" class="pointer-events-none object-contain w-[56%] rounded-[2cqw] mb-[1%]">
 
             <div class="w-[68%] h-[17%] flex items-start justify-center text-white text-[5cqw] font-bold tracking-wide mb-[12%]">Führung im Dialog</div>
 
@@ -19,11 +19,22 @@ class StartScene extends HTMLElement {
 
     // add event listener for the button
     const btn = this.querySelector('#start-btn');
+    const btnLabel = btn.querySelector('span');
     btn.addEventListener('click', async () => {
-      
+
+      // Sichtbares Feedback statt stummem Versagen (UX + Diagnose ohne Console)
+      btnLabel.textContent = "Lädt...";
+      btn.style.opacity = "0.6";
+
       try {
         const data = await fetchFromJson("assets/json/novels.json");
         const einstiegNovel = data.visualNovels.find(novel => novel.name === "Einstieg");
+
+        if (!einstiegNovel) {
+          btnLabel.textContent = "Fehler: Einstieg fehlt";
+          btn.style.opacity = "1";
+          return;
+        }
 
         this.dispatchEvent(
           new CustomEvent("sm-switch-scene", {
@@ -32,12 +43,15 @@ class StartScene extends HTMLElement {
               args: {
                 novel: einstiegNovel,
                 needBaseHeader: true,
-              }
-            }
+              },
+            },
+            bubbles: true,
           })
         );
       } catch (error) {
         console.error("Error loading novels.json:", error);
+        btnLabel.textContent = "Fehler: " + (error && error.message ? error.message : "unbekannt");
+        btn.style.opacity = "1";
       }
     });
   }
