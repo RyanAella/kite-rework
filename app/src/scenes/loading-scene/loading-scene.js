@@ -14,9 +14,9 @@ class LoadingScene extends HTMLElement {
     this.innerHTML = `
           <div class="flex flex-col items-center justify-center h-full w-full bg-blue-ud bg-cover">
             
-            <img src="assets/Images/IconsAndLogos/Fuehrung_im_Dialog_Icon_Ladebildschirm.png" alt="Fuehrung im Dialog Logo" class="pointer-events-none object-contain w-[56%] rounded-[2cqw] mb-[6%]">
+            <img src="assets/Images/IconsAndLogos/Fuehrung_im_Dialog_Icon_Ladebildschirm.png" alt="Fuehrung im Dialog Logo" class="pointer-events-none object-contain w-[30%] rounded-[2cqw] mb-[1%]">
 
-            <div class="text-white text-[5cqw] font-bold tracking-wide mb-[12%]">Führung im Dialog</div>
+            <div class="w-[68%] h-[17%] flex items-start justify-center text-white text-[5cqw] font-bold tracking-wide mb-[12%]">Führung im Dialog</div>
 
             <!-- White progress track -->
             <div class="w-[80cqw] h-[3cqw] bg-white rounded-full overflow-hidden">
@@ -48,7 +48,7 @@ class LoadingScene extends HTMLElement {
     });
     
     // Preload novels.json parallel to images to cache it for novel-selector-scene
-    fetch("assets/json/novels.json").catch(() => {});
+    fetch("assets/json/novels.json", { cache: "no-cache" }).catch(() => {});
 
     // Preload mappings parallel to images so pathFinding stays synchronous
     loadMappings().catch(() => {});
