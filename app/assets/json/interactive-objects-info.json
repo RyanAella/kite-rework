@@ -2,21 +2,7 @@
   "visualNovels": [
     {
       "name": "Einstieg",
-      "interactiveObjects": [
-        {
-          "id": "vordergrund_leiste",
-          "x": 0,
-          "y": null,
-          "width": 1000,
-          "height": 115,
-          "zIndex": 45,
-          "currentState": "default",
-          "classes": "object-fill bottom-0",
-          "states": {
-            "default": "assets/Images/EventAnimations/Einstieg/Einstieg_Desk.png"
-          }
-        }
-      ]
+      "interactiveObjects": []
     },
     {
       "name": "Eltern",
