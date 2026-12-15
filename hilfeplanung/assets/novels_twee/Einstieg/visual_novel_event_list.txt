@@ -18,7 +18,7 @@ Einstiegsdialog_Hilfeplanung
 
 :: Anfang {"position":"200,300","size":"100,100"}
 >>Info<<
-Hallo und herzlich willkommen zum Training Hilfeplanung! Schön, dass du hier bist.
+Hallo und herzlich willkommen zum Training zur Reflexion eigener Biases! Schön, dass du hier bist.
 
 Möchtest du direkt loslegen oder erst mehr darüber erfahren, wie das Training funktioniert?
 
