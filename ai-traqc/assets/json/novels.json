@@ -2789,10 +2789,26 @@
         },
         {
           "id": "Anfang",
-          "nextId": "OptionsLabel1",
+          "nextId": "Hallo, Marketing!",
           "eventType": 4,
           "character": 4,
           "text": "Im Rahmen Deiner Aufgabe, KI in der Firma einzuführen, gehst du bei einem Mitarbeiter aus Vertrieb und Marketing vorbei, um mögliche Einsatzbereiche und Potenziale zu besprechen.",
+          "expressionType": 10
+        },
+        {
+          "id": "Alles klar",
+          "nextId": "Ja, bis bald...",
+          "eventType": 4,
+          "character": 11,
+          "text": "Alles klar, dann bis die Tage.",
+          "expressionType": 10
+        },
+        {
+          "id": "Das wird schneller sinnvoll, als du denkst.",
+          "nextId": "OptionsLabel1",
+          "eventType": 4,
+          "character": 11,
+          "text": "Was soll das denn heißen?",
           "expressionType": 10
         },
         {
@@ -2800,61 +2816,13 @@
           "nextId": "OptionsLabel1OptionsLabel1",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Hallo, Marketing!",
-          "text": "Weiter",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel1OptionsLabel1",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
-          "id": "Alles klar",
-          "nextId": "OptionsLabel2",
-          "eventType": 4,
-          "character": 11,
-          "text": "Alles klar, dann bis die Tage.",
-          "expressionType": 10
-        },
-        {
-          "id": "OptionsLabel2",
-          "nextId": "OptionsLabel2OptionsLabel2",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "Ja, bis bald...",
-          "text": "Ja, bis bald...",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel2OptionsLabel2",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
-          "id": "Das wird schneller sinnvoll, als du denkst.",
-          "nextId": "OptionsLabel3",
-          "eventType": 4,
-          "character": 11,
-          "text": "Was soll das denn heißen?",
-          "expressionType": 10
-        },
-        {
-          "id": "OptionsLabel3",
-          "nextId": "OptionsLabel3OptionsLabel3",
-          "eventType": 5,
-          "character": 0,
           "onChoice": "M2",
           "text": "Ich denke einfach, ihr könntet sehr profitieren.",
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel3OptionsLabel3",
-          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3",
+          "id": "OptionsLabel1OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1OptionsLabel1",
           "eventType": 5,
           "character": 0,
           "onChoice": "M2",
@@ -2862,8 +2830,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel3OptionsLabel3OptionsLabel3",
-          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3OptionsLabel3",
+          "id": "OptionsLabel1OptionsLabel1OptionsLabel1",
+          "nextId": "OptionsLabel1OptionsLabel1OptionsLabel1OptionsLabel1",
           "eventType": 5,
           "character": 0,
           "onChoice": "Alles klar",
@@ -2871,7 +2839,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel3OptionsLabel3OptionsLabel3OptionsLabel3",
+          "id": "OptionsLabel1OptionsLabel1OptionsLabel1OptionsLabel1",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -2879,15 +2847,15 @@
         },
         {
           "id": "End",
-          "nextId": "OptionsLabel4",
+          "nextId": "OptionsLabel2",
           "eventType": 4,
           "character": 11,
           "text": "Okay, dann sollten wir das wohl angehen.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel4",
-          "nextId": "OptionsLabel4OptionsLabel4",
+          "id": "OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2",
           "eventType": 5,
           "character": 0,
           "onChoice": "bis bald",
@@ -2895,8 +2863,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel4OptionsLabel4",
-          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4",
+          "id": "OptionsLabel2OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2OptionsLabel2",
           "eventType": 5,
           "character": 0,
           "onChoice": "bis bald",
@@ -2904,8 +2872,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel4OptionsLabel4OptionsLabel4",
-          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4OptionsLabel4",
+          "id": "OptionsLabel2OptionsLabel2OptionsLabel2",
+          "nextId": "OptionsLabel2OptionsLabel2OptionsLabel2OptionsLabel2",
           "eventType": 5,
           "character": 0,
           "onChoice": "sonstnoch",
@@ -2913,7 +2881,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel4OptionsLabel4OptionsLabel4OptionsLabel4",
+          "id": "OptionsLabel2OptionsLabel2OptionsLabel2OptionsLabel2",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -2921,39 +2889,23 @@
         },
         {
           "id": "Hallo, Marketing!",
-          "nextId": "OptionsLabel5",
+          "nextId": "M1",
           "eventType": 4,
           "character": 0,
           "text": "Hallo! Ich bin hier, um mit dir darüber zu sprechen, wie Ihr KI bei euch in Vertrieb und Marketing ansprechen könnt, zum Beispiel um die Kundenansprache zu verbessern.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel5",
-          "nextId": "OptionsLabel5OptionsLabel5",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M1",
-          "text": "Weiter",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel5OptionsLabel5",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
           "id": "Herausfinden",
-          "nextId": "OptionsLabel6",
+          "nextId": "OptionsLabel3",
           "eventType": 4,
           "character": 11,
           "text": "Okay. Jetzt bin ich neugierig.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel6",
-          "nextId": "OptionsLabel6OptionsLabel6",
+          "id": "OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3",
           "eventType": 5,
           "character": 0,
           "onChoice": "Na endlich.",
@@ -2961,8 +2913,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel6OptionsLabel6",
-          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "id": "OptionsLabel3OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3",
           "eventType": 5,
           "character": 0,
           "onChoice": "M3-3.1",
@@ -2970,8 +2922,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel6OptionsLabel6OptionsLabel6",
-          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "id": "OptionsLabel3OptionsLabel3OptionsLabel3",
+          "nextId": "OptionsLabel3OptionsLabel3OptionsLabel3OptionsLabel3",
           "eventType": 5,
           "character": 0,
           "onChoice": "M3-3.1",
@@ -2979,7 +2931,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "id": "OptionsLabel3OptionsLabel3OptionsLabel3OptionsLabel3",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -3001,15 +2953,15 @@
         },
         {
           "id": "M1",
-          "nextId": "OptionsLabel7",
+          "nextId": "OptionsLabel4",
           "eventType": 4,
           "character": 11,
           "text": "Warum? Wir brauchen keine KI, wir kennen unsere Kunden.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel7",
-          "nextId": "OptionsLabel7OptionsLabel7",
+          "id": "OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4",
           "eventType": 5,
           "character": 0,
           "onChoice": "M1-1.3",
@@ -3017,8 +2969,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel7OptionsLabel7",
-          "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "id": "OptionsLabel4OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4",
           "eventType": 5,
           "character": 0,
           "onChoice": "M1-1.1",
@@ -3026,12 +2978,129 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel7OptionsLabel7OptionsLabel7",
-          "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7OptionsLabel7",
+          "id": "OptionsLabel4OptionsLabel4OptionsLabel4",
+          "nextId": "OptionsLabel4OptionsLabel4OptionsLabel4OptionsLabel4",
           "eventType": 5,
           "character": 0,
           "onChoice": "M1-1.2",
           "text": "Verstehe ich. Falls ihr später Bedarf seht, sind wir bereit.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel4OptionsLabel4OptionsLabel4OptionsLabel4",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "M1-1.1",
+          "nextId": "OptionsLabel5",
+          "eventType": 4,
+          "character": 11,
+          "text": "Okay, wenn es uns wirklich hilft, können wir es anschauen.",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M2",
+          "text": "Das freut mich! Wir können gemeinsam sinnvolle Anwendungsfälle erarbeiten.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5",
+          "nextId": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M2",
+          "text": "Natürlich wird Euch das helfen!",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel5OptionsLabel5OptionsLabel5",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "M1-1.2",
+          "nextId": "OptionsLabel6",
+          "eventType": 4,
+          "character": 11,
+          "text": "Falls es irgendwann sinnvoll wird, melde ich mich bei euch.",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Alles klar",
+          "text": "Perfekt, ich freue mich, wenn ihr Interesse entwickelt.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "Das wird schneller sinnvoll, als du denkst.",
+          "text": "Das wird schneller sinnvoll, als du denkst.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6",
+          "nextId": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M2",
+          "text": "Vielleicht schauen wir auch gemeinsam, wo es sinnvoll sein könnte.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel6OptionsLabel6OptionsLabel6OptionsLabel6",
+          "nextId": null,
+          "eventType": 6,
+          "character": 0,
+          "expressionType": 0
+        },
+        {
+          "id": "M1-1.3",
+          "nextId": "OptionsLabel7",
+          "eventType": 4,
+          "character": 11,
+          "text": "Ach ja? Dann können wir ja gleich alles automatisieren!",
+          "expressionType": 10
+        },
+        {
+          "id": "OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M2",
+          "text": "KI soll unterstützen, nicht ersetzen – lasst uns das klären.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel7OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M2",
+          "text": "Es geht nicht um Automatisierung, sondern um bessere Entscheidungen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel7OptionsLabel7OptionsLabel7",
+          "nextId": "OptionsLabel7OptionsLabel7OptionsLabel7OptionsLabel7",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M2",
+          "text": "Automatisierung passiert sowieso – ihr entscheidet nur, wie ihr mitgestaltet.",
           "expressionType": 0
         },
         {
@@ -3042,11 +3111,11 @@
           "expressionType": 0
         },
         {
-          "id": "M1-1.1",
+          "id": "M2",
           "nextId": "OptionsLabel8",
           "eventType": 4,
           "character": 11,
-          "text": "Okay, wenn es uns wirklich hilft, können wir es anschauen.",
+          "text": "Aber unsere Erfahrung ist nicht durch KI zu ersetzen.",
           "expressionType": 10
         },
         {
@@ -3054,8 +3123,8 @@
           "nextId": "OptionsLabel8OptionsLabel8",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2",
-          "text": "Das freut mich! Wir können gemeinsam sinnvolle Anwendungsfälle erarbeiten.",
+          "onChoice": "M2-2.1",
+          "text": "Nur mit Eurer Erfahrung ist ein sinnvoller KI-Einsatz überhaupt möglich!",
           "expressionType": 0
         },
         {
@@ -3063,8 +3132,8 @@
           "nextId": "OptionsLabel8OptionsLabel8OptionsLabel8",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2",
-          "text": "Natürlich wird Euch das helfen!",
+          "onChoice": "M2-2.3",
+          "text": "Erfahrung allein ist ineffizient. KI optimiert Kundenansprache und Umsätze.",
           "expressionType": 0
         },
         {
@@ -3075,11 +3144,11 @@
           "expressionType": 0
         },
         {
-          "id": "M1-1.2",
+          "id": "M2-2.1",
           "nextId": "OptionsLabel9",
           "eventType": 4,
           "character": 11,
-          "text": "Falls es irgendwann sinnvoll wird, melde ich mich bei euch.",
+          "text": "Ja, das sehe ich auch so. Aber wozu dann KI?",
           "expressionType": 10
         },
         {
@@ -3087,8 +3156,8 @@
           "nextId": "OptionsLabel9OptionsLabel9",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Alles klar",
-          "text": "Perfekt, ich freue mich, wenn ihr Interesse entwickelt.",
+          "onChoice": "M3",
+          "text": "Wir integrieren euer Wissen mit datenbasierten Analysen.",
           "expressionType": 0
         },
         {
@@ -3096,32 +3165,23 @@
           "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Das wird schneller sinnvoll, als du denkst.",
-          "text": "Das wird schneller sinnvoll, als du denkst.",
+          "onChoice": "Herausfinden",
+          "text": "Wozu KI bei Euch sinnvoll ist, müssten wir gemeinsam herausfinden.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel9OptionsLabel9OptionsLabel9",
-          "nextId": "OptionsLabel9OptionsLabel9OptionsLabel9OptionsLabel9",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M2",
-          "text": "Vielleicht schauen wir auch gemeinsam, wo es sinnvoll sein könnte.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel9OptionsLabel9OptionsLabel9OptionsLabel9",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M1-1.3",
+          "id": "M2-2.3",
           "nextId": "OptionsLabel10",
           "eventType": 4,
           "character": 11,
-          "text": "Ach ja? Dann können wir ja gleich alles automatisieren!",
+          "text": "Jetzt sind wir also ineffizient? Danke für die Wertschätzung!",
           "expressionType": 10
         },
         {
@@ -3129,8 +3189,8 @@
           "nextId": "OptionsLabel10OptionsLabel10",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2",
-          "text": "KI soll unterstützen, nicht ersetzen – lasst uns das klären.",
+          "onChoice": "M3",
+          "text": "Es geht darum, euch mit besseren Tools auszustatten.",
           "expressionType": 0
         },
         {
@@ -3138,8 +3198,8 @@
           "nextId": "OptionsLabel10OptionsLabel10OptionsLabel10",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2",
-          "text": "Es geht nicht um Automatisierung, sondern um bessere Entscheidungen.",
+          "onChoice": "M3",
+          "text": "KI ergänzt Erfahrung – niemand wird ersetzt.",
           "expressionType": 0
         },
         {
@@ -3147,8 +3207,8 @@
           "nextId": "OptionsLabel10OptionsLabel10OptionsLabel10OptionsLabel10",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2",
-          "text": "Automatisierung passiert sowieso – ihr entscheidet nur, wie ihr mitgestaltet.",
+          "onChoice": "zurueck",
+          "text": "Effizienz ist entscheidend – wer nicht mitzieht, bleibt zurück.",
           "expressionType": 0
         },
         {
@@ -3159,11 +3219,11 @@
           "expressionType": 0
         },
         {
-          "id": "M2",
+          "id": "M3",
           "nextId": "OptionsLabel11",
           "eventType": 4,
           "character": 11,
-          "text": "Aber unsere Erfahrung ist nicht durch KI zu ersetzen.",
+          "text": "Klingt nach Kontrolle. Wollt ihr uns ersetzen?",
           "expressionType": 10
         },
         {
@@ -3171,8 +3231,8 @@
           "nextId": "OptionsLabel11OptionsLabel11",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2-2.1",
-          "text": "Nur mit Eurer Erfahrung ist ein sinnvoller KI-Einsatz überhaupt möglich!",
+          "onChoice": "M3-3.3",
+          "text": "Nein, aber ineffiziente Prozesse werden automatisiert.",
           "expressionType": 0
         },
         {
@@ -3180,23 +3240,32 @@
           "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M2-2.3",
-          "text": "Erfahrung allein ist ineffizient. KI optimiert Kundenansprache und Umsätze.",
+          "onChoice": "M3-3.1",
+          "text": "Nein, im Gegenteil! Wir wollen euch mit besseren Tools ausstatten.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel11OptionsLabel11OptionsLabel11",
+          "nextId": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M3-3.2",
+          "text": "Es geht darum, euch zu unterstützen – wir entwickeln mit allen, die möchten.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel11OptionsLabel11OptionsLabel11OptionsLabel11",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M2-2.1",
+          "id": "M3-3.1",
           "nextId": "OptionsLabel12",
           "eventType": 4,
           "character": 11,
-          "text": "Ja, das sehe ich auch so. Aber wozu dann KI?",
+          "text": "Okay, wenn es uns entlastet, kann das sinnvoll sein.",
           "expressionType": 10
         },
         {
@@ -3204,8 +3273,8 @@
           "nextId": "OptionsLabel12OptionsLabel12",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M3",
-          "text": "Wir integrieren euer Wissen mit datenbasierten Analysen.",
+          "onChoice": "M4",
+          "text": "Genau, wir möchten euch Routineaufgaben abnehmen, damit ihr mehr Zeit habt.",
           "expressionType": 0
         },
         {
@@ -3213,23 +3282,32 @@
           "nextId": "OptionsLabel12OptionsLabel12OptionsLabel12",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Herausfinden",
-          "text": "Wozu KI bei Euch sinnvoll ist, müssten wir gemeinsam herausfinden.",
+          "onChoice": "M4",
+          "text": "Dann lasst uns schauen, welche Aufgaben sich optimieren lassen.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel12OptionsLabel12OptionsLabel12",
+          "nextId": "OptionsLabel12OptionsLabel12OptionsLabel12OptionsLabel12",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M4",
+          "text": "Es wird sowieso eingeführt, also ist Mitarbeit sinnvoll.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel12OptionsLabel12OptionsLabel12OptionsLabel12",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M2-2.3",
+          "id": "M3-3.2",
           "nextId": "OptionsLabel13",
           "eventType": 4,
           "character": 11,
-          "text": "Jetzt sind wir also ineffizient? Danke für die Wertschätzung!",
+          "text": "Mal sehen, wie sich das entwickelt, bevor ich etwas sage.",
           "expressionType": 10
         },
         {
@@ -3237,8 +3315,8 @@
           "nextId": "OptionsLabel13OptionsLabel13",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M3",
-          "text": "Es geht darum, euch mit besseren Tools auszustatten.",
+          "onChoice": "M4",
+          "text": "Ich verstehe, wir informieren euch regelmäßig, damit ihr mitentscheiden könnt.",
           "expressionType": 0
         },
         {
@@ -3246,8 +3324,8 @@
           "nextId": "OptionsLabel13OptionsLabel13OptionsLabel13",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M3",
-          "text": "KI ergänzt Erfahrung – niemand wird ersetzt.",
+          "onChoice": "M4",
+          "text": "Kein Problem, wir halten euch auf dem Laufenden.",
           "expressionType": 0
         },
         {
@@ -3255,8 +3333,8 @@
           "nextId": "OptionsLabel13OptionsLabel13OptionsLabel13OptionsLabel13",
           "eventType": 5,
           "character": 0,
-          "onChoice": "zurueck",
-          "text": "Effizienz ist entscheidend – wer nicht mitzieht, bleibt zurück.",
+          "onChoice": "M4",
+          "text": "Andere sind bereits dabei – jetzt ist eure Chance, mitzugestalten.",
           "expressionType": 0
         },
         {
@@ -3267,11 +3345,11 @@
           "expressionType": 0
         },
         {
-          "id": "M3",
+          "id": "M3-3.3",
           "nextId": "OptionsLabel14",
           "eventType": 4,
           "character": 11,
-          "text": "Klingt nach Kontrolle. Wollt ihr uns ersetzen?",
+          "text": "Aha, und wir gehören dann wohl zu den ineffizienten Prozessen?",
           "expressionType": 10
         },
         {
@@ -3279,8 +3357,8 @@
           "nextId": "OptionsLabel14OptionsLabel14",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M3-3.3",
-          "text": "Nein, aber ineffiziente Prozesse werden automatisiert.",
+          "onChoice": "M4",
+          "text": "Nein, ihr bleibt entscheidend – wir unterstützen euch bei Routinen.",
           "expressionType": 0
         },
         {
@@ -3288,8 +3366,8 @@
           "nextId": "OptionsLabel14OptionsLabel14OptionsLabel14",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M3-3.1",
-          "text": "Nein, im Gegenteil! Wir wollen euch mit besseren Tools ausstatten.",
+          "onChoice": "M4",
+          "text": "Es geht um Unterstützung, nicht um Ersetzung.",
           "expressionType": 0
         },
         {
@@ -3297,8 +3375,8 @@
           "nextId": "OptionsLabel14OptionsLabel14OptionsLabel14OptionsLabel14",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M3-3.2",
-          "text": "Es geht darum, euch zu unterstützen – wir entwickeln mit allen, die möchten.",
+          "onChoice": "M4",
+          "text": "Wer sich nicht anpasst, bleibt irgendwann zurück.",
           "expressionType": 0
         },
         {
@@ -3309,11 +3387,11 @@
           "expressionType": 0
         },
         {
-          "id": "M3-3.1",
+          "id": "M4",
           "nextId": "OptionsLabel15",
           "eventType": 4,
           "character": 11,
-          "text": "Okay, wenn es uns entlastet, kann das sinnvoll sein.",
+          "text": "Unsere Strategie funktioniert, warum etwas ändern?",
           "expressionType": 10
         },
         {
@@ -3321,8 +3399,8 @@
           "nextId": "OptionsLabel15OptionsLabel15",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Genau, wir möchten euch Routineaufgaben abnehmen, damit ihr mehr Zeit habt.",
+          "onChoice": "M4-1",
+          "text": "Vielleicht können wir KI testen und schauen, ob sie ergänzt?",
           "expressionType": 0
         },
         {
@@ -3330,8 +3408,8 @@
           "nextId": "OptionsLabel15OptionsLabel15OptionsLabel15",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Dann lasst uns schauen, welche Aufgaben sich optimieren lassen.",
+          "onChoice": "M4-3",
+          "text": "Die Konkurrenz nutzt KI bereits. Wollt ihr zurückfallen?",
           "expressionType": 0
         },
         {
@@ -3339,8 +3417,8 @@
           "nextId": "OptionsLabel15OptionsLabel15OptionsLabel15OptionsLabel15",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Es wird sowieso eingeführt, also ist Mitarbeit sinnvoll.",
+          "onChoice": "spaeter",
+          "text": "Das verstehe ich. Falls ihr später neue Impulse braucht, sind wir da.",
           "expressionType": 0
         },
         {
@@ -3351,11 +3429,11 @@
           "expressionType": 0
         },
         {
-          "id": "M3-3.2",
+          "id": "M4-1",
           "nextId": "OptionsLabel16",
           "eventType": 4,
           "character": 11,
-          "text": "Mal sehen, wie sich das entwickelt, bevor ich etwas sage.",
+          "text": "Ein Test schadet nicht – vielleicht entdecken wir Vorteile.",
           "expressionType": 10
         },
         {
@@ -3363,8 +3441,8 @@
           "nextId": "OptionsLabel16OptionsLabel16",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Ich verstehe, wir informieren euch regelmäßig, damit ihr mitentscheiden könnt.",
+          "onChoice": "Okay",
+          "text": "Super, dann probieren wir es mit einer kleinen Pilotgruppe aus.",
           "expressionType": 0
         },
         {
@@ -3372,32 +3450,23 @@
           "nextId": "OptionsLabel16OptionsLabel16OptionsLabel16",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Kein Problem, wir halten euch auf dem Laufenden.",
+          "onChoice": "Okay",
+          "text": "Ihr werdet auf jeden Fall Vorteile entdecken.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel16OptionsLabel16OptionsLabel16",
-          "nextId": "OptionsLabel16OptionsLabel16OptionsLabel16OptionsLabel16",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M4",
-          "text": "Andere sind bereits dabei – jetzt ist eure Chance, mitzugestalten.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel16OptionsLabel16OptionsLabel16OptionsLabel16",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M3-3.3",
+          "id": "M4-3",
           "nextId": "OptionsLabel17",
           "eventType": 4,
           "character": 11,
-          "text": "Aha, und wir gehören dann wohl zu den ineffizienten Prozessen?",
+          "text": "Das klingt, als wolltest du uns unter Druck setzen.",
           "expressionType": 10
         },
         {
@@ -3405,8 +3474,8 @@
           "nextId": "OptionsLabel17OptionsLabel17",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Nein, ihr bleibt entscheidend – wir unterstützen euch bei Routinen.",
+          "onChoice": "M5",
+          "text": "Nein, aber wir wollen vorbereitet sein – lasst es uns erkunden.",
           "expressionType": 0
         },
         {
@@ -3414,8 +3483,8 @@
           "nextId": "OptionsLabel17OptionsLabel17OptionsLabel17",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Es geht um Unterstützung, nicht um Ersetzung.",
+          "onChoice": "M5",
+          "text": "Wir wollen nur sicherstellen, dass wir keine Chancen verpassen.",
           "expressionType": 0
         },
         {
@@ -3423,8 +3492,8 @@
           "nextId": "OptionsLabel17OptionsLabel17OptionsLabel17OptionsLabel17",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4",
-          "text": "Wer sich nicht anpasst, bleibt irgendwann zurück.",
+          "onChoice": "spaeter",
+          "text": "Der Wettbewerb schläft nicht – ihr müsst entscheiden, ob ihr Schritt haltet.",
           "expressionType": 0
         },
         {
@@ -3435,11 +3504,11 @@
           "expressionType": 0
         },
         {
-          "id": "M4",
+          "id": "M5",
           "nextId": "OptionsLabel18",
           "eventType": 4,
           "character": 11,
-          "text": "Unsere Strategie funktioniert, warum etwas ändern?",
+          "text": "Wir setzen auf Beziehungen, nicht auf Algorithmen.",
           "expressionType": 10
         },
         {
@@ -3447,8 +3516,8 @@
           "nextId": "OptionsLabel18OptionsLabel18",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4-1",
-          "text": "Vielleicht können wir KI testen und schauen, ob sie ergänzt?",
+          "onChoice": "M5-1",
+          "text": "KI kann helfen, Beziehungen gezielter zu pflegen – wie seht ihr das?",
           "expressionType": 0
         },
         {
@@ -3456,8 +3525,8 @@
           "nextId": "OptionsLabel18OptionsLabel18OptionsLabel18",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M4-3",
-          "text": "Die Konkurrenz nutzt KI bereits. Wollt ihr zurückfallen?",
+          "onChoice": "brauchts immer",
+          "text": "Ohne Algorithmen kommt Ihr bald nicht mehr weit.",
           "expressionType": 0
         },
         {
@@ -3465,8 +3534,8 @@
           "nextId": "OptionsLabel18OptionsLabel18OptionsLabel18OptionsLabel18",
           "eventType": 5,
           "character": 0,
-          "onChoice": "spaeter",
-          "text": "Das verstehe ich. Falls ihr später neue Impulse braucht, sind wir da.",
+          "onChoice": "M5-2",
+          "text": "Eine gute Balance ist wichtig. Wir unterstützen euch, wenn es passt.",
           "expressionType": 0
         },
         {
@@ -3477,11 +3546,11 @@
           "expressionType": 0
         },
         {
-          "id": "M4-1",
+          "id": "M5-1",
           "nextId": "OptionsLabel19",
           "eventType": 4,
           "character": 11,
-          "text": "Ein Test schadet nicht – vielleicht entdecken wir Vorteile.",
+          "text": "Wenn es unsere Beziehungen stärkt, bin ich offen dafür.",
           "expressionType": 10
         },
         {
@@ -3489,8 +3558,8 @@
           "nextId": "OptionsLabel19OptionsLabel19",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Okay",
-          "text": "Super, dann probieren wir es mit einer kleinen Pilotgruppe aus.",
+          "onChoice": "M6",
+          "text": "Genau, KI kann eure Kundenbindung noch persönlicher machen.",
           "expressionType": 0
         },
         {
@@ -3498,23 +3567,32 @@
           "nextId": "OptionsLabel19OptionsLabel19OptionsLabel19",
           "eventType": 5,
           "character": 0,
-          "onChoice": "Okay",
-          "text": "Ihr werdet auf jeden Fall Vorteile entdecken.",
+          "onChoice": "M6",
+          "text": "Wir schauen uns an, wie KI euch dabei konkret unterstützen kann.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel19OptionsLabel19OptionsLabel19",
+          "nextId": "OptionsLabel19OptionsLabel19OptionsLabel19OptionsLabel19",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M6",
+          "text": "Ohne Datenanalyse bleibt eure Kundenbindung hinter den Möglichkeiten zurück.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel19OptionsLabel19OptionsLabel19OptionsLabel19",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M4-3",
+          "id": "M5-2",
           "nextId": "OptionsLabel20",
           "eventType": 4,
           "character": 11,
-          "text": "Das klingt, als wolltest du uns unter Druck setzen.",
+          "text": "Ich verstehe, aber aktuell sehe ich keinen direkten Nutzen.",
           "expressionType": 10
         },
         {
@@ -3522,8 +3600,8 @@
           "nextId": "OptionsLabel20OptionsLabel20",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M5",
-          "text": "Nein, aber wir wollen vorbereitet sein – lasst es uns erkunden.",
+          "onChoice": "M6",
+          "text": "Ihr könnt später einsteigen, falls es sich bewährt.",
           "expressionType": 0
         },
         {
@@ -3531,32 +3609,23 @@
           "nextId": "OptionsLabel20OptionsLabel20OptionsLabel20",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M5",
-          "text": "Wir wollen nur sicherstellen, dass wir keine Chancen verpassen.",
+          "onChoice": "M6",
+          "text": "Was sind denn deine Sorgen?",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel20OptionsLabel20OptionsLabel20",
-          "nextId": "OptionsLabel20OptionsLabel20OptionsLabel20OptionsLabel20",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "spaeter",
-          "text": "Der Wettbewerb schläft nicht – ihr müsst entscheiden, ob ihr Schritt haltet.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel20OptionsLabel20OptionsLabel20OptionsLabel20",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M5",
+          "id": "M6",
           "nextId": "OptionsLabel21",
           "eventType": 4,
           "character": 11,
-          "text": "Wir setzen auf Beziehungen, nicht auf Algorithmen.",
+          "text": "Und wenn die KI falsche Vorschläge macht?",
           "expressionType": 10
         },
         {
@@ -3564,8 +3633,8 @@
           "nextId": "OptionsLabel21OptionsLabel21",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M5-1",
-          "text": "KI kann helfen, Beziehungen gezielter zu pflegen – wie seht ihr das?",
+          "onChoice": "M6-2",
+          "text": "Im Endeffekt muss immer ein Mensch entscheiden.",
           "expressionType": 0
         },
         {
@@ -3573,8 +3642,8 @@
           "nextId": "OptionsLabel21OptionsLabel21OptionsLabel21",
           "eventType": 5,
           "character": 0,
-          "onChoice": "brauchts immer",
-          "text": "Ohne Algorithmen kommt Ihr bald nicht mehr weit.",
+          "onChoice": "M6-3",
+          "text": "Dann wird sie optimiert. Menschen irren sich auch.",
           "expressionType": 0
         },
         {
@@ -3582,8 +3651,8 @@
           "nextId": "OptionsLabel21OptionsLabel21OptionsLabel21OptionsLabel21",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M5-2",
-          "text": "Eine gute Balance ist wichtig. Wir unterstützen euch, wenn es passt.",
+          "onChoice": "M6-1",
+          "text": "Dann lernen wir gemeinsam, wie wir die KI verbessern können.",
           "expressionType": 0
         },
         {
@@ -3594,11 +3663,11 @@
           "expressionType": 0
         },
         {
-          "id": "M5-1",
+          "id": "M6-1",
           "nextId": "OptionsLabel22",
           "eventType": 4,
           "character": 11,
-          "text": "Wenn es unsere Beziehungen stärkt, bin ich offen dafür.",
+          "text": "Gut, wenn wir sie anpassen können, probiere ich es aus.",
           "expressionType": 10
         },
         {
@@ -3606,8 +3675,8 @@
           "nextId": "OptionsLabel22OptionsLabel22",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6",
-          "text": "Genau, KI kann eure Kundenbindung noch persönlicher machen.",
+          "onChoice": "M7",
+          "text": "Super, wir setzen auf kontinuierliche Verbesserung – mit eurer Hilfe.",
           "expressionType": 0
         },
         {
@@ -3615,32 +3684,23 @@
           "nextId": "OptionsLabel22OptionsLabel22OptionsLabel22",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6",
-          "text": "Wir schauen uns an, wie KI euch dabei konkret unterstützen kann.",
+          "onChoice": "M7",
+          "text": "Irrtümer sind unvermeidbar, aber die KI wird stetig besser.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel22OptionsLabel22OptionsLabel22",
-          "nextId": "OptionsLabel22OptionsLabel22OptionsLabel22OptionsLabel22",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M6",
-          "text": "Ohne Datenanalyse bleibt eure Kundenbindung hinter den Möglichkeiten zurück.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel22OptionsLabel22OptionsLabel22OptionsLabel22",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M5-2",
+          "id": "M6-2",
           "nextId": "OptionsLabel23",
           "eventType": 4,
           "character": 11,
-          "text": "Ich verstehe, aber aktuell sehe ich keinen direkten Nutzen.",
+          "text": "Das tun wir auch heute. Ich warte ab, bis ihr zuverlässigere Ergebnisse habt.",
           "expressionType": 10
         },
         {
@@ -3648,8 +3708,8 @@
           "nextId": "OptionsLabel23OptionsLabel23",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6",
-          "text": "Ihr könnt später einsteigen, falls es sich bewährt.",
+          "onChoice": "M7",
+          "text": "Gern, wir halten euch auf dem Laufenden und zeigen Fortschritte.",
           "expressionType": 0
         },
         {
@@ -3657,8 +3717,8 @@
           "nextId": "OptionsLabel23OptionsLabel23OptionsLabel23",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6",
-          "text": "Was sind denn deine Sorgen?",
+          "onChoice": "M7",
+          "text": "Um wirklich passgenaue Lösungen zu entwickeln, brauchen wir euch.",
           "expressionType": 0
         },
         {
@@ -3669,11 +3729,11 @@
           "expressionType": 0
         },
         {
-          "id": "M6",
+          "id": "M6-3",
           "nextId": "OptionsLabel24",
           "eventType": 4,
           "character": 11,
-          "text": "Und wenn die KI falsche Vorschläge macht?",
+          "text": "Also sind wir genauso fehlerhaft wie eine unausgereifte KI?",
           "expressionType": 10
         },
         {
@@ -3681,8 +3741,8 @@
           "nextId": "OptionsLabel24OptionsLabel24",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6-2",
-          "text": "Im Endeffekt muss immer ein Mensch entscheiden.",
+          "onChoice": "M7",
+          "text": "Jeder macht Fehler, aber mit eurer Erfahrung verbessern wir die KI schneller.",
           "expressionType": 0
         },
         {
@@ -3690,8 +3750,8 @@
           "nextId": "OptionsLabel24OptionsLabel24OptionsLabel24",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6-3",
-          "text": "Dann wird sie optimiert. Menschen irren sich auch.",
+          "onChoice": "M7",
+          "text": "KI ist ein Werkzeug – euer Wissen bleibt entscheidend.",
           "expressionType": 0
         },
         {
@@ -3699,8 +3759,8 @@
           "nextId": "OptionsLabel24OptionsLabel24OptionsLabel24OptionsLabel24",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M6-1",
-          "text": "Dann lernen wir gemeinsam, wie wir die KI verbessern können.",
+          "onChoice": "veraltet",
+          "text": "Wer sich nicht anpasst, bleibt auf veralteten Methoden sitzen.",
           "expressionType": 0
         },
         {
@@ -3711,11 +3771,11 @@
           "expressionType": 0
         },
         {
-          "id": "M6-1",
+          "id": "M7",
           "nextId": "OptionsLabel25",
           "eventType": 4,
           "character": 11,
-          "text": "Gut, wenn wir sie anpassen können, probiere ich es aus.",
+          "text": "Insgesamt habe ich das Gefühl, mit KI kommt mehr Überwachung und weniger Autonomie.",
           "expressionType": 10
         },
         {
@@ -3723,8 +3783,8 @@
           "nextId": "OptionsLabel25OptionsLabel25",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7",
-          "text": "Super, wir setzen auf kontinuierliche Verbesserung – mit eurer Hilfe.",
+          "onChoice": "M7-1",
+          "text": "Wie könnte KI euch unterstützen, ohne eure Autonomie einzuschränken?",
           "expressionType": 0
         },
         {
@@ -3732,23 +3792,32 @@
           "nextId": "OptionsLabel25OptionsLabel25OptionsLabel25",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7",
-          "text": "Irrtümer sind unvermeidbar, aber die KI wird stetig besser.",
+          "onChoice": "M7-3",
+          "text": "Es geht um Effizienz, nicht um Kontrolle.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel25OptionsLabel25OptionsLabel25",
+          "nextId": "OptionsLabel25OptionsLabel25OptionsLabel25OptionsLabel25",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M7-2",
+          "text": "Wir möchten unterstützen, nicht eingreifen. Ihr seid die Fachspezialist*innen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel25OptionsLabel25OptionsLabel25OptionsLabel25",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M6-2",
+          "id": "M7-1",
           "nextId": "OptionsLabel26",
           "eventType": 4,
           "character": 11,
-          "text": "Das tun wir auch heute. Ich warte ab, bis ihr zuverlässigere Ergebnisse habt.",
+          "text": "Dazu müssten wir erstmal mehr wissen, was möglich ist.",
           "expressionType": 10
         },
         {
@@ -3756,8 +3825,8 @@
           "nextId": "OptionsLabel26OptionsLabel26",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7",
-          "text": "Gern, wir halten euch auf dem Laufenden und zeigen Fortschritte.",
+          "onChoice": "M8",
+          "text": "Dann lass uns doch gerne einen Termin machen, bei dem wir dazu etwas zeigen.",
           "expressionType": 0
         },
         {
@@ -3765,8 +3834,8 @@
           "nextId": "OptionsLabel26OptionsLabel26OptionsLabel26",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7",
-          "text": "Um wirklich passgenaue Lösungen zu entwickeln, brauchen wir euch.",
+          "onChoice": "M8",
+          "text": "Davon rede ich ja die ganze Zeit. Können wir Euch zeigen.",
           "expressionType": 0
         },
         {
@@ -3777,11 +3846,11 @@
           "expressionType": 0
         },
         {
-          "id": "M6-3",
+          "id": "M7-2",
           "nextId": "OptionsLabel27",
           "eventType": 4,
           "character": 11,
-          "text": "Also sind wir genauso fehlerhaft wie eine unausgereifte KI?",
+          "text": "Dann lasst uns doch direkt in die Entwicklung einsteigen!",
           "expressionType": 10
         },
         {
@@ -3789,8 +3858,8 @@
           "nextId": "OptionsLabel27OptionsLabel27",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7",
-          "text": "Jeder macht Fehler, aber mit eurer Erfahrung verbessern wir die KI schneller.",
+          "onChoice": "M8",
+          "text": "Perfekt, dann lass uns einen Termin planen.",
           "expressionType": 0
         },
         {
@@ -3798,32 +3867,23 @@
           "nextId": "OptionsLabel27OptionsLabel27OptionsLabel27",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7",
-          "text": "KI ist ein Werkzeug – euer Wissen bleibt entscheidend.",
+          "onChoice": "M8",
+          "text": "So schnell geht das jetzt auch nicht.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel27OptionsLabel27OptionsLabel27",
-          "nextId": "OptionsLabel27OptionsLabel27OptionsLabel27OptionsLabel27",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "veraltet",
-          "text": "Wer sich nicht anpasst, bleibt auf veralteten Methoden sitzen.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel27OptionsLabel27OptionsLabel27OptionsLabel27",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M7",
+          "id": "M7-3",
           "nextId": "OptionsLabel28",
           "eventType": 4,
           "character": 11,
-          "text": "Insgesamt habe ich das Gefühl, mit KI kommt mehr Überwachung und weniger Autonomie.",
+          "text": "Klingt, als ob Produktivität jetzt wichtiger ist als Menschen!",
           "expressionType": 10
         },
         {
@@ -3831,8 +3891,8 @@
           "nextId": "OptionsLabel28OptionsLabel28",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7-1",
-          "text": "Wie könnte KI euch unterstützen, ohne eure Autonomie einzuschränken?",
+          "onChoice": "M8",
+          "text": "Menschen und Produktivität müssen gemeinsam gedacht werden.",
           "expressionType": 0
         },
         {
@@ -3840,8 +3900,8 @@
           "nextId": "OptionsLabel28OptionsLabel28OptionsLabel28",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7-3",
-          "text": "Es geht um Effizienz, nicht um Kontrolle.",
+          "onChoice": "M8",
+          "text": "Effizienz ist wichtig, aber eure Arbeitszufriedenheit ebenso.",
           "expressionType": 0
         },
         {
@@ -3849,8 +3909,8 @@
           "nextId": "OptionsLabel28OptionsLabel28OptionsLabel28OptionsLabel28",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M7-2",
-          "text": "Wir möchten unterstützen, nicht eingreifen. Ihr seid die Fachspezialist*innen.",
+          "onChoice": "M8",
+          "text": "Lasst uns sicherstellen, dass es euch besser geht, nicht nur schneller.",
           "expressionType": 0
         },
         {
@@ -3861,11 +3921,11 @@
           "expressionType": 0
         },
         {
-          "id": "M7-1",
+          "id": "M8",
           "nextId": "OptionsLabel29",
           "eventType": 4,
           "character": 11,
-          "text": "Dazu müssten wir erstmal mehr wissen, was möglich ist.",
+          "text": "Eine Frage noch: Müssen wir unsere Arbeitsweise komplett ändern?",
           "expressionType": 10
         },
         {
@@ -3873,8 +3933,8 @@
           "nextId": "OptionsLabel29OptionsLabel29",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "Dann lass uns doch gerne einen Termin machen, bei dem wir dazu etwas zeigen.",
+          "onChoice": "M8-1",
+          "text": "Das liegt in eurer Hand - ihr ändert, was euch sinnvoll erscheint. Vielleicht entdecken wir kleine Verbesserungen mit großem Nutzen.",
           "expressionType": 0
         },
         {
@@ -3882,23 +3942,32 @@
           "nextId": "OptionsLabel29OptionsLabel29OptionsLabel29",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "Davon rede ich ja die ganze Zeit. Können wir Euch zeigen.",
+          "onChoice": "M8-1",
+          "text": "Falls ihr neugierig seid, finden wir gemeinsam heraus, was hilft.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel29OptionsLabel29OptionsLabel29",
+          "nextId": "OptionsLabel29OptionsLabel29OptionsLabel29OptionsLabel29",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "M8-3",
+          "text": "Ihr müsst eben smarter arbeiten, nicht härter.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel29OptionsLabel29OptionsLabel29OptionsLabel29",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M7-2",
+          "id": "M8-1",
           "nextId": "OptionsLabel30",
           "eventType": 4,
           "character": 11,
-          "text": "Dann lasst uns doch direkt in die Entwicklung einsteigen!",
+          "text": "Dann lass uns gerne einen Termin machen, um das alles zu besprechen.",
           "expressionType": 10
         },
         {
@@ -3906,8 +3975,8 @@
           "nextId": "OptionsLabel30OptionsLabel30",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "Perfekt, dann lass uns einen Termin planen.",
+          "onChoice": "loslegen",
+          "text": "Sehr gerne, lass uns starten.",
           "expressionType": 0
         },
         {
@@ -3915,23 +3984,32 @@
           "nextId": "OptionsLabel30OptionsLabel30OptionsLabel30",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "So schnell geht das jetzt auch nicht.",
+          "onChoice": "loslegen",
+          "text": "Wenn wir kleine Verbesserungen schrittweise testen können, klingt das gut.",
           "expressionType": 0
         },
         {
           "id": "OptionsLabel30OptionsLabel30OptionsLabel30",
+          "nextId": "OptionsLabel30OptionsLabel30OptionsLabel30OptionsLabel30",
+          "eventType": 5,
+          "character": 0,
+          "onChoice": "End",
+          "text": "Ja, vielleicht erkennt ihr dann den Nutzen.",
+          "expressionType": 0
+        },
+        {
+          "id": "OptionsLabel30OptionsLabel30OptionsLabel30OptionsLabel30",
           "nextId": null,
           "eventType": 6,
           "character": 0,
           "expressionType": 0
         },
         {
-          "id": "M7-3",
+          "id": "M8-3",
           "nextId": "OptionsLabel31",
           "eventType": 4,
           "character": 11,
-          "text": "Klingt, als ob Produktivität jetzt wichtiger ist als Menschen!",
+          "text": "Klingt als halten Sie unsere Arbeit für dumm und ineffizient. Aber wir können es uns mal besprechen.",
           "expressionType": 10
         },
         {
@@ -3939,8 +4017,8 @@
           "nextId": "OptionsLabel31OptionsLabel31",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "Menschen und Produktivität müssen gemeinsam gedacht werden.",
+          "onChoice": "End",
+          "text": "Tut mir leid, das war nicht so gemeint.",
           "expressionType": 0
         },
         {
@@ -3948,8 +4026,8 @@
           "nextId": "OptionsLabel31OptionsLabel31OptionsLabel31",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "Effizienz ist wichtig, aber eure Arbeitszufriedenheit ebenso.",
+          "onChoice": "End",
+          "text": "Smarter und effizienter ist doch immer gut!",
           "expressionType": 0
         },
         {
@@ -3957,8 +4035,8 @@
           "nextId": "OptionsLabel31OptionsLabel31OptionsLabel31OptionsLabel31",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8",
-          "text": "Lasst uns sicherstellen, dass es euch besser geht, nicht nur schneller.",
+          "onChoice": "End",
+          "text": "Ganz im Gegenteil, eure Kompetenz bleibt entscheidend.",
           "expressionType": 0
         },
         {
@@ -3969,11 +4047,11 @@
           "expressionType": 0
         },
         {
-          "id": "M8",
+          "id": "Na endlich.",
           "nextId": "OptionsLabel32",
           "eventType": 4,
           "character": 11,
-          "text": "Eine Frage noch: Müssen wir unsere Arbeitsweise komplett ändern?",
+          "text": "Was soll das denn heißen?",
           "expressionType": 10
         },
         {
@@ -3981,8 +4059,8 @@
           "nextId": "OptionsLabel32OptionsLabel32",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8-1",
-          "text": "Das liegt in eurer Hand - ihr ändert, was euch sinnvoll erscheint. Vielleicht entdecken wir kleine Verbesserungen mit großem Nutzen.",
+          "onChoice": "M4",
+          "text": "Naja, es ist ja in eurem Interesse, besser zu werden.",
           "expressionType": 0
         },
         {
@@ -3990,8 +4068,8 @@
           "nextId": "OptionsLabel32OptionsLabel32OptionsLabel32",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8-1",
-          "text": "Falls ihr neugierig seid, finden wir gemeinsam heraus, was hilft.",
+          "onChoice": "zurueck",
+          "text": "Dass Ihr es anscheinend erst jetzt kapiert.",
           "expressionType": 0
         },
         {
@@ -3999,8 +4077,8 @@
           "nextId": "OptionsLabel32OptionsLabel32OptionsLabel32OptionsLabel32",
           "eventType": 5,
           "character": 0,
-          "onChoice": "M8-3",
-          "text": "Ihr müsst eben smarter arbeiten, nicht härter.",
+          "onChoice": "M4",
+          "text": "Tut mir leid, war nicht so gemeint. Ich glaube nur aufrichtig, dass Ihr profitieren könnt.",
           "expressionType": 0
         },
         {
@@ -4011,11 +4089,11 @@
           "expressionType": 0
         },
         {
-          "id": "M8-1",
+          "id": "Okay",
           "nextId": "OptionsLabel33",
           "eventType": 4,
           "character": 11,
-          "text": "Dann lass uns gerne einen Termin machen, um das alles zu besprechen.",
+          "text": "Okay.",
           "expressionType": 10
         },
         {
@@ -4023,8 +4101,8 @@
           "nextId": "OptionsLabel33OptionsLabel33",
           "eventType": 5,
           "character": 0,
-          "onChoice": "loslegen",
-          "text": "Sehr gerne, lass uns starten.",
+          "onChoice": "M5",
+          "text": "Was sind denn momentan noch deine Bedenken.",
           "expressionType": 0
         },
         {
@@ -4033,7 +4111,7 @@
           "eventType": 5,
           "character": 0,
           "onChoice": "loslegen",
-          "text": "Wenn wir kleine Verbesserungen schrittweise testen können, klingt das gut.",
+          "text": "Gut. Dann lass uns das in Angriff nehmen.",
           "expressionType": 0
         },
         {
@@ -4041,138 +4119,12 @@
           "nextId": "OptionsLabel33OptionsLabel33OptionsLabel33OptionsLabel33",
           "eventType": 5,
           "character": 0,
-          "onChoice": "End",
-          "text": "Ja, vielleicht erkennt ihr dann den Nutzen.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel33OptionsLabel33OptionsLabel33OptionsLabel33",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
-          "id": "M8-3",
-          "nextId": "OptionsLabel34",
-          "eventType": 4,
-          "character": 11,
-          "text": "Klingt als halten Sie unsere Arbeit für dumm und ineffizient. Aber wir können es uns mal besprechen.",
-          "expressionType": 10
-        },
-        {
-          "id": "OptionsLabel34",
-          "nextId": "OptionsLabel34OptionsLabel34",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "End",
-          "text": "Tut mir leid, das war nicht so gemeint.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel34OptionsLabel34",
-          "nextId": "OptionsLabel34OptionsLabel34OptionsLabel34",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "End",
-          "text": "Smarter und effizienter ist doch immer gut!",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel34OptionsLabel34OptionsLabel34",
-          "nextId": "OptionsLabel34OptionsLabel34OptionsLabel34OptionsLabel34",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "End",
-          "text": "Ganz im Gegenteil, eure Kompetenz bleibt entscheidend.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel34OptionsLabel34OptionsLabel34OptionsLabel34",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
-          "id": "Na endlich.",
-          "nextId": "OptionsLabel35",
-          "eventType": 4,
-          "character": 11,
-          "text": "Was soll das denn heißen?",
-          "expressionType": 10
-        },
-        {
-          "id": "OptionsLabel35",
-          "nextId": "OptionsLabel35OptionsLabel35",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M4",
-          "text": "Naja, es ist ja in eurem Interesse, besser zu werden.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel35OptionsLabel35",
-          "nextId": "OptionsLabel35OptionsLabel35OptionsLabel35",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "zurueck",
-          "text": "Dass Ihr es anscheinend erst jetzt kapiert.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel35OptionsLabel35OptionsLabel35",
-          "nextId": "OptionsLabel35OptionsLabel35OptionsLabel35OptionsLabel35",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M4",
-          "text": "Tut mir leid, war nicht so gemeint. Ich glaube nur aufrichtig, dass Ihr profitieren könnt.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel35OptionsLabel35OptionsLabel35OptionsLabel35",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
-          "id": "Okay",
-          "nextId": "OptionsLabel36",
-          "eventType": 4,
-          "character": 11,
-          "text": "Okay.",
-          "expressionType": 10
-        },
-        {
-          "id": "OptionsLabel36",
-          "nextId": "OptionsLabel36OptionsLabel36",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "M5",
-          "text": "Was sind denn momentan noch deine Bedenken.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel36OptionsLabel36",
-          "nextId": "OptionsLabel36OptionsLabel36OptionsLabel36",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "loslegen",
-          "text": "Gut. Dann lass uns das in Angriff nehmen.",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel36OptionsLabel36OptionsLabel36",
-          "nextId": "OptionsLabel36OptionsLabel36OptionsLabel36OptionsLabel36",
-          "eventType": 5,
-          "character": 0,
           "onChoice": "M5",
           "text": "Prima, dann läuft hier demnächst alles algorithmenbasiert.",
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel36OptionsLabel36OptionsLabel36OptionsLabel36",
+          "id": "OptionsLabel33OptionsLabel33OptionsLabel33OptionsLabel33",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -4208,15 +4160,15 @@
         },
         {
           "id": "brauchts immer",
-          "nextId": "OptionsLabel37",
+          "nextId": "OptionsLabel34",
           "eventType": 4,
           "character": 11,
           "text": "Marketing und Vertrieb braucht es immer.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel37",
-          "nextId": "OptionsLabel37OptionsLabel37",
+          "id": "OptionsLabel34",
+          "nextId": "OptionsLabel34OptionsLabel34",
           "eventType": 5,
           "character": 0,
           "onChoice": "M6",
@@ -4224,8 +4176,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel37OptionsLabel37",
-          "nextId": "OptionsLabel37OptionsLabel37OptionsLabel37",
+          "id": "OptionsLabel34OptionsLabel34",
+          "nextId": "OptionsLabel34OptionsLabel34OptionsLabel34",
           "eventType": 5,
           "character": 0,
           "onChoice": "M6",
@@ -4233,8 +4185,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel37OptionsLabel37OptionsLabel37",
-          "nextId": "OptionsLabel37OptionsLabel37OptionsLabel37OptionsLabel37",
+          "id": "OptionsLabel34OptionsLabel34OptionsLabel34",
+          "nextId": "OptionsLabel34OptionsLabel34OptionsLabel34OptionsLabel34",
           "eventType": 5,
           "character": 0,
           "onChoice": "M6",
@@ -4242,7 +4194,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel37OptionsLabel37OptionsLabel37OptionsLabel37",
+          "id": "OptionsLabel34OptionsLabel34OptionsLabel34OptionsLabel34",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -4250,15 +4202,15 @@
         },
         {
           "id": "loslegen",
-          "nextId": "OptionsLabel38",
+          "nextId": "OptionsLabel35",
           "eventType": 4,
           "character": 11,
           "text": "Prima, da freue ich mich schon.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel38",
-          "nextId": "OptionsLabel38OptionsLabel38",
+          "id": "OptionsLabel35",
+          "nextId": "OptionsLabel35OptionsLabel35",
           "eventType": 5,
           "character": 0,
           "onChoice": "bis bald",
@@ -4266,8 +4218,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel38OptionsLabel38",
-          "nextId": "OptionsLabel38OptionsLabel38OptionsLabel38",
+          "id": "OptionsLabel35OptionsLabel35",
+          "nextId": "OptionsLabel35OptionsLabel35OptionsLabel35",
           "eventType": 5,
           "character": 0,
           "onChoice": "bis bald",
@@ -4275,8 +4227,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel38OptionsLabel38OptionsLabel38",
-          "nextId": "OptionsLabel38OptionsLabel38OptionsLabel38OptionsLabel38",
+          "id": "OptionsLabel35OptionsLabel35OptionsLabel35",
+          "nextId": "OptionsLabel35OptionsLabel35OptionsLabel35OptionsLabel35",
           "eventType": 5,
           "character": 0,
           "onChoice": "sonstnoch",
@@ -4284,7 +4236,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel38OptionsLabel38OptionsLabel38OptionsLabel38",
+          "id": "OptionsLabel35OptionsLabel35OptionsLabel35OptionsLabel35",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -4292,39 +4244,23 @@
         },
         {
           "id": "sonstnoch",
-          "nextId": "OptionsLabel39",
+          "nextId": "bis bald",
           "eventType": 4,
           "character": 11,
           "text": "Das ist eine gute Frage. Wir besprechen uns dazu und ich melde mich.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel39",
-          "nextId": "OptionsLabel39OptionsLabel39",
-          "eventType": 5,
-          "character": 0,
-          "onChoice": "bis bald",
-          "text": "Sehr gerne, freue mich auf die Rückmeldung",
-          "expressionType": 0
-        },
-        {
-          "id": "OptionsLabel39OptionsLabel39",
-          "nextId": null,
-          "eventType": 6,
-          "character": 0,
-          "expressionType": 0
-        },
-        {
           "id": "spaeter",
-          "nextId": "OptionsLabel40",
+          "nextId": "OptionsLabel36",
           "eventType": 4,
           "character": 11,
           "text": "Alles klar, dann lass uns irgendwann nochmal dazu sprechen.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel40",
-          "nextId": "OptionsLabel40OptionsLabel40",
+          "id": "OptionsLabel36",
+          "nextId": "OptionsLabel36OptionsLabel36",
           "eventType": 5,
           "character": 0,
           "onChoice": "So machen wir's.",
@@ -4332,8 +4268,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel40OptionsLabel40",
-          "nextId": "OptionsLabel40OptionsLabel40OptionsLabel40",
+          "id": "OptionsLabel36OptionsLabel36",
+          "nextId": "OptionsLabel36OptionsLabel36OptionsLabel36",
           "eventType": 5,
           "character": 0,
           "onChoice": "M5",
@@ -4341,7 +4277,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel40OptionsLabel40OptionsLabel40",
+          "id": "OptionsLabel36OptionsLabel36OptionsLabel36",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -4363,15 +4299,15 @@
         },
         {
           "id": "veraltet",
-          "nextId": "OptionsLabel41",
+          "nextId": "OptionsLabel37",
           "eventType": 4,
           "character": 11,
           "text": "Also mit solchen Aussagen findest du keine Mitstreiter.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel41",
-          "nextId": "OptionsLabel41OptionsLabel41",
+          "id": "OptionsLabel37",
+          "nextId": "OptionsLabel37OptionsLabel37",
           "eventType": 5,
           "character": 0,
           "onChoice": "tschuess",
@@ -4379,8 +4315,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel41OptionsLabel41",
-          "nextId": "OptionsLabel41OptionsLabel41OptionsLabel41",
+          "id": "OptionsLabel37OptionsLabel37",
+          "nextId": "OptionsLabel37OptionsLabel37OptionsLabel37",
           "eventType": 5,
           "character": 0,
           "onChoice": "tschuess",
@@ -4388,7 +4324,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel41OptionsLabel41OptionsLabel41",
+          "id": "OptionsLabel37OptionsLabel37OptionsLabel37",
           "nextId": null,
           "eventType": 6,
           "character": 0,
@@ -4396,15 +4332,15 @@
         },
         {
           "id": "zurueck",
-          "nextId": "OptionsLabel42",
+          "nextId": "OptionsLabel38",
           "eventType": 4,
           "character": 11,
           "text": "Ich habe das Gefühl, wir kommen hier nicht weiter.",
           "expressionType": 10
         },
         {
-          "id": "OptionsLabel42",
-          "nextId": "OptionsLabel42OptionsLabel42",
+          "id": "OptionsLabel38",
+          "nextId": "OptionsLabel38OptionsLabel38",
           "eventType": 5,
           "character": 0,
           "onChoice": "Alles klar",
@@ -4412,8 +4348,8 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel42OptionsLabel42",
-          "nextId": "OptionsLabel42OptionsLabel42OptionsLabel42",
+          "id": "OptionsLabel38OptionsLabel38",
+          "nextId": "OptionsLabel38OptionsLabel38OptionsLabel38",
           "eventType": 5,
           "character": 0,
           "onChoice": "Herausfinden",
@@ -4421,7 +4357,7 @@
           "expressionType": 0
         },
         {
-          "id": "OptionsLabel42OptionsLabel42OptionsLabel42",
+          "id": "OptionsLabel38OptionsLabel38OptionsLabel38",
           "nextId": null,
           "eventType": 6,
           "character": 0,
