@@ -38,7 +38,7 @@ class KnowledgeScene extends HTMLElement {
     // Intro Text unter der Suche
     const subIntro = document.createElement('p');
     subIntro.id = "sub-intro";
-    subIntro.innerText = "Wirst du anders bewertet, weil du eine Frau bist? Hier findest du die gängigsten Biases – einfach erklärt mit Beispielen aus echten Gründungssituationen.";
+    subIntro.innerText = "Wie gerecht sind die Erwartungen an die Familienmitglieder? Hier findest du die gängigsten Biases einfach erklärt.";
     subIntro.className = "text-[#14305d] text-[3.5cqw] text-left leading-[5cqw] mb-[8cqw]";
 
     this.mainScrollContainer.appendChild(introText);

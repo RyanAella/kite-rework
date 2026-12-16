@@ -81,6 +81,30 @@ def load_sound_map(mapping_path=None):
 
 SOUND_MAP = load_sound_map()
 
+def load_bias_map(mapping_path=None):
+    """Lädt biases.txt (BiasKey:Anzeigename) — dieselbe Datei, die auch die
+    JS-App nutzt; Analog zu Unitys BiasMapping.txt."""
+    if mapping_path is None:
+        mapping_path = os.path.join(os.path.dirname(__file__), 'app', 'assets', 'mappings', 'biases.txt')
+        if not os.path.exists(mapping_path):
+            mapping_path = os.path.join(os.path.dirname(__file__), '..', 'app', 'assets', 'mappings', 'biases.txt')
+    bias_map = {}
+    try:
+        with open(mapping_path, 'r', encoding='utf-8') as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                name, _, value = line.rpartition(':')
+                bias_map[name.strip()] = value.strip()
+        return bias_map
+    except FileNotFoundError as e:
+        print(f"Warnung: biases.txt nicht geladen: {e}")
+        return {}
+
+
+BIAS_MAP = load_bias_map()
+
 # Characters without images (matches character-info-loader-service.js: None, Player, Info).
 # They never get join events: the app would build empty boxes with invalid asset paths.
 CHARACTERS_WITHOUT_IMAGES = {0, 1, 4}
@@ -288,6 +312,8 @@ def process_passage(passage, start_passage):
                 passage_has_end = True
             elif macro_name == 'Sound':
                 events.append({'type': 'sound', 'name': macro_value})
+            elif macro_name == 'Bias':
+                events.append({'type': 'bias', 'name': macro_value})
             elif macro_name in ['Character1', 'Character2', 'Character3', 'Player', 'Info', 'Notarin']:
                 current_character = macro_name
                 current_expression = EXPRESSION_MAP.get(macro_value or 'NeutralRelaxed', 10)
@@ -386,38 +412,52 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
             all_events.append(a)
 
     first_dialog_base = passage_name if not anchor_chain else passage_name + '_Dialog'
-    if anchor_chain and dialogs:
+    if anchor_chain and flow:
         anchor_chain[-1]['nextId'] = first_dialog_base
 
-    # Füge Dialog-Events hinzu
-    for i, dialog in enumerate(dialogs):
-        if i == 0:
-            event_id = first_dialog_base
+    # Füge Dialog- und Bias-Events hinzu (in Twee-Reihenfolge).
+    # Bias-Marker (>>Bias|X<<) stehen im Twee hinter dem Dialog, den sie
+    # markieren; das markBias-Event (eventType 16) wird daher direkt nach
+    # seinem Dialog in die Kette gehaengt.
+    flow = [e for e in passage_events if e['type'] in ('dialog', 'bias')]
+    chain = []
+    dialog_index = 0
+    bias_index = 0
+    for item in flow:
+        if item['type'] == 'dialog':
+            base_id = first_dialog_base if dialog_index == 0 else f"{first_dialog_base}_{dialog_index}"
+            dialog_index += 1
+            chain.append({
+                'id': generate_event_id(base_id, all_events),
+                'nextId': None,
+                'eventType': 4,
+                'character': local_char_map.get(item['character'], 10),
+                'text': item['text'],
+                'expressionType': item['expression']
+            })
         else:
-            event_id = f"{first_dialog_base}_{i}"
-        
-        event_id = generate_event_id(event_id, all_events)
-        
-        # Bestimme nextId
-        next_id = None
-        if i < len(dialogs) - 1:
-            next_id = f"{first_dialog_base}_{i+1}"
+            bias_index += 1
+            bias_key = (item['name'] or '').strip()
+            bias_name = BIAS_MAP.get(bias_key)
+            if not bias_name:
+                print(f"Warnung: unbekannter Bias '{bias_key}' in Passage '{passage_name}' - roher Schluessel wird uebernommen")
+                bias_name = bias_key
+            chain.append({
+                'id': generate_event_id(f"{first_dialog_base}_Bias{bias_index}", all_events),
+                'nextId': None,
+                'eventType': 16,
+                'character': 0,
+                'relevantBias': bias_name,
+                'expressionType': 0
+            })
+    for i, chain_event in enumerate(chain):
+        if i < len(chain) - 1:
+            chain_event['nextId'] = chain[i + 1]['id']
         elif passage_links:
-            next_id = f"OptionsLabel{option_counter['next_label']}"
+            chain_event['nextId'] = f"OptionsLabel{option_counter['next_label']}"
         elif passage_has_end:
-            next_id = f"{passage_name}_End"
-        
-        # Mappe Character-Namen auf IDs
-        char_id = local_char_map.get(dialog['character'], 10)
-        
-        all_events.append({
-            'id': event_id,
-            'nextId': next_id,
-            'eventType': 4,
-            'character': char_id,
-            'text': dialog['text'],
-            'expressionType': dialog['expression']
-        })
+            chain_event['nextId'] = f"{passage_name}_End"
+    all_events.extend(chain)
     
     # Continue-Link: Genau ein Link -> direkte Weiterleitung an die Zielpassage
     # ohne Auswahl-UI. Unity (KiteNovelConverter.HandleDialogueOptionEvent) baut
@@ -425,7 +465,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     continue_target = None
     if len(passage_links) == 1:
         continue_target = passage_links[0]['target'] or passage_links[0]['text']
-        if dialogs or sound_chain or join_chain:
+        if flow or sound_chain or join_chain:
             for e in reversed(all_events):
                 if e['id'] == passage_name or e['id'].startswith(passage_name + '_'):
                     e['nextId'] = continue_target
@@ -490,7 +530,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
     if passage_has_end:
         # Passagen ohne Dialog-Events (nur >>End<<): End-Event bekommt den Passagen-Namen
         # als ID, damit Choice-Targets (onChoice -> Passagen-Name) via switchTo() aufloesen.
-        if not dialogs and not sound_chain and not join_chain:
+        if not flow and not sound_chain and not join_chain:
             end_event_id = generate_event_id(passage_name, all_events)
         else:
             end_event_id = generate_event_id(f"{passage_name}_End", all_events)
