@@ -326,7 +326,12 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
         if i < len(dialogs) - 1:
             next_id = f"{passage_name}_{i+1}"
         elif passage_links:
-            next_id = f"OptionsLabel{option_counter['next_label']}"
+            if len(passage_links) == 1:
+                # Unity-Verhalten: Bei nur einem Link direkt zum Ziel (keine Choice-Events)
+                link = passage_links[0]
+                next_id = link['target'] if link['target'] else link['text']
+            else:
+                next_id = f"OptionsLabel{option_counter['next_label']}"
         elif passage_has_end:
             next_id = f"{passage_name}_End"
         
@@ -343,7 +348,7 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
         })
     
     # Füge Option-Events hinzu
-    if passage_links:
+    if passage_links and len(passage_links) > 1:
         # Finde das letzte Event dieser Passage
         last_event = None
         for e in reversed(all_events):
@@ -411,24 +416,30 @@ def convert_passage_to_kite_events(passage, passage_map, all_events, start_passa
 
 
 def repair_choice_targets(all_events):
-    """Korrigiert onChoice-Ziele, die auf reine End-Passagen verweisen.
+    """Korrigiert onChoice- und nextId-Ziele, die auf reine End-Passagen verweisen.
 
     Twee-Links zeigen auf Passagen-Namen. Enthaelt die Ziel-Passage nur den
     End-Marker und keine Dialoge, existiert kein Event mit dem Passagen-Namen,
-    sondern nur das Event '<Name>_End'. Solche Auswahl-Ziele werden auf das
-    End-Event umgebogen, damit die Sprunglogik der App das Ziel findet.
+    sondern nur das Event '<Name>_End'. Solche Ziele werden auf das End-Event
+    umgebogen, damit die Sprunglogik der App das Ziel findet. nextId-Ziele
+    betreffen Einzel-Link-Passagen, die direkt auf ihr Ziel verweisen.
     """
     event_ids = {event['id'] for event in all_events}
-    for event in all_events:
-        target = event.get('onChoice')
+
+    def repair(event, field):
+        target = event.get(field)
         if not target or target in event_ids:
-            continue
+            return
         end_id = f"{target}_End"
         if end_id in event_ids:
-            print(f"Korrigiere Auswahl-Ziel '{target}' -> '{end_id}' (Event '{event['id']}')")
-            event['onChoice'] = end_id
+            print(f"Korrigiere {field}-Ziel '{target}' -> '{end_id}' (Event '{event['id']}')")
+            event[field] = end_id
         else:
-            print(f"WARNUNG: Auswahl-Ziel '{target}' (Event '{event['id']}') nicht gefunden")
+            print(f"WARNUNG: {field}-Ziel '{target}' (Event '{event['id']}') nicht gefunden")
+
+    for event in all_events:
+        repair(event, 'onChoice')
+        repair(event, 'nextId')
 
 def convert_novel(source_dir, append=False):
     """Konvertiert eine Novel aus Twee-Format in KITE-Format"""
