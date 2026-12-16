@@ -3,6 +3,7 @@
 .idea/
 
 # Automatically Generated Files
+app/assets/json/image-paths.json
 node_modules/
 AGENT.md
 public/
