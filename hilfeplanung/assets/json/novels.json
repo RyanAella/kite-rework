@@ -19,9 +19,9 @@
           "id": "Anfang",
           "nextId": "OptionsLabel1",
           "eventType": 4,
-          "character": 4,
+          "character": 2,
           "text": "Hallo und herzlich willkommen zum Training zur Reflexion eigener Biases! Schön, dass du hier bist. Möchtest du direkt loslegen oder erst mehr darüber erfahren, wie das Training funktioniert?",
-          "expressionType": 10
+          "expressionType": 9
         },
         {
           "id": "OptionsLabel1",
