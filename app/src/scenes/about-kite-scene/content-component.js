@@ -26,7 +26,7 @@ const ABOUT_KITE_SECTIONS = [
   {
     heading: "Wie kam es zu dieser App?",
     paragraphs: [
-      "Die Anwendung wurde entwickelt auf der Basis von KITE, einer App zu Diskriminierungserfahrungen von Gründerinnen. Die App zu "Führung im Dialog" überträgt die Funktionsweise von KITE auf das Training von Dialogkompetenz für Führungskräfte.",
+      "Die Anwendung wurde entwickelt auf der Basis von KITE, einer App zu Diskriminierungserfahrungen von Gründerinnen. Die App zu \"Führung im Dialog\" überträgt die Funktionsweise von KITE auf das Training von Dialogkompetenz für Führungskräfte.",
     ],
   },
   {
