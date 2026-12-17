@@ -75,7 +75,7 @@ const ABOUT_KITE_SECTIONS = [
 function buildAboutKiteHexHtml(novel) {
   const fill = novel.novelColor ?? "#aa1c02";
   const stroke = novel.novelFrameColor ?? "#d04c03";
-  const title = escapeHtml(novel.title ?? "Mehr zu KITE");
+  const title = escapeHtml(novel.title ?? "Mehr zu dieser App");
   return `
     <div class="relative mx-auto flex h-[26.6cqw] w-[29.6cqw] items-center justify-center">
       <svg viewBox="0 0 296 266" class="absolute inset-0 z-0 h-full w-full overflow-visible">
