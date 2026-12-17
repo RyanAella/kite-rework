@@ -6,33 +6,39 @@ import {
 // The sections for the About Kite content component
 const ABOUT_KITE_SECTIONS = [
   {
-    heading: "Was ist KITE?",
+    heading: "Was ist diese App?",
     paragraphs: [
-      "KITE ist eine gamifizierte Web-App. Du erlebst typische Situationen im Gründungsprozess – z. B. Bankgespräch oder Raumanmietung – und trainierst Reflexion, Handlungskompetenz und Resilienz im Umgang mit Bias.",
+      "Dies ist eine gamifizierte Web-App. Du schlüpfst in die Rolle einer Führungskraft und erlebst verschiedene Gespräche mit Mitarbeitenden in deinem Team. Dabei trainierst du Reflexion und Handlungskompetenz in solchen Gesprächen.",
     ],
   },
   {
-    heading: "Für wen ist KITE gedacht?",
+    heading: "Für wen ist diese App gedacht?",
     paragraphs: [
-      "KITE richtet sich an Gründerinnen, an Menschen, die mit Gründerinnen arbeiten – z. B. Investor*innen, Berater*innen, Journalist*innen, Vermietende – sowie an Interessierte, die durch Perspektivenübernahme lernen möchten.",
+      "Die Anwendung richtet sich an Führungskräfte, die in spielerischer Weise ihre Kompetenz in Dialogen trainieren wollen. Die Nutzenden erleben verschiedene Gespräche mit Mitarbeitenden, die auf unterschiedliche Weise schwierig sein können und reflektieren diese Gespräche anschließend mithilfe des KI-generierten Feedbacks.",
     ],
   },
   {
-    heading: "Wozu dient KITE?",
+    heading: "Wozu dient diese App?",
     paragraphs: [
-      "Die App hilft dir, Diskriminierung in Gründungssituationen zu erkennen, souverän zu reagieren und Resilienz aufzubauen. Ziel ist nicht, dass du dich „anpasst“, sondern dass diskriminierende Muster sichtbar und benennbar werden und du deine Optionen reflektieren kannst.",
+      "Die App hilft dir, eine hilfreiche Gesprächshaltung in Gesprächen mit Mitarbeitenden einzuüben. In einem Dialog geht es zum Beispiel um ein Konfliktgespräch mit einem Mitarbeiter, der ein Reporting wiederholt zu spät und fehlerhaft abgegeben hat. Hier kannst du ausprobieren, welche Haltung dir hilft um für die Zukunft pünktliche und ordentliche Ergebnisse zu vereinbaren. In einem anderen Dialog übst du, wie du Mitarbeitende mit einer ablehnenden Haltung gegenüber KI auf eine hilfreiche Weise ermutigen kannst, KI-Tools zu erkunden und für die Arbeit zu nutzen.",
+    ],
+  },
+  {
+    heading: "Wie kam es zu dieser App?",
+    paragraphs: [
+      "Die Anwendung wurde entwickelt auf der Basis von KITE, einer App zu Diskriminierungserfahrungen von Gründerinnen. Die App zu "Führung im Dialog" überträgt die Funktionsweise von KITE auf das Training von Dialogkompetenz für Führungskräfte.",
     ],
   },
   {
     heading: "Wie funktionieren die Visual Novels?",
     paragraphs: [
-      "Du spielst realistische, von wahren Begebenheiten inspirierte Dialoge. Eine Visual Novel ist eine interaktive Erzählform aus Text und Bildern. Du triffst Dialogentscheidungen und bestimmst den Verlauf. Du schlüpfst in die Rolle einer Gründerin und erlebst ihre Herausforderungen.",
+      "Eine Visual Novel ist eine interaktive Erzählform aus Text und Bildern. Du triffst Dialogentscheidungen und bestimmst den Verlauf. Du schlüpfst in die Rolle einer Führungskraft und erlebst Gespräche mit Mitarbeitenden.",
     ],
   },
   {
     heading: "Wie funktioniert das KI-Feedback?",
     paragraphs: [
-      "Nach jedem Dialog erhältst du ein KI-basiertes Feedback. Die KI analysiert die Gespräche, weist auf Vorurteile hin (z. B. Zweifel an Müttern, Technik-Stereotype) und zeigt Strategien mit Vor- und Nachteilen auf. Eine Übersicht und Erklärung der verschiedenen Biases findest du in der Wissensbasis.",
+      "Nach jedem Dialog erhältst du ein KI-basiertes Feedback. Die KI analysiert die Gespräche, weist auf typische Schwierigkeiten und Herausforderungen in den Gesprächen hin und zeigt Strategien mit Vor- und Nachteilen auf. Eine Übersicht und Erklärung der trainierten Inhalte findest du in der Wissensbasis.",
     ],
   },
   {
@@ -42,9 +48,9 @@ const ABOUT_KITE_SECTIONS = [
     ],
   },
   {
-    heading: "Wer hat KITE entwickelt?",
+    heading: "Wer hat die Anwendung entwickelt?",
     paragraphs: [
-      "KITE wurde an der Hochschule Heilbronn im Lab für Sozioinformatik von einem Team unter Leitung von Prof. Dr. Nicola Marsden entwickelt. Die bundesweite gründerinnenagentur (bga) ist zentrale Partnerin für die App. Gefördert wurde die Entwicklung durch das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (BMBFSFJ) im Rahmen der Förderrichtlinie „Künstliche Intelligenz für das Gemeinwohl“.",
+      "Die Anwendung wurde an der Hochschule Heilbronn im Lab für Sozioinformatik von einem Team unter Leitung von Prof. Dr. Nicola Marsden entwickelt.",
     ],
   },
   {
