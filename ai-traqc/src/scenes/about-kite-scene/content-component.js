@@ -86,7 +86,7 @@ function buildAboutKiteHexHtml(novel) {
           stroke-width="12"
         />
       </svg>
-      <div class="relative z-10 w-[80%] select-none pointer-events-none text-center text-[3.6cqw] font-semibold text-white">
+      <div class="relative z-10 w-[80%] select-none pointer-events-none text-center text-[3.6cqw] font-semibold text-white" style="text-wrap: balance">
         ${title}
       </div>
     </div>
