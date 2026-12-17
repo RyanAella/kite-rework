@@ -32,7 +32,7 @@ class KnowledgeScene extends HTMLElement {
     // Intro Heading unter der Suche
     const introText = document.createElement('h2');
     introText.id = "intro-text";
-    introText.innerText = "Biases im Gründungsprozess";
+    introText.innerText = "Biases in den Gesprächen";
     introText.className = "text-[#14305d] text-[4.5cqw] text-center mb-[2cqw]";
     
     // Intro Text unter der Suche
