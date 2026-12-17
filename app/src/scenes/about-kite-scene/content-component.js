@@ -103,7 +103,6 @@ export function buildAboutKiteContentComponent(introNovel) {
       ${buildAboutKiteHexHtml(introNovel)}
     </div>
     <p class="user-font mb-[3.2cqw] font-semibold text-[#0b1a2d]">
-      KITE - kurz erklärt
     </p>
     ${renderDocumentSections(ABOUT_KITE_SECTIONS, { variant: "documentUserScalable" })}
     <div class="mt-[8cqw] flex w-full max-w-full flex-col items-center gap-[3.2cqw]">
