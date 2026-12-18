@@ -127,7 +127,7 @@ export function buildAboutKiteContentComponent(introNovel) {
  * @param {HTMLElement} hostEl the Element that contains the buttons
  * @param {Object} introNovel The Specification of the Intro Novel
  */
-export function wireAboutContentNavigation(hostEl, introNovel) {
+export function wireAboutKiteContentNavigation(hostEl, introNovel) {
   
   // Wire the novel selector button
   hostEl.querySelector('[data-about-nav="novel-selector-scene"]')?.addEventListener(
